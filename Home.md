@@ -1,3 +1,5 @@
+CLASS SLACK: we will use this INSTEAD OF E-MAIL for all class communication https://polygamedevfall2015.slack.com/ (sign-up with your NYU.EDU e-mail)
+
 TO TURN IN JOURNALS:
 - click the Journal page for the correct journal of that week, and then click "Edit"
 - add your response at the bottom, sign it with your name
