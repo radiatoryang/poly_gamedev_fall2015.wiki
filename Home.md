@@ -1,12 +1,14 @@
+TO TURN IN JOURNALS:
+- click the Journal page for the correct journal of that week, and then click "Edit"
+- add your response at the bottom, sign it with your name
+
+### STUFF YOU WILL NEED FOR THE SECOND HALF OF THE CLASS:
+
 RESOURCES:
 - [10PRINT PDF](http://10print.org/) 
 - [Unity Cheat Sheet](http://radiatoryang.github.io/unity-cheat-sheet/)
 - [Autodesk Maya, free 3 year student edition](http://www.autodesk.com/education/free-software/maya)
 - [SourceTree, free Git client](https://www.sourcetreeapp.com/)
-
-TO TURN IN JOURNALS:
-- click the Journal page for the correct journal of that week, and then click "Edit"
-- add your response at the bottom, sign it with your name
 
 TO TURN IN UNITY HOMEWORK:
 - upload BOTH FILES (unity web player, HTML) to a public web server... if you have nowhere to host it, you can use http://itch.io/
