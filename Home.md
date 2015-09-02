@@ -26,3 +26,13 @@ for example:
 ***
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
+
+# WEEK 1
+
+### design: a personal Turtle Wushu variant... write out all the necessary rules or information on some paper (!!!) or type it up and print it out, **no digital rulesets for non-digital games will be accepted**
+
+### play: ANY NON-DIGITAL GAME for at least 15 minutes
+
+### read: chapter 1 of Game Design Workshop by Tracy Fullerton (2nd edition... but 3rd edition is probably similar?)
+
+### journal: week 1 https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-1,-due-Sep-9-(Weds)
