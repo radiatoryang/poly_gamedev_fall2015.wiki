@@ -12,3 +12,12 @@ ADD YOUR RESPONSES BELOW; SIGN YOUR RESPONSE WITH THE NAME YOU USE IN CLASS; DO 
 
 A good game designer/developer must have passion, great communication skills, work well in a team and under pressure, be inspired, have good analysis skills and be creative. These skills are essential because they are heavily needed when producing a game. For example, having communication skills and being inspired (and also having passion) ensure, “the great gameplay you envisioned…is still there in the…final days before…production.” (Fullerton 5). The concept of iteration means that the designer must “design, test, and evaluate the results…throughout the development of your game…improving upon the gameplay…until the player experience meets your criteria.” (Fullerton 14). A non-digital game that I played was chess. Chess is a strategy board game that is played by 2 players. Skills that were important in designing it include: creativity, teamwork and communication skills. These were essential because the designers needed to work well together to create a simple, but in-depth, game.
 -Kevin Kong
+
+***
+
+1.A game designer needs to be many things, but there are standout traits. Firstly, they must love games and play, because if not they will never be able to commit the time necessary to crafting games. Communication is also vital to a game designer, needing “good language skills, a crystal-clear vision, and a well-conceived presentation.” (6)
+2.Iteration is the repeated designing, testing, and evaluation that occurs throughout the development of a game, with the hope of improving each time. This is useful, as Eric Zimmerman writes, “Because the experience of  player cannot ever be completely predicted, […] decisions are based on the experience of the prototype in progress.” (16)
+3.I chose to play “The Floor is Lava” in my apartment, this is where one cannot touch the floor to move. I think it is a simple survival game, with the only incentive to play and not stay still the “reward” of moving. 
+-Sean Kelly
+
+****
