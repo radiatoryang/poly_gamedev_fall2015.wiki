@@ -21,3 +21,10 @@ A good game designer/developer must have passion, great communication skills, wo
 -Sean Kelly
 
 ****
+
+1.A great game designer must have several skills, but some are indispensable. The most important skill is communication, to be able to communicate clearly and effectively and also to be able to become a good listener and compromiser to afford fresh ideas. The game designer also needs to have a passion for games and play and creativity in order to be able to work long and hard to craft innovative games and to follow his vision. To be able to interact with all the different teams and their different ‚languages‘ he needs great teamwork skills to lead the communication between these teams.
+2.Iteration means, that throughout the game development you generate and formulate ideas, test these, even with players / game testers involved and evaluate the results and repeat those steps until the results meet your criteria. 
+3.I played Texas Hold’em Poker, which is a simple poker variant that can be played with up to 9 people at one table. Skills that might have been important to design the game were creativity to define the basic rules like betting, raising and folding and maybe communication, depending if the game was developed by more than one person.
+-Ingo Fisch
+
+****
