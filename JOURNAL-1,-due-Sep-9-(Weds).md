@@ -28,3 +28,7 @@ A good game designer/developer must have passion, great communication skills, wo
 -Ingo Fisch
 
 ****
+
+1. One of the most important traits a game designer must have is good communication skills, so that they can "serve as a sort of universal translator" between all the different teams and groups involved in creating a game.(Fullerton 6) They must also be able to compromise, incase their vision cannot be realized in full, as well as being able to refrain from getting to close their work, so that they do not cause more problems "in the hopes of solving one problem", due to getting to close to own work to see its flaws.(Fullerton 7)
+2. Iteration is the process of creating a idea, testing it, and using the results of the test to immediately either rework, scrap, improve, or continue with a idea, constantly reworking and testing it until you achieve what you wanted. 
+3. I played a card game called palace, where the goal is to simply get rid of all your cards first. The game design skills that were the most important were creativity and iteration, to create the abilities each card has, and to create a structure and rules for the game that allow both skill and luck to play in as a factor, without allowing one to complete dominate the other. -Brian Kravets
