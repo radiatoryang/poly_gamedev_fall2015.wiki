@@ -87,3 +87,12 @@ Game designers and/or developers must possess a myriad of skills; however, some 
 
 3. The game that I played is called "Dobble" but it is also known as "Spot It". It is a simple matching game with 55 cards-each with 8 images- in which the first player to spot a matching image (with that of the center card) to his or her own card, wins the center card; the player with the most cards at the end, wins. From playing the game, it seems that the designers were aiming for an easy-to-learn game that would be playable and attractive to players of all ages. Yet, it is challenging enough that players will remain intrigued and competitive. It's a fast-paced game, so the designers were probably conscious of how long players would be able to/ willing to concentrate while remaining entertained. There aren't many rules, so it gives players the freedom to make their own constraints, to a certain extent. 
 -Kat Park
+****
+1)I found it interesting how extremely similar digital games are to the physical games that came before them. The driving desire to “to learn new skills, to feel a sense of achievement, to interact with friends and family, and sometimes just to pass the time” are reasons to play both digital and physical games. I also took note of the fact that this chapter emphasized how important player experience is in game design and that it should be kept in mind during the entire process of the game development. One of the most important skills to have as a game designer is “the ability to communicate clearly and effectively with all the other people who will be working on your game”.  This makes a lot of sense because it takes many different types of people with different areas of expertise to develop a game. You need a sound engineer and a graphic artist and a programmer at the very least, and if those people can’t communicate effectively producing a coherent game would be nearly impossible. 
+
+2) Iteration is a repetition of a process, when designing games you’ll go through many iterations of the game before you reach the final product. 
+
+3)I played Cards Against Humanity with my roommates last night, which is a game where players complete fill in the blank statements using phrases printed out on black and white cards. Game skills were important to design this game because lots of the phrases have to be able to match up with lots of the blank sentences, so many people would’ve had to work together to develop coherent content 
+
+~Alexis Zerafa
+****
