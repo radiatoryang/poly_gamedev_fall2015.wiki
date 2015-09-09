@@ -27,6 +27,16 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 2 (due 9/14)
+## play: "Go"
+- first, do lessons 1-16 at The Interactive Way to Go (http://playgo.to/iwtg/en/)
+- then, play 2+ matches on a 9x9 board vs. a level 0 AI at http://www.cosumi.net/en/
+
+## read: chapter 2 of Game Design Workshop, on the structure of games
+
+## journal:
+
+
 # WEEK 1
 
 ### NO CLASS ON 9/7 (next monday)
