@@ -28,13 +28,13 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
 # WEEK 2 (due 9/14)
-## play: "Go"
+### play: "Go"
 - first, do lessons 1-16 at The Interactive Way to Go (http://playgo.to/iwtg/en/)
 - then, play 2+ matches on a 9x9 board vs. a level 0 AI at http://www.cosumi.net/en/
 
-## read: chapter 2 of Game Design Workshop, on the structure of games
+### read: chapter 2 of Game Design Workshop, on the structure of games
 
-## journal:
+### journal 2: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-2,-due-9-14
 
 
 # WEEK 1
