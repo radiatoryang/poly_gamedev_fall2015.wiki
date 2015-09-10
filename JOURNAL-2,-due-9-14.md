@@ -8,6 +8,7 @@ add your responses below here
 ***
 
 The formal elements of Go:
+
 Players: 2
 
 Rules: (from the wiki)
