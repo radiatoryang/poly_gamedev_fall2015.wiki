@@ -11,6 +11,7 @@ The formal elements of Go:
 Players: 2
 
 Rules: (from the wiki)
+
 1.	The board is empty at the onset of the game (unless players agree to place a handicap).
 
 2.	Black makes the first move, after which White and Black alternate.
