@@ -65,16 +65,23 @@ Resources: In the online version, each player has an unlimited number of tokens 
 ***
 
 1) Go is a game that appears simple at first, the basic is to place a stone on the board to capture opponents stones and territory. However that is not the truth. The action of putting a single stone down brings in so much depth and purpose to the board as a whole. The stone is either used as a trap, attack, defend, secure, capture. The stones can also connect for future purposes. So really it is a complex game
+
 2) I won against the AI after many tries. It took so long because it took me some time to remember the true objective of the game, taking territory. After that I won swiftly against the AI by 21 points. I simply pushed him out and fortified my territory.
+
 3) a. Players - 2 players(white and black)
+
    b. Rules - Place stones on the board is the game
 	      Black goes first, White gets points advantage because of this
 	      Cannot go into a loop of taking a piece in the same intersection, must wait a turn
 	      Territory and captured stones add up to points
 	     Game ends when both players pass or no other moves can be made
+
    c. Objective - Place stones so as to capture territory on the board for the most points
+
    d. Boundaries - Cannot place stones outside of the board, must be placed on intersections, never on  another stone
+
    e. Procedures - Black goes first by placing a stone, then white and so and so forth. Then it ends with a counting of points or resignation
+
    f. Resources - Stones(black and white)
 
 --Jonghun(Peter) Pak
