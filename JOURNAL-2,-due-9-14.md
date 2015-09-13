@@ -89,5 +89,7 @@ Resources: In the online version, each player has an unlimited number of tokens 
 ***
 
 1) Go is a not a complex game from its basic rules. What makes the game complex is the strategies that the players use in the game.
+
 2) I lost against the AI because I lost track of some of the territories created and lost a few pieces from that. There was a point where neither one of us lost any stones. The game went downhill after the first capture.
+
 3) In Go, there are some formal elements. The players both have to strategically outsmart each other by planning each move carefully and predicting the opponent's next move. Both of the players must follow the base rules but the strategies that they develop around those rules helps determine the winner. The goal of both players is to create as many territories and capture as many pieces as possible. To make the game a bit more difficult, placing your stone in some specific areas is considered illegal. The size of the board also raises/lowers the difficulty to some degree. The players must alternate in taking turns but either side can pass (two consecutive passes ends the game). Even though both players have an infinite amount of stones, they shouldn't treat them as nothing. Losing just one stone can change the pace of the game. -Timothy Seid
