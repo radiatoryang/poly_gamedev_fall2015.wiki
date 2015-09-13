@@ -51,7 +51,9 @@ Go on a first glance seems to be a simple game. After all it is being played on 
 
 ***
 1.Go, at first glance, appears to be a simple game. The rules are fairly basic and are not very difficult to comprehend. When playing the game, it becomes notable that there are many different paths that can be taken, making the game much more complex that what it originally appears. In short, Go is complex not due to rules but to due to options the user has and strategies that can be taken
+
 2.No, I lost the AI horribly and miserably. I tunnel visioned on my pieces thinking about how in 3 turns I could capture this huge chunk of pieces and not really paying attention the moves that the AI was taking. While I thought I was ahead, the AI was always 2 steps ahead of me and foiled my plans before they even came to fruition. When I start the game, I place my pieces in random places, having no real strategy, and often end up on the backfoot, resulting in inevitable loss to the level 0 AI.
+
 3.Players: This game requires 2 players
 Rules: Each turn, a player may place one token on the board. If one player’s tokens surround a group of pieces of the enemy tokens, those tokens are taken off the board. The game ends when both players pass consecutively. 
 Objective: A person’s territory is determined by the number of pieces on the board plus the areas that his pieces surround. Winner is whoever has the most territory.
