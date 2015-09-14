@@ -199,6 +199,8 @@ The AI and I were the players of this Go game since we were in a “curious stat
 “The interactive Way To Go.” The Interactive Way To Go. N.p. n.d. Web. 13 sept. 2015.
 -Ife Lawal
 *-* *-* *-* *-* *-* *-* *-*
+
+****
 *  At first Go seemed like a very simple game. The way the tutorial was laid out made gameplay seem very simple and straightforward, but that was insanely misleading. 
 * I lost against the AI, probably because I was playing at three in the morning but also because I breezed through the tutorial a little too quickly and didn’t concentrate on effective ways to strategize. 
 * There are two players in this game
