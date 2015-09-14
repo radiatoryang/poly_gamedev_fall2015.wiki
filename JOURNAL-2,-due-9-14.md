@@ -7,6 +7,9 @@
 add your responses below here
 ***
 
+Go at first seems like a simple game, but it is not until you play the game and experience first hand then you see how complex it is. The amount of thinking and strategy require to play the game effectively is pretty astonishing. After playing a few rounds, I can see a recurring style in some players which goes from attempting to capture your opponent to trying and main the most territory. I did win against the AI, although I had some difficulty at first. As for formal elements, two players max, objectives seem to range from ‘control’, controlling the most territory possible at the end of the game and ‘capture’ as you can capture your opponent’s pieces and wipe them off the map. The boundaries and rules of game pretty much set a good system. I’m sure there are a few hiccups here and there but in the online version, I could not find any such as trying to break the whole “back to back capturing” rule. The Resources are of course, your movement pieces as you try to maintain all of your pieces as well as capture territory. - Luciano E. Del Valle
+
+***
 The formal elements of Go:
 
 Players: 2
