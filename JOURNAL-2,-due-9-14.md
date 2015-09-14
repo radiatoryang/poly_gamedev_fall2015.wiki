@@ -185,3 +185,14 @@ Procedures: Player one places a stone on the board and player two will react (un
 Resources: The black and white stones would be a resource (even though they are not scarce) they provide the players with an object necessary to achieve his or her end goal. 
 
 Kat Park
+*******
+
+The rules/procedures of how Go is played are simple to understand: two players (black and white) take turns, placing one stone on the board at a time, a stone must be placed on the intersection of the vertical and horizontal lines, once a stone is placed, you can’t move it, although under some conditions it may be removed (“The Interactive Way To Go”). Yet when these rules are put in place with the boundary of the board, the conflict between players, and the outcome of only one player scoring more points on the board, the game play gets much more complex. This creates a series of moves that go beyond the simple play of putting down one piece at a time and starts going into the realm of thinking ahead for more favorable outcomes, in other words the long game.
+
+At first when playing level 0 AI I tried using my brain and I lost, thinking that I was overthinking things I tried random movements to start off then went into strategic play, sadly I still lost, this was very VERY depressing. As a player in this game, really understanding the possible big moves presented in “The Interactive Way to Go” matters significantly when playing against AI. While I was making simplistic moves that SCREAMED my intent the AI made more subtle moves creating double eyes to protect itself and using ladders to capture me. This was further pronounced to me when I reviewed the game play for one of my games and saw how I was moving relative to what moves I should have made, which would have been better in the long run, through this I really saw what the tutorials for in-depth play were trying to bring home.
+
+The AI and I were the players of this Go game since we were in a “curious state of affairs in which one adopts rules which require one to employ worse rather than better means for reaching an end,” (Fullerton 28) which was in our case placing our pieces one at a time on the board along the intersection of the lines, an example of the formal element of rules in the game of go, when we could just easily throw pieces on the board and be done with it. So even though the objective was to gain as much points by removing your opponent’s pieces, we put ourselves in the “magic circle” of the board to create a boundary, in this case a 9x9 board, to play on. Then we placed our resource, a little stone piece(white or black depending on the player), on to the board one turn at a time, or skipped our turn if we could not set a piece or did not want to set a piece. Through this procedure the AI and I played a few games of Go.
+
+“The interactive Way To Go.” The Interactive Way To Go. N.p. n.d. Web. 13 sept. 2015.
+-Ife Lawal
+*-* *-* *-* *-* *-* *-* *-*
