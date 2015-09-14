@@ -172,3 +172,14 @@ Rules:
 
 
 ***
+
+
+1) I would argue that GO is a complex game because of the multitude of options the players have. While the objective of the game is simple- trap your opponent and collect their pieces, the gameplay itself demands that the players know how to strategize and think quickly since the moves are, for the most part, unpredictable. The game requires players to be very calculated. And while there aren't very many rules to the game, there are several scenarios to think about that can be quite overwhelming for beginners. 
+2) I lost both times to the AI. While I was playing, I was still pretty confused about where to move and how to predict the possible plays from the AI. I think that this is something I would get better at with practice- much like with other games. I kept losing because I would think that I've blocked the AI's ability to trap me, but there was always another space for the opponents stone. I was also a bit distracted, and this game requires a lot of observation and patience. 
+
+3) Players: 2 players (one AI/ one person or 2 people). 
+Rules: Each player can play one stone per turn. 
+Objectives: Surround opponent's stone and steal their pieces.
+Boundaries: Physical boundary of the board. In this case- the physical boundary was the board on the computer screen. 
+Procedures: Player one places a stone on the board and player two will react (unless player one skips a turn). In which case, player two will have to place a stone on the board, else the game will end.
+Resources: The black and white stones would be a resource (even though they are not scarce) they provide the players with an object necessary to achieve his or her end goal. 
