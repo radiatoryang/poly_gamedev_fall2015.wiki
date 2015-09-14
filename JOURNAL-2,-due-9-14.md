@@ -115,3 +115,15 @@ Initially, when I saw the idea of "Go", I did not think it would be too complex.
 
 --Jeton Koka
 *****
+
+When first reading the rules of Go, the game seems rather simple – the game only has 3 rules: there are two players who take turns placing stones on the board, a stone must be placed on an intersection of lines, and once a stone is placed it cannot be removed except under certain conditions. Simple enough, except that with the nature of these types of games there are always many different play scenarios that may happen, which really draw out a complexity of the previously simple rules. The game suddenly requires much more thought to be played.  
+When playing against the AI, I lost my first game. While I tried my best to keep track of the situation at all times, I was unable to notice all of the times I was an Atari. Upon playing my second game, I tried better to notice when I had an advantage on the board. That almost never happened. At one point the game had angered me that I was seemingly unable to ever take the opponents pieces, that I gave up.
+* Players: 2
+* Rules: 
+	1.  Players take turns placing stones on the board
+	2. Stones must be placed on an intersection of lines
+	3. Once a stone is placed, it cannot be removed except under certain conditions
+* Objectives: Have more stones on the game board by the end of the game than your opponent
+* Boundaries: Usually a 19x19 line board, though beginners usually play on 9x9 or 13x13
+* Procedures: Each player takes a turn placing one tile on the board, with black making the first move.
+* Resources: Black and white stones
