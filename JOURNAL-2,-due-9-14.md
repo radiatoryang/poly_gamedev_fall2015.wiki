@@ -131,3 +131,29 @@ When playing against the AI, I lost my first game. While I tried my best to keep
 -Matt Gitlin
 
 ****
+
+At first sight Go seems to be a simple game. There are only four basic rules that are easy to learn and only stones to place on a grid. Even different skill levels of the players can be balanced by allowing the weaker player to place two or more stones before the game starts to compensate the difference. But in fact, it is a very complex game. The required skills for playing GO successful are strategy, tactics and observation. The number of playable / possible games (10^721) exceeds the playable games in chess (10^120) by far. Until today no one has succeeded to develop a software that is able to win against a professional or even a skilled amateur GO player on a 19*19 board, when the game is played without handicap. 
+
+I did not only not win against the AI, I lost badly. It did not matter what board size I chose or what CPU strength.  At first, I never played Go before, but second, I made the mistake that I only reacted to the current situation and did not plan a few moves in advance like while playing chess.
+
+Objective:
+The player with the higher score wins the game. The score represents the sum of the points for the area the player enclosed with his stones and the points the player gets for capturing the enemy’s stones by surrounding them.
+
+Boundaries:
+The boundaries of the game are the board size, which can be up to 19*19 and the remaining free intersections of the horizontal and vertical lines.
+
+Procedure:
+When Go is played with handicap, the weaker player begins to place the additional stones first. After that, black begins the game by placing the first stone, then the stones will be placed alternately. During the game the players conquer as much territory as possible and try to capture the enemy’s stones by surrounding them. The game ends, when there is no more territory left that can be surrounded or when there are no more stones left that can be captured.
+
+Resources:
+The number of stones is basically unlimited, but in practice a Go game is usually played with 180 stones of each color.
+
+Rules:
+There are only 4 basic rules to play Go. 
+Rule ‘Alternately Moves’: At the beginning of the game the board is empty (except for handicap). Black begins the game. The players move alternately. The player who’s turn, places a stone or passes to his opponent. Unlike chess, players do not have to do a move. When the two players passed consecutively, the game ends.
+
+Players: Usually played by 2 players, but there are variants with different player numbers.
+
+-Ingo Fisch
+
+***
