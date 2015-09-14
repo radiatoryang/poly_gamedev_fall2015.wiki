@@ -157,3 +157,18 @@ Players: Usually played by 2 players, but there are variants with different play
 -Ingo Fisch
 
 ***
+
+Go is interesting because it takes very simple mechanics and is open-ended enough to be a very complex game when put into the right hands. It could be argued that it is a simple game, because in theory one could not think about strategy and place a piece down randomly on their board, but it could also be argued that it is very complex -- because it is seemingly so simple, one can bluff or outplay opponents by thinking of possible moves they may make. I did not win against the AI, I was completely outplayed twice. I think this is because I was thinking of winning with one larger "shape" while the computer took my pieces' vulnerability and tore me apart.
+Players: 2 (human or AI)
+Rules:
+ Two players (black and white) take turns, placing one stone on the board at a time.
+ A stone must be placed on the intersection of the vertical and horizontal lines.
+ Once a stone is placed, you can't move it, although under some conditions it may be removed. (from http://playgo.to/iwtg/en/)
+ Objectives: Control as much board space as possible
+ Boundaries: Pieces may be placed on intersecting lines on the board
+ Procedures: Each player alternates placing a piece, black moves first
+ Resources: Black and white pieces
+-Sean Kelly
+
+
+***
