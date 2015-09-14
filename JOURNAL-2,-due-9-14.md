@@ -199,3 +199,14 @@ The AI and I were the players of this Go game since we were in a “curious stat
 “The interactive Way To Go.” The Interactive Way To Go. N.p. n.d. Web. 13 sept. 2015.
 -Ife Lawal
 *-* *-* *-* *-* *-* *-* *-*
+*  At first Go seemed like a very simple game. The way the tutorial was laid out made gameplay seem very simple and straightforward, but that was insanely misleading. 
+* I lost against the AI, probably because I was playing at three in the morning but also because I breezed through the tutorial a little too quickly and didn’t concentrate on effective ways to strategize. 
+* There are two players in this game
+* The rules seem relatively simple, participants place stones on the intersections of the lines on the board. Once a stone is placed it cannot be moved except under some conditions. 
+* The overarching objective of Go is to create a territory that is larger than your opponents. 
+* The board creates the boundary for this game. 
+* Players proceed to make their territory larger by capturing stones. In order to do this one must surround one of their opponents stone on four sides. A player can escape being trapped by placing their own stone in the way of their opponents. 
+* The stones are the main resource available in this game.
+
+-Alexis Z.
+****
