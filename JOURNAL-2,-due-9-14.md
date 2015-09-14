@@ -93,3 +93,25 @@ Resources: In the online version, each player has an unlimited number of tokens 
 2) I lost against the AI because I lost track of some of the territories created and lost a few pieces from that. There was a point where neither one of us lost any stones. The game went downhill after the first capture.
 
 3) In Go, there are some formal elements. The players both have to strategically outsmart each other by planning each move carefully and predicting the opponent's next move. Both of the players must follow the base rules but the strategies that they develop around those rules helps determine the winner. The goal of both players is to create as many territories and capture as many pieces as possible. To make the game a bit more difficult, placing your stone in some specific areas is considered illegal. The size of the board also raises/lowers the difficulty to some degree. The players must alternate in taking turns but either side can pass (two consecutive passes ends the game). Even though both players have an infinite amount of stones, they shouldn't treat them as nothing. Losing just one stone can change the pace of the game. -Timothy Seid
+
+
+
+
+
+***  
+Initially, when I saw the idea of "Go", I did not think it would be too complex. Typically these types of games (chess, checkers, etc) have a relatively quick learning curve after you have learned the basic rules and concepts. Go, on the other hand, was completely different for me. While I understand the rules almost fully, as they were not that complex, actually applying the rules to the game was difficult. I had some difficulty on the 43 Kyu problems and it took me a while to figure it out. After completing the guide, I went to face the AI. I saw that it was level 0, so I thought to myself that it couldn't be that bad. My initial strategy was to surround the largest area of pieces so I would have the advantage when I occupied the playing board, but the AI would always ruin my plans. No matter where I would place my piece, it would place it so I could not complete my intended next move. . I think what makes Go a hard game is its outcome. I say this because you can't anticipate what's going to happen from the beginning or even the middle because of all the different combinations that are possible. I say this from experience after playing with the AI. There are quite a lot of formal element examples in Go. 
+
+1. According to Game Design Workshop, "Players are active, they make decisions, they are invested, they are potential winners—they are a very distinct subset of people. To become a player, one must voluntarily accept the rules and constraints of a game" (Fullerton 28). An example in Go would be that there are only "two players (black and white).” If players do not accept this constraint, they cannot play (http://playgo.to/iwtg/en/). 
+
+2. Rules are an essential building block of games. Without them, there would be no order and players would do whatever they want--essentially rendering the term "game" useless. "Experience. If you don’t follow the rules, in a very real way, you are no longer playing the game" (Fullerton 30). An example of a rule in Go would be "a stone must be placed on the intersection of the vertical and horizontal lines" (http://playgo.to/iwtg/en/).
+
+3. Objectives, in a sense, give meaning to a game. “In games, however, the objective is a key element without which the experience loses much of its structure, and our need to work toward the objective is a measure of our involvement in the game” (Fullerton 29). An example of this in Go would be "to make your "territory" larger than that of your opponent" (http://playgo.to/iwtg/en/)
+
+4. Boundaries, like rules, limit the player so they don’t break the game and in a sense, makes the game more difficult/interesting. In Go, the players are bounded by the size of the board they choose. In my case, I was bounded to a 9x9 grid that I could not cross beyond because, like Quake, the “underlying code” prevented me too (Fullerton 32). 
+
+5. Procedures, according to Fullerton, are “detailed instructions on what players can do to achieve the game objectives.” Moreover, Fullerton goes on to say, “They guide player behavior, creating interactions that would probably never take place outside the authority of the game. They are methods of playing, such as the following: “placing one stone on the board at a time.”
+
+6. Resources, according to Fullerton, are “certain objects that seem to hold a rather high value for the players in reaching their objectives” (Fullerton 30). Resources in Go would be the black and white stones.
+
+--Jeton Koka
+*****
