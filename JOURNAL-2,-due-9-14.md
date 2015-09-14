@@ -183,3 +183,5 @@ Objectives: Surround opponent's stone and steal their pieces.
 Boundaries: Physical boundary of the board. In this case- the physical boundary was the board on the computer screen. 
 Procedures: Player one places a stone on the board and player two will react (unless player one skips a turn). In which case, player two will have to place a stone on the board, else the game will end.
 Resources: The black and white stones would be a resource (even though they are not scarce) they provide the players with an object necessary to achieve his or her end goal. 
+
+Kat Park
