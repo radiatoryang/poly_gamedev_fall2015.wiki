@@ -127,6 +127,7 @@ When playing against the AI, I lost my first game. While I tried my best to keep
 * Boundaries: Usually a 19x19 line board, though beginners usually play on 9x9 or 13x13
 * Procedures: Each player takes a turn placing one tile on the board, with black making the first move.
 * Resources: Black and white stones
+
 -Matt Gitlin
 
 ****
