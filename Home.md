@@ -27,6 +27,12 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 3 (due 9/21)
+
+### journal 3: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-3,-due-Sept-21
+
+### design and develop: a finalized ruleset for your group game. **BRING A PRINT-OUT OR WRITTEN COPY OF THE RULESET TO CLASS** . I highly recommend coordinating over Slack, and meeting in-person. Meeting in-person goes much faster because you all have things to do; designing a game via e-mail or chat takes much longer because everyone is distracted.
+
 # WEEK 2 (due 9/14)
 ### reminder: join the class Slack at https://polygamedevfall2015.slack.com/
 
