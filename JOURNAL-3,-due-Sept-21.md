@@ -13,9 +13,9 @@ add your responses below here
 * M stands for Mechanics, and refers to the parts that make up the game. D stands for dynamics, which refers to what players observe during gameplay (and how the mechanics play out). A stands for aesthetics, which is the emotional tone that the game instills in players.
 
 * Some examples that they give throughout the paper include:
-	2 six-sided die determining the average time it would take a player to progress in Monopoly
-	How leaders become increasingly wealthy and can penalize players with more and more effectiveness (in Monopoly).
-	How people who are falling behind tend to get poorer and poorer exponentially. 
+	* 2 six-sided die determining the average time it would take a player to progress in Monopoly
+	* How leaders become increasingly wealthy and can penalize players with more and more effectiveness (in Monopoly).
+	* How people who are falling behind tend to get poorer and poorer exponentially. 
 
 * I’ll analyze my morning commute in terms of MDA. The mechanics of my commute include my metro card, myself, my school bag, the subway, and other commuters.  The dynamics of my commute weighs heavily on when the train is coming relative to when I get into the subway. There’s also the possibility of other commuters blocking the stairs when leaving the subway, causing me to miss the train. I also have to make a transfer, which changes the dynamics of my ride. The aesthetic of my ride changes daily, sometimes my mood is defeated and stressed, other days I’m content and happy as a result of my commute. 
 
