@@ -37,7 +37,17 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 I highly recommend coordinating over Slack, and meeting in-person. Meeting in-person goes much faster because you all have things to do; designing a game via e-mail or chat takes much longer because everyone is distracted.
 
-    
+### YOUR RULESET (PRINTED / WRITTEN OUT, NEXT WEEK) MUST ANSWER ALL OF THESE QUESTIONS
+
+1. Game title, names of designers
+2. How many players
+3. What materials we need to play
+4. The goal(s) for the player(s)
+5. Setup instructions
+6. How to play, procedures
+7. How to know when the game is over (outcomes)
+
+     
        
 # WEEK 2 (due 9/14)
 ### reminder: join the class Slack at https://polygamedevfall2015.slack.com/
