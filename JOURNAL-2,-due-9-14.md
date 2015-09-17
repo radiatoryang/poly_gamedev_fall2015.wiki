@@ -4,7 +4,10 @@
 - identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
 
 ***
-add your responses below here
+Go is a complex game with some simple rules. It has like infinite tactics to play against the opponent. So there is never a prefect way to play with it because different people may come up a good. Playing Go also needs a clear mind in seeing the "big picture" of the game, and use it to predict what movement should you and the opponent would play in the follow a few movements.
+I win the AI easily because I learnt to play this game since 5 years old.
+Playing Go requires two players. Each player would control a color, black or white, of kits. Two players will use these kits to put capture some spot on the grid board, and who end up with more space on the board will win. The grid board has many square grid that usually is 19 by 19 lines. Kits will be placed at the cross-section on the board. Each time, a player can only place one kit on it, and if kit(s) is surrounded by other color from all direction will be remove on the board. Game will not end until the board is fulfill by kits, or one of the players quit.
+Edwin(Xinling) Li
 ***
 
 Go at first seems like a simple game, but it is not until you play the game and experience first hand then you see how complex it is. The amount of thinking and strategy require to play the game effectively is pretty astonishing. After playing a few rounds, I can see a recurring style in some players which goes from attempting to capture your opponent to trying and main the most territory. I did win against the AI, although I had some difficulty at first. As for formal elements, two players max, objectives seem to range from ‘control’, controlling the most territory possible at the end of the game and ‘capture’ as you can capture your opponent’s pieces and wipe them off the map. The boundaries and rules of game pretty much set a good system. I’m sure there are a few hiccups here and there but in the online version, I could not find any such as trying to break the whole “back to back capturing” rule. The Resources are of course, your movement pieces as you try to maintain all of your pieces as well as capture territory. - Luciano E. Del Valle
