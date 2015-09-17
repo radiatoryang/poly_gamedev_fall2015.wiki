@@ -7,7 +7,11 @@
 - analyze an everyday activity (calling your parents, going to the airport, taking the subway, going to the supermarket, going on a date) in terms of MDA
 
 ***
-add your responses below here
+M-Mechanics: the consisting elements or parts of a game. 
+D-Dynamics: Player's performance or result through the mechanics. 
+A-Aesthetics: Player's feeling and outcome during or after the gameplay.
+
+
 ***
 
 * M stands for Mechanics, and refers to the parts that make up the game. D stands for dynamics, which refers to what players observe during gameplay (and how the mechanics play out). A stands for aesthetics, which is the emotional tone that the game instills in players.
