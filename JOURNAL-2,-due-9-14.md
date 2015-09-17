@@ -9,6 +9,7 @@ Go is a complex game with some simple rules. It has like infinite tactics to pla
 I win the AI easily because I learnt to play this game since 5 years old.
 
 Playing Go requires two players. Each player would control a color, black or white, of kits. Two players will use these kits to put capture some spot on the grid board, and who end up with more space on the board will win. The grid board has many square grid that usually is 19 by 19 lines. Kits will be placed at the cross-section on the board. Each time, a player can only place one kit on it, and if kit(s) is surrounded by other color from all direction will be remove on the board. Game will not end until the board is fulfill by kits, or one of the players quit.
+
 Edwin(Xinling) Li
 ***
 
