@@ -11,7 +11,13 @@ M-Mechanics: the consisting elements or parts of a game.
 D-Dynamics: Player's performance or result through the mechanics. 
 A-Aesthetics: Player's feeling and outcome during or after the gameplay.
 
+Example of Dynamics:
+- Different objective in the Babysitting game such as instead of "winning" or "competition", making baby express the emotion is primarily. 
+- Let player feel more challenge by changing single to multiple interactions with characters. 
+- Help poor player to catch up the average or rich by giving them extra bonus and reward, or penalizing rich player with a higher tax.
 
+In term of MDA, the Mechanics of going to supermarket may contains myself as the buyer, the supermarket, money, the products, etc. The 
+Edwin(Xinling) Li
 ***
 
 * M stands for Mechanics, and refers to the parts that make up the game. D stands for dynamics, which refers to what players observe during gameplay (and how the mechanics play out). A stands for aesthetics, which is the emotional tone that the game instills in players.
