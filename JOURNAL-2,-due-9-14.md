@@ -4,9 +4,11 @@
 - identify 1 example of each formal element in Go: Players, Rules, Objectives, Boundaries, Procedures, Resources
 
 ***
-   Go is a complex game with some simple rules. It has like infinite tactics to play against the opponent. So there is never a prefect way to play with it because different people may come up a good. Playing Go also needs a clear mind in seeing the "big picture" of the game, and use it to predict what movement should you and the opponent would play in the follow a few movements.
-   I win the AI easily because I learnt to play this game since 5 years old.
-   Playing Go requires two players. Each player would control a color, black or white, of kits. Two players will use these kits to put capture some spot on the grid board, and who end up with more space on the board will win. The grid board has many square grid that usually is 19 by 19 lines. Kits will be placed at the cross-section on the board. Each time, a player can only place one kit on it, and if kit(s) is surrounded by other color from all direction will be remove on the board. Game will not end until the board is fulfill by kits, or one of the players quit.
+Go is a complex game with some simple rules. It has like infinite tactics to play against the opponent. So there is never a prefect way to play with it because different people may come up a good. Playing Go also needs a clear mind in seeing the "big picture" of the game, and use it to predict what movement should you and the opponent would play in the follow a few movements.
+
+I win the AI easily because I learnt to play this game since 5 years old.
+
+Playing Go requires two players. Each player would control a color, black or white, of kits. Two players will use these kits to put capture some spot on the grid board, and who end up with more space on the board will win. The grid board has many square grid that usually is 19 by 19 lines. Kits will be placed at the cross-section on the board. Each time, a player can only place one kit on it, and if kit(s) is surrounded by other color from all direction will be remove on the board. Game will not end until the board is fulfill by kits, or one of the players quit.
 Edwin(Xinling) Li
 ***
 
