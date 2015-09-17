@@ -21,3 +21,14 @@ add your responses below here
 
 -Alexis Z.
 ***
+
+1) Mechanics are the actions and control that a designer or developer allows the player to do. The basic principles and framework of the game. Rules, boundaries, and how to play the game are mechanics.
+Dynamics are how people interpret and use the mechanics in a gameplay scenario, such as strategy or abuse of rules.
+Aesthetics are how a player feels and reacts toward a game, whether they will play a game for social fellowship, exploration, challenge, or other positive feelings.
+
+2) Dynamics of a game can include time pressure for challenge, sharing information between friends for fellowship, or a more individualized experience to promote self-discovery. Getting to class is a situation where I experience many of these dynamics. First I feel fellowship with my roommates as we all struggle to wake up in the morning, then the challenge of a time constraint and getting to class on time, and lastly expression while I try to create and think of new ideas in class.
+
+-Sean Kelly
+
+***
+
