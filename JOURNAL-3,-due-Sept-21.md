@@ -75,6 +75,7 @@ Mechanics:
       *	The train conductor who controls the train so that I can get off at Jay street, Metrotech
 
 Dynamics:
+
       *	The variety of interesting events that happen as a result of people moving around in the subway system (lots of pushing and shoving during rush hour, etc.)
       *	Overcrowding, which means that I become squished in between two strangers on a train.
       *	The trains coming later which increases the wait time.
@@ -82,12 +83,16 @@ Dynamics:
       *	The quality of the products that the vendor has in the subway.
       *	The price of the products that the vendor has in the subway
       *	The amount of money on my metro card which affects whether I even get in the subway in the first place
+
 Aesthetics:
+
       *	Waiting a long time for the train to come which gets me annoyed sometimes
       *	Getting on a packed train and being squished between two strangers is awkward because the laws of personal space (bubble space) is being broken right now.
       *	The entertainers provide sometimes good and sometimes bad entertainment which can get me in either a good mood or an impatient mood
       *	The vendors sell me stuff I want so that is convenient for me and that makes me feel good and will also make me want to go back to that vendor for more of his products
-      *	The vendors never really seem to be out of stock with anything which makes me happy and convinces me to buy more product from them     - Granville Jones
+      *	The vendors never really seem to be out of stock with anything which makes me happy and convinces me to buy more product from them     
+
+- Granville Jones
 
 ***
 
