@@ -48,3 +48,41 @@ The MDA of a game stands for its mechanics, dynamics and aesthetics. The mechani
 An example of dynamics that was mentioned in the paper is the usage of statistics of numbers being rolled on 2 six-sided die in a game such as Monopoly. This dynamic is used to “determine the average time it will take a player to progress…given the probability of various rolls.”  (Hunicke, LeBlanc, Zubek 3). Another example of dynamics that is mentioned in the paper is creation of certain strategies such as bluffing in card games that have mechanics such as betting or card shuffling. A third example of dynamics that is mentioned in the paper is the design of a Babysitting game for children ages 3-7. With this age group in mind, the dynamics of the game would not focus on winning but rather to “express emotions like surprise, fear, and anticipation.” (Hunicke, LeBlanc, Zubek 4).
 
 An everyday activity that can be analyzed in terms of mechanics, dynamics and aesthetics is cooking. The mechanics behind cooking would be the materials, and ingredients, equipment, etc. The dynamics of cooking would include the way certain things could be cooked, the freshness of the ingredients. Finally the aesthetics of cooking would include the anticipation (sensation) of the end result, curiosity (experimenting with different methods of cooking), or challenge (when trying a new recipe). -Kevin Kong
+
+***
+
+M stand for Mechanics. The Mechanics of a game are the parts or elements that are a part of the game (like the green pipes and the koopa troopas in a Mario game). 
+D stands for dynamics. The Dynamics describes the experience or the player’s gameplay as a result of the mechanics being in that particular game (like how the mechanics affect the game). 
+The A stands for Aesthetics which is basically how the player feels while playing the game.
+Example of Dynamics:
+      •	How a pair of 6-sided die can determining how long it takes the player to progress in monopoly (reach around the board to get to the “Go” and get richer)
+      •	As the Leaders in Monopoly get increasingly richer, they can “Penalize players with increasing effectiveness” (Hunicke, LeBlanc, Zubek 4) which basically means that the players who are winning will always be winning in terms of a game like monopoly or other games that have the potential to create a permanent win/lose gap of that caliber.
+      •	As the Players become poorer in a game of monopoly they can’t really increase their wealth. Instead, they become poorer and poorer which only widens the gap between the poor and the rich.
+
+My subway ride experience to school:
+Mechanics:
+      •	The metro card I used to get into the subway
+      •	The people in the subway
+      •	The vendors in the subway
+      •	The products that the vendors have in the subway
+      •	The entertainers in the subway that “entertain” us against our will
+      •	The beggars always begging for money
+      •	The train conductor who controls the train so that I can get off at Jay street, Metrotech
+
+Dynamics:
+      •	The variety of interesting events that happen as a result of people moving around in the subway system (lots of pushing and shoving during rush hour, etc.)
+      •	Overcrowding, which means that I become squished in between two strangers on a train.
+      •	The trains coming later which increases the wait time.
+      •	The variety of the products that the vendor has in the subway
+      •	The quality of the products that the vendor has in the subway.
+      •	The price of the products that the vendor has in the subway
+      •	The amount of money on my metro card which affects whether I even get in the subway in the first place
+Aesthetics:
+      •	Waiting a long time for the train to come which gets me annoyed sometimes
+      •	Getting on a packed train and being squished between two strangers is awkward because the laws of personal space (bubble space) is being broken right now.
+      •	The entertainers provide sometimes good and sometimes bad entertainment which can get me in either a good mood or an impatient mood
+      •	The vendors sell me stuff I want so that is convenient for me and that makes me feel good and will also make me want to go back to that vendor for more of his products
+      •	The vendors never really seem to be out of stock with anything which makes me happy and convinces me to buy more product from them     - Granville Jones
+
+***
+
