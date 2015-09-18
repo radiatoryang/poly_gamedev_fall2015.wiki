@@ -65,6 +65,7 @@ Example of Dynamics:
 
 My subway ride experience to school:
 Mechanics:
+
       *	The metro card I used to get into the subway
       *	The people in the subway
       *	The vendors in the subway
