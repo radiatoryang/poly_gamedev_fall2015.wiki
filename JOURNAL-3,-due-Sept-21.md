@@ -60,9 +60,7 @@ The A stands for Aesthetics which is basically how the player feels while playin
 Example of Dynamics:
 
       * How a pair of 6-sided die can determining how long it takes the player to progress in monopoly (reach around the board to get to the “Go” and get richer)
-
       *	As the Leaders in Monopoly get increasingly richer, they can “Penalize players with increasing effectiveness” (Hunicke, LeBlanc, Zubek 4) which basically means that the players who are winning will always be winning in terms of a game like monopoly or other games that have the potential to create a permanent win/lose gap of that caliber.
-
       *	As the Players become poorer in a game of monopoly they can’t really increase their wealth. Instead, they become poorer and poorer which only widens the gap between the poor and the rich.
 
 My subway ride experience to school:
