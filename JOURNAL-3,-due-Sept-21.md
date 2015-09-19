@@ -96,3 +96,17 @@ Aesthetics:
 
 ***
 
+1.M stands for Mechanics which basically means the rules, the boundaries; the options given to the player for the game.
+
+  D stands for Dynamics. Dynamics is how the player goes about playing the game; one may call it strategy or gameplay. The player creates new experiences and exposes more aspects of the game by playing around with the mechanics.
+
+  A stands for Aesthetics. It is the emotional response by the player or the group in response to the dynamic of the game. A “challenge is created by things like time pressure and opponent play”(MDA, pg 3) The game itself has a tone or purpose that aesthetics brings out.
+
+2.One example of dynamics they give is the dice roll in monopoly affecting the gameplay
+Another example is “the mechanics of card games include shuffling, trick-taking and betting ñ from which dynamics like bluffing can emerge”(MDA, pg.4)Final example is how the gap between the rich and the poor in monopoly would continue to grow because the gap exists.
+
+3.Sleeping can be put into terms of MDA, the mechanics of this activity would involve positioning, time, and bed. The dynamic of this activity would be dreams(good or bad), interruptions such as sounds or things needed to be done. The aesthetics of sleeping changes all the time depending the dynamics, I can be frustrated with noises from my sister or brothers, I can be satisfied and well rested if I have no dreams. Confused if woken up in the middle of the night by a dream.
+
+-Jonghun(Peter) Pak
+
+***
