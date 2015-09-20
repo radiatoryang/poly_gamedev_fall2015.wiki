@@ -110,3 +110,25 @@ Another example is “the mechanics of card games include shuffling, trick-takin
 -Jonghun(Peter) Pak
 
 ***
+
+**M**echanics - how the game works as per how the developer set it up (rules, interactions, etc).
+**D**ynamics - how the players make use of the mechanics whilst playing a game.
+**A**esthetics - the emotions and feelings a player has whilst playing a game.  
+
+Examples of dynamics from the reading:
+* time pressure and oppoenent play
+* systems for purchasing, building or earning game items
+* encouraging team play by supplying winning conditions that are more difficult to acheive alone
+
+Everyday activity:  
+Preparing for school/work in the morning
+
+**M**echanics - Using a toothbrush, taking a shower, putting on clothes
+
+**D**ynamics - Brushing my teeth while the shower warms up, which clothes to wear each morning
+
+**A**esthetics - Feeling well rested after waking up, feeling clean and refreshed after showering/brushing my teeth
+
+-Matt Gitlin
+
+***
