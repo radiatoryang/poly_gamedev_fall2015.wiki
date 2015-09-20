@@ -132,3 +132,10 @@ Preparing for school/work in the morning
 -Matt Gitlin
 
 ***
+
+Mechanics stands for the base rules of a game and how each works individually, while Dynamics stands for how the rules of the game affect how the player plays and how each rule affects the other rules. Aesthetics stands for the actually player experience, and how the player is affected by the game. 
+
+Three examples of dynamics would be "sharing information across" members of a team, the use of multiple dice for pacing, or making win conditions that are hard to achieve alone, like "capturing an enemy base".( Pg. 3)
+
+Reading a book can be broken down in terms of MDA, with the mechanics being the page numbers and chapters, along with the vocabulary used. The dynamics would be the rate at which the book is read, what page or chapter the reader can start on. The aesthetics would be the emotion and interest the book invokes in the reader. 
+-Brian Kravets
