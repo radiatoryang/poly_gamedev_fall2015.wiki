@@ -112,7 +112,7 @@ Another example is “the mechanics of card games include shuffling, trick-takin
 ***
 
 **M**echanics - how the game works as per how the developer set it up (rules, interactions, etc).  
-**D**ynamics - how the players make use of the mechanics whilst playing a game.
+**D**ynamics - how the players make use of the mechanics whilst playing a game.  
 **A**esthetics - the emotions and feelings a player has whilst playing a game.  
 
 Examples of dynamics from the reading:
