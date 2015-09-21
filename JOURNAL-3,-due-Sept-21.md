@@ -145,6 +145,7 @@ Reading a book can be broken down in terms of MDA, with the mechanics being the 
 ***
 
 Mechanics, in my opinion, it is the structure of how a game is designed, with the actual implementation being the actions that are afforded to a player within the game. It is the rule-set of the game, the underlying details of the game that make playing possible. Dynamics are the result of the mechanics in response to the goal of the game. More specifically, it is how the player reacts and uses the mechanics of the game, in a way that complies with the rules of the game, to win the game. Aesthetics refer to the emotional response instilled into the game by the player--it is the experience of the player as he plays the game. Some examples of dynamics throughout the text would be the following:
+
 1. "...the mechanics of card games include shuffling, trick-taking and betting--from which _**dynamics**_
 _**like bluffing can emerge**_" (Hunicke et al 4). Inherently, card games do _not_ include tactics like bluffing or "poker faces." However, in the hopes of winning, we incorporate such tactics in response to the mechanics to increase the probability of us succeeding.
 2. "The mechanics of shooters include weapons, ammunition and spawn points--_**which**_
