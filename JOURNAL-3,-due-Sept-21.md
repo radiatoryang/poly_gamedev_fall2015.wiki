@@ -234,3 +234,18 @@ Aesthetics:
 	-Expression: Through talking about yourself, what you order, and how much you pay
 	-Fellowship: It takes two to talk and not have an uncomfortable night for the both of you
 ***** Ife Lawal
+
+******
+1.	M – Mechanics: Rules, actions, and game pieces that the creators have built into the game for the player to use. 
+        D – Dynamics: Strategies and ways that the players take advantage of the rules of the game.
+        A – Aesthetics: Feelings that the player experiences through and after the game.
+2.	Examples of Dynamics:
+   1. Richer players in Monopoly get richer while the poorer players get poorer.
+   2. In the Babysitter game, adding additional characters makes the player pick which characters to interact          with.
+   3. The results of how the dice are rolled in Monopoly determines the games’ length. 
+3.	Going to the Supermarket:
+   1. Mechanics: Food on the shelves, cart, baskets, money, cash registers.
+   2. Dynamics: Picking either cart or basket, determining best way to maneuver around the market, which foods to take or not take, budget, when to go finish purchase
+   3. Aesthetics: Depending on whether the price of an item is large or small, I could feel outraged or pleased. Similarly, I could feel frustrated while on line or being in a cluttered aisle or pressured due to time or money constraints.  
+
+-- Kevin Peng
