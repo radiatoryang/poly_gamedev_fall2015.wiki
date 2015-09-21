@@ -218,3 +218,15 @@ The AI and I were the players of this Go game since we were in a “curious stat
 
 -Alexis Z.
 ****
+Go is a complex game even though the rules are simple. The rules lend way to infinite strategies and the game plays itself out a different way every time it is played.
+
+I did not win against the AI because I am inexperienced with the game and did not think far enough ahead in my strategies.
+
+Players: white and black
+Rules: each player places a stone on an intersection of lines. Capture stones by surrounding enemy stones with your own.
+Objectives: to get territory on the board and capture the other player's stones 
+Boundaries: the board
+Procedures: Players take turns after each other by placing their stones on the board
+Resources: the stones
+
+- Michelle Grossman
