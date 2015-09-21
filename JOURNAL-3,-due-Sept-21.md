@@ -133,6 +133,24 @@ Preparing for school/work in the morning
 
 ***
 
+M -> Mechanics: The mechanics describe anything the designer designed (e.g. ruleset,  elements of the game, boundaries)
+D -> Dynamics: The dynamics describe how the elements of the mechanics interact with each other and how the player experiences the game.
+A -> Aesthetics: Aesthetics describe the player’s feelings or emotional response during or after playing the game.
+Dynamics given throughout the paper:
+Babysitter Game:
+Dynamics are not optimized for winning, but for having the baby show emotions, like surprise or fear.
+Player can now track and interact with several characters at once, so he gets more challenged.
+Monopoly:
+Decrease the gap between the leader and the poorer players by rewarding the poorer players or making progress more difficult for the rich player.
+Everyday activity - going to the airport:
+Mechanics: Myself, tickets, bags (stuff in bags), time, train, airport, plane
+The Dynamics of going to the airport could be: Does the train arrive on time? Do I have all my stuff in my bags? Do I have my tickets and passports? Is there anything cancelled/changed by the airline? Do I get into the train with my baggage? 
+Aesthetics: The aesthetics may often change- Happy, sad (both because of leaving), excited (new experiences), frustrated, angry 
+
+- Ingo Fisch
+
+***
+
 Mechanics stands for the base rules of a game and how each works individually, while Dynamics stands for how the rules of the game affect how the player plays and how each rule affects the other rules. Aesthetics stands for the actually player experience, and how the player is affected by the game. 
 
 Three examples of dynamics would be "sharing information across" members of a team, the use of multiple dice for pacing, or making win conditions that are hard to achieve alone, like "capturing an enemy base".( Pg. 3)
