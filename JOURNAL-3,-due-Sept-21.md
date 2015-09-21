@@ -249,3 +249,21 @@ Aesthetics:
    3. Aesthetics: Depending on whether the price of an item is large or small, I could feel outraged or pleased. Similarly, I could feel frustrated while on line or being in a cluttered aisle or pressured due to time or money constraints.  
 
 -- Kevin Peng
+
+***
+
+Mechanics (M): what a player is allowed to do within the game. This supports dynamics.
+Dynamics (D): what happens when the player uses mechanics.
+Aesthetics (A): the player's emotional response when he or she plays the game.
+
+Examples of dynamics:
+Card games: bluffing emerging from shuffling, trick-taking, and betting
+Shooter games: camping and sniping as a result of weapons, ammunition, and spawn points
+Golf: broken or drowned clubs as a result of balls, clubs, sand traps, and water hazards
+
+Taking the subway:
+Mechanics: the subway, metrocard, available seats on the subway
+Dynamics: going on the right train, finding a seat, finding a place to stand, being too close to people when the train is crowded
+Aesthetics: Frustration, tiredness
+
+-Michelle Grossman
