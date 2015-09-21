@@ -27,6 +27,32 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 4a, homework for 9/23 (WEDNESDAY):
+
+each INDIVIDUAL group member must:
+
+1) think of a track game idea (a game that involves moving pieces around)
+
+2) break that idea into *formal elements*, write each one on separate notecards or post-its or small slips of paper, USE ACTUAL PAPER, NO LAPTOPS; 50 words MAX per notecard, try to use as few words as possible
+
+- EXPERIENCE GOAL (what type of emotions / feelings do you want players to feel?)
+- PLAYERS (how many? are they in teams? are the teams secret? etc.)
+- OBJECTIVES (what are the players trying to do?)
+- OUTCOMES (under what conditions can the game end?)
+- BOUNDARIES (what is the "track"? perhaps sketch the shape)
+- RESOURCES (extra pieces? points? magic powers? money? cards? etc.)
+- RULES (can 2 players occupy same space? Ko rule? Checkers must-capture rule?)
+- PROCEDURES (how do we move around the board?)
+
+ground rules:
+- try not to use 1:1 dice for movement procedure ("6 = move 6 spaces"... notice that even Trouble had special cases for 1 and 6) 
+- no concepts involving anime, comics, fantasy, sci-fi, or licensed property
+- make a simple game first, then gradually make it more complex! more than Candyland, but simpler than Can't Stop
+
+***
+  
+***
+
 # WEEK 3 (due 9/21)
 
 ### journal 3: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-3,-due-Sept-21
