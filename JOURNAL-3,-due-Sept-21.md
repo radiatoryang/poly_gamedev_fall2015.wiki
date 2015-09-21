@@ -196,3 +196,13 @@ Aesthetics: The aesthetics may often change- Happy, sad (both because of leaving
 -Ingo Fisch
 
 ***
+
+There are three pillars in a game; mechanics, dynamics, and aesthetics. Mechanics is essentially what a player can do. Dynamics is basically the outcome of the execution of those mechanics by the player. Aesthetics is simply the player’s response to playing the game. Some great examples of dynamics that the article includes are about Monopoly. 
+1.	The rich tend to get richer
+2.	The poor tend to get poorer
+3.	Two six-sided die can determine the path of a player
+I’ll use calling my parents as an example to show MDA. The mechanics are the phone, my answers to their questions, and my parents. The dynamics could be the consequences of my responses. The aesthetic could be my mood change after the phone call, as it probably would have had some effect. 
+
+- Dylan Shaban
+
+***
