@@ -7,6 +7,16 @@
 - analyze an everyday activity (calling your parents, going to the airport, taking the subway, going to the supermarket, going on a date) in terms of MDA
 
 ***
+
+Mechanics (M) are the rules of a game and the basic things that make a game tick. These mechanics can range from the random number generator or the cards used in games like Monopoly. Dynamics are how Players react to what is in front of them. How certain mechanics in the game affect how they play and how they maneuver around an issue. Aesthetics are how the game makes Players feel during and after play. One dynamic given is the example of a thermostat to a Monopoly roll. In this they are describing how one players can land on an owned property and are forced to pay another player rent. This reaction is basically the definition of what Dynamics is as the player as to respond to the mechanics of the game. Another example would be the idea of a simple AI with a simple objective. The Babysitter game would be played with the goal of putting 1 child to sleep. The frustration of the babysitter to the child would be the dynamic, which leads to buying some sort of equipment to deal with them. A final example would be the phases of the babysitter game. Every time the game goes through some form of a change, the dynamics change as well.
+Practicing in New York Jedi:
+M: We are stage actors and thus do not really hit each other. We must sell the hit to the crowd and produce a story line and fight fit for the scene we are placed in. Lightsabers. Blasters.
+D: Adrenaline and Nervousness on stage. Excitement before the show. Disappoint and frustration while practicing.
+A: Tense and Excited, attempting to draw the audience into our story, although they really only care for the lightsabers.
+-Luciano E. Del Valle
+
+***
+
 M-Mechanics: the consisting elements or parts of a game. 
 D-Dynamics: Player's performance or result through the mechanics. 
 A-Aesthetics: Player's feeling and outcome during or after the gameplay.
