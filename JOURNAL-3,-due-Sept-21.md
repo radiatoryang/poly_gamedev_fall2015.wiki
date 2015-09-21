@@ -153,3 +153,15 @@ _**sometimes produce things like camping and sniping**_" (Hunicke et al 4). Once
 3. "The mechanics of golf include balls, clubs, sand traps and water hazards--which _**sometimes produce broken or drowned clubs**_" (Hunicke et al 4). In this case, it is not a desirable outcome, but it is the player's reaction to the mechanics that leads them to this situation. 
 
 An example of MDA in my everyday life would be my commute to school using the MTA subway system. The mechanics of my commute would be the train, my metro-card, and the amount of people on the train. The dynamics include my choice of route and train, depending on which train is most crowded/delayed/fastest. The aesthetics of my commute would be my emotional response to the trip as a whole (more specifically, the time it takes me to get to my destination compared to other days, whether something negative happens on the train, etc), which typically includes anger and frustration. --Jeton Koka
+
+***
+M stands for mechanics of the game. Each mechanic is a different element of the game.  
+D stands for dynamics.  The dynamics of the game represents how the game behaves
+based on the player's actions.  Aesthetics represents how the game appeals to the players and
+how they react to the game.
+One of the dynamics mentioned in the paper was balancing the game to appeal to all players. 
+A game like monopoly for example can be more fun for the more poor players with a few game adjustments.
+Another dynamic mentioned was the goal of the babysitting game.  The goal was not to win but to understand the emotions, "like surprise, fear, and anticipation" (Hunicke, LeBlanc, Zubek, 4).  Another dynamic mentioned was implementing a new system in the game such as, "time pressure mechanics" or "mess factor" (4). 
+Small changes like these can change how the game plays and how the players react to it.
+Taking the train to school can be analyzed under the MDA design.  The main mechanic of the task is to get to our destination on time.  The aesthetics of the task could be based on how the train runs.  We can express emotions of fear, boredom, anxiety, relaxation etc. The task can bring up things like discovery and expression when you accomplish something like getting on the train before the doors close.  The dynamics of the task can be how the train system is never stable and can change.  The train can change at any moment with random factors like accidents or construction which will force the player to make choices that will affect the outcome.  
+- Timothy Seid
