@@ -216,3 +216,21 @@ I’ll use calling my parents as an example to show MDA. The mechanics are the p
 - Dylan Shaban
 
 ***
+
+A: Aesthetic is the combination of psychological influences that the game system has on the player
+D: The procedures/rules in the game system that leads to the influences
+M: The affordances/tools allowed for gameplay provided by the game
+Time pressure, difficulty that forces team play(ie capturing a base), creating personalized, unique characters. Time pressure as mentioned in the book can help enforce challenge in a game, for example when you play a timed game of Chess it gets much harder since you have to play faster or lose to your opponents clock. Difficulty that forces team play encourages team play by forcing the player to rely on others to succeed. Personalized, unique characters not only adds to players expression in the game , I think it also adds to the fantasy as the player stylizes the character as they want in this fantasy world, expressing their own fantasies through the game system.
+
+Going out to eat with a “love” interest:
+Mechanics: Waiter, Food, Table, Money, Menu, Restaurant
+ Dynamics:
+	-Eating your food
+	-Talking to each other
+	-Ordering your meal
+	-Paying the bill
+Aesthetics:
+	-Challenge: The time pressure from how long it takes to finish the meal is how long you have to learn about each other
+	-Expression: Through talking about yourself, what you order, and how much you pay
+	-Fellowship: It takes two to talk and not have an uncomfortable night for the both of you
+***** Ife Lawal
