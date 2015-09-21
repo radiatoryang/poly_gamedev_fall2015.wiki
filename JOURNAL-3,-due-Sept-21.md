@@ -177,6 +177,7 @@ Taking the train to school can be analyzed under the MDA design.  The main mecha
 **A -> Aesthetics:** Aesthetics describe the player’s feelings or emotional response during or after playing the game.
 
 **Dynamics given throughout the paper:**
+
 Babysitter Game:
 * Dynamics are not optimized for winning, but for having the baby show emotions, like surprise or fear.
 * Player can now track and interact with several characters at once, so he gets more challenged.
