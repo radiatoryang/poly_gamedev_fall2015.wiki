@@ -186,6 +186,7 @@ Monopoly:
 * Decrease the gap between the leader and the poorer players by rewarding the poorer players or making progress more difficult for the rich player.
 
 **Everyday activity - going to the airport:**
+
 Mechanics: Myself, tickets, bags (stuff in bags), time, train, airport, plane
 
 The Dynamics of going to the airport could be: Does the train arrive on time? Do I have all my stuff in my bags? Do I have my tickets and passports? Is there anything cancelled/changed by the airline? Do I get into the train with my baggage? 
