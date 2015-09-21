@@ -133,27 +133,22 @@ Preparing for school/work in the morning
 
 ***
 
-M -> Mechanics: The mechanics describe anything the designer designed (e.g. ruleset,  elements of the game, boundaries)
-D -> Dynamics: The dynamics describe how the elements of the mechanics interact with each other and how the player experiences the game.
-A -> Aesthetics: Aesthetics describe the player’s feelings or emotional response during or after playing the game.
-Dynamics given throughout the paper:
-Babysitter Game:
-Dynamics are not optimized for winning, but for having the baby show emotions, like surprise or fear.
-Player can now track and interact with several characters at once, so he gets more challenged.
-Monopoly:
-Decrease the gap between the leader and the poorer players by rewarding the poorer players or making progress more difficult for the rich player.
-Everyday activity - going to the airport:
-Mechanics: Myself, tickets, bags (stuff in bags), time, train, airport, plane
-The Dynamics of going to the airport could be: Does the train arrive on time? Do I have all my stuff in my bags? Do I have my tickets and passports? Is there anything cancelled/changed by the airline? Do I get into the train with my baggage? 
-Aesthetics: The aesthetics may often change- Happy, sad (both because of leaving), excited (new experiences), frustrated, angry 
-
-- Ingo Fisch
-
-***
-
 Mechanics stands for the base rules of a game and how each works individually, while Dynamics stands for how the rules of the game affect how the player plays and how each rule affects the other rules. Aesthetics stands for the actually player experience, and how the player is affected by the game. 
 
 Three examples of dynamics would be "sharing information across" members of a team, the use of multiple dice for pacing, or making win conditions that are hard to achieve alone, like "capturing an enemy base".( Pg. 3)
 
 Reading a book can be broken down in terms of MDA, with the mechanics being the page numbers and chapters, along with the vocabulary used. The dynamics would be the rate at which the book is read, what page or chapter the reader can start on. The aesthetics would be the emotion and interest the book invokes in the reader. 
 -Brian Kravets
+
+
+
+***
+
+Mechanics, in my opinion, it is the structure of how a game is designed, with the actual implementation being the actions that are afforded to a player within the game. It is the rule-set of the game, the underlying details of the game that make playing possible. Dynamics are the result of the mechanics in response to the goal of the game. More specifically, it is how the player reacts and uses the mechanics of the game, in a way that complies with the rules of the game, to win the game. Aesthetics refer to the emotional response instilled into the game by the player--it is the experience of the player as he plays the game. Some examples of dynamics throughout the text would be the following:
+1. "...the mechanics of card games include shuffling, trick-taking and betting--from which _**dynamics**_
+_**like bluffing can emerge**_." Inherently, card games do _not_ include tactics like bluffing or "poker faces." However, in the hopes of winning, we incorporate such tactics in response to the mechanics to increase the probability of us succeeding.
+2. "The mechanics of shooters include weapons, ammunition and spawn points--_**which**_
+_**sometimes produce things like camping and sniping.**_" Once again, the game designer did not plan on the notion of camping being part of the game. It is the result of the circumstances of each individual game, which includes mechanical components such as the design of the map, number of players, etc that led to this consequence.
+3. "The mechanics of golf include balls, clubs, sand traps and water hazards--which _**sometimes produce broken or**__**drowned clubs.**_" In this case, it is not a desirable outcome, but it is the player's reaction to the mechanics that leads them to this situation. 
+
+An example of MDA in my everyday life would be my commute to school using the MTA subway system. The mechanics of my commute would be the train, my metro-card, and the amount of people on the train. The dynamics include my choice of route and train, depending on which train is most crowded/delayed/fastest. The aesthetics of my commute would be my emotional response to the trip as a whole (more specifically, the time it takes me to get to my destination compared to other days, whether something negative happens on the train, etc), which typically includes anger and frustration. --Jeton Koka
