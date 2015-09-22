@@ -267,3 +267,21 @@ Dynamics: going on the right train, finding a seat, finding a place to stand, be
 Aesthetics: Frustration, tiredness
 
 -Michelle Grossman
+
+***
+
+Mechanics: Fundamentally given affordances within a game. 
+
+Dynamics: The behavior of gameplay that is a result of the mechanics. 
+
+Aesthetics: The emotional response of a player due to the gameplay. Games essentially rely on aesthetics to keep players interested in playing, however, the aesthetics of a game are unpredictable. 
+
+
+Three examples of dynamics within the essay: 1) Bluffing: In the reading, the authors mention that bluffing is an action that results from a game's mechanics. For example, in a card game such as poker, the mechanics (being the cards, dealer, rules, etc.) would allow (maybe even encourage) a player to bluff. 2) Shuffling is the second example given in the reading. Although shuffling the cards may not be a rule, many people have become accustomed to shuffling cards because it allows for more random results. 3) Betting is also mentioned as a dynamic. Betting can essentially become a part of any game. While it's not the premise of the game, and the game can exist without players betting, the flexibility of the mechanics, allow players to do so. 
+
+
+An example of MDA through an everyday activity could be taking a shower. 
+The mechanics of taking a shower could be: water, temperature (I think this could also be a dynamic...), time, shower space, water bill. 
+The dynamics could be things such as: How much time you take in the shower, how often you shower, whether or not you want to wash your hair or just your body. 
+The Aesthetics are: how you feel after taking a shower: clean, relaxed, rushed, tired, awake. 
+
