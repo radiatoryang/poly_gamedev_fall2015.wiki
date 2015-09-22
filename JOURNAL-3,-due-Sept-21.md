@@ -285,3 +285,4 @@ The mechanics of taking a shower could be: water, temperature (I think this coul
 The dynamics could be things such as: How much time you take in the shower, how often you shower, whether or not you want to wash your hair or just your body. 
 The Aesthetics are: how you feel after taking a shower: clean, relaxed, rushed, tired, awake. 
 
+-Kat Park
