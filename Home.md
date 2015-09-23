@@ -32,6 +32,17 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - again, I HIGHLY RECOMMEND meeting in-person, work will go much faster... hanging out in a chatroom (or worse, e-mail) will lead to exactly NOTHING getting done
 - journal: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-4,-due-Sept-28
 
+## ruleset requirements: YOUR RULESET (PRINTED / WRITTEN OUT, NEXT WEEK) MUST ANSWER ALL OF THESE QUESTIONS
+
+- Game title, names of designers
+- How many players? teams? recommended ages?
+- What materials we need to play
+- The goal(s) for the player(s)
+- Setup instructions
+- How to play, procedures for turns
+- Procedures for special cases / edge cases? (can two pieces occupy the same space?)
+- How to know when the game is over (outcomes), any scoring procedures
+
 ***
       
 ***
