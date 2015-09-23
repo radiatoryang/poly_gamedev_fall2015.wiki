@@ -27,6 +27,15 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 4b, homework due 9/28
+- **working with your team, produce a WRITTEN ruleset that is PRINTED OR WRITTEN ON PAPER;** when we test in-class next week, you will not be allowed to tell players how to play; you must silently give them the materials and ruleset, and then watch and squirm
+- again, I HIGHLY RECOMMEND meeting in-person, work will go much faster... hanging out in a chatroom (or worse, e-mail) will lead to exactly NOTHING getting done
+- journal: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-4,-due-Sept-28
+
+***
+      
+***
+
 # week 4a, homework for 9/23 (WEDNESDAY):
 
 each INDIVIDUAL group member must:
