@@ -5,9 +5,11 @@
 - which formal element(s) does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
 
 ***
-  “Invitation to play” means like attraction and starting game. A game needs players, and it has to draw player’s attentions, and make them interested in playing it. Without this process, there will never have a gameplay.Players will need to accept some rules set and gather players to play with.
-  Ian Bogost’s idea of “persuasive games” means that the world game designer creates does not necessarily be the same as player’s understanding or knowledge, but it has to makes sense to players. It has to be in some order of ways that allow player to perform gameplay, which they may be able to learn to play, believe the “world” in the game, and enjoy playing it, 
-  I think our midterm prototype focus majorly on elements like players – character – and resources – cards of actions and tools. In this game, players’ character will make an important and explicit objective that it will affects how they should play. Also, lots of cards as resources are used. Cards contain various descriptions, actions, and tools. Players will use cards very often because many movements and actions are directed by cards; therefore, these cards seem like the major “content” of our game.
+“Invitation to play” means like attraction and starting game. A game needs players, and it has to draw player’s attentions, and make them interested in playing it. Without this process, there will never have a gameplay.Players will need to accept some rules set and gather players to play with.
+
+Ian Bogost’s idea of “persuasive games” means that the world game designer creates does not necessarily be the same as player’s understanding or knowledge, but it has to makes sense to players. It has to be in some order of ways that allow player to perform gameplay, which they may be able to learn to play, believe the “world” in the game, and enjoy playing it, 
+  
+I think our midterm prototype focus majorly on elements like players – character – and resources – cards of actions and tools. In this game, players’ character will make an important and explicit objective that it will affects how they should play. Also, lots of cards as resources are used. Cards contain various descriptions, actions, and tools. Players will use cards very often because many movements and actions are directed by cards; therefore, these cards seem like the major “content” of our game.
 -Edwin Li
 ***
 
