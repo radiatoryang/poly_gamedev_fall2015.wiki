@@ -46,3 +46,11 @@ I think our midterm project mainly focuses on the elements of actions, and resou
 - Granville Jones
 
 ***
+
+Invitation to play is the attempt to get the players to accept the rules of the game, and begin to play it. This invitation to play sets the players up to enter the "Magic circle" and abide by all rules and boundaries of the game.(Fullerton, 49).
+
+Bogost means that persuasive games should attempt to persuade the player into taking on this role in the game, and see the game through the perspective of that specific role, to force players to have to make decision different than they normally would,  such as cruel 2b kind forcing players to adopt a "alternative set of social practices".(Fullerton,59).
+
+My midterm prototype focuses mostly on resources and rules, as the game only has a limited amount of pieces, forcing players to be more cautious, as well as giving players the option to be more aggressive to deprive their opponents of pieces, through the use of various rules that allow them to do so, such as killing pieces by landing on them, or deciding to use a special role to advance yourself further, or set your opponents back. 
+- Brian Kravets
+
