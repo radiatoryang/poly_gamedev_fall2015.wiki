@@ -36,3 +36,13 @@ I believe that our midterm is focused mainly on Procedure. This is because every
 ~Alexis Zerafa
 
 ***
+
+“Invitation to play” refers to the beginning of the game or the entry point into the game in which the player will start playing. These invitations normally have to be…..inviting and encourage players to press that start button in order to play the game. A very good example of this is guitar hero in which “a small plastic mock-up of a guitar, when strapped on by a player, suddenly becomes an excuse to act like a guitar player” (Fullerton, 50). This gives the player a bit of fantasy fulfillment which encourages them to start the game and have fun behaving like a guitar player.
+
+Ian Bogost’s “persuasive games” idea means that those type of games model ideas about the world and how it works. For example, he created a game about the airport security and how that works in some of the most urban airports in the world. Games like these show the world in the subjective view of the game designer and may not necessarily reflect that of the players playing the game. Nonetheless, it still represents the real world in some way, shape, or form.
+
+I think our midterm project mainly focuses on the elements of actions, and resources such as the pieces being used on the board. This is due to the fact that the pieces are vital to how players are supposed to progress through the game. Losing these pieces inhibits you and possibly even increases your likelihood of losing which means that players will have to strategize and come up with a way of not losing these pieces.
+
+- Granville Jones
+
+***
