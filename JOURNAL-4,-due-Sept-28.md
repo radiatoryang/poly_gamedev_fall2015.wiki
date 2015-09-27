@@ -26,3 +26,13 @@ I believe that our midterm is focused mainly on Procedure. This is because every
 -Jonghun Pak
 
 ***
+
+* “Invitation to play” is dubbed “one of the most important moments in a game” by Fullerton. Sometimes the invitation can be seen in a social light, like when inviting people over to play a card game or board game. Other times this is viewed more technically, like in digital games for example. In the case of digital games in invitation is seen as “the start button or an entry screen”.
+
+* “Persuasive games” are a model of the world as seen by the designer of that particular game. The designer decides the properties of the world within the game and attempts to shift the player’s view of what the game is modeled after. 
+
+* I think my midterm project focuses on procedure the most. We want the game to always be played with four players, so that’s out, and the boundaries really aren’t a primary focus either. In our game each player determines which character they want to be, so they also determine what procedure they will follow throughout the game. They also obtain cards that can alter and change the procedure of the game. 
+
+~Alexis Zerafa
+
+***
