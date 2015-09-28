@@ -101,3 +101,14 @@ Ian Bogost’s idea of “persuasive games” comes from the concept that game s
 Our game focuses a lot on players and conflict. Our player interaction pattern starts off as a free for all with everyone “choosing their own objective,” then once the player takes on a role they obtain a new objective which leads to conflict with a perspective players. 
 -Ife Lawal
 ***^***&****
+
+"Invitation to play" is essentially the pivotal moment in which players enter the "magic circle" introduced by Huzinga. Fullerton, compares the moment of invitation to the drawing back of a curtain during a theatre performance, or dimming of the lights. Upon the acceptance of the invitation, a temporary world is created. 
+
+Ian Bogost's idea of 'Persuasive Games' aims at showing players the perspective of the game designer. Specifically, the game designer's perspective about how the world works (Fullerton, 59). Through 'procedurality', models can represent or simulate 'real' or common behaviors that occur in real life. Since procedurality is interactive, it forces a player to gain opinions or ideas about how these models may work. The subjectivity of the player and the designer creates a dissonance, however, this challenges players to reconsider their models of the world, with that of the world created by the designer (57). 
+
+Personally, I would argue that our midterm focusses on every formal element. Each of the elements, as Fullerton mentions, is essential to the gameplay. When one of the elements are neglected, the entire dynamic of the game is affected. The players are important because, of course, because we need their cooperation. In order for the game to be played at its full potential, all players must be willing to cooperate, follow rules, and immerse themselves in the game. Especially with our game assigning specific roles to players, and the roles being directly linked to what the players' objectives are, it is important that each player takes on their role. Resources-in this case, cards- are important because they provide movement in the game. Without the resources (cards, dice), our game would cease to exist. Similarly, without the rules, the game would have no structure and would fall apart. If people don't understand or ignore the rules, the gameplay would most likely change dramatically. Therefore, the original intentions of the game would be different. 
+The more secondary elements would probably be boundary and procedure. 
+
+Kat Park
+
+***
