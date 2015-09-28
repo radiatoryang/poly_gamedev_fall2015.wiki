@@ -74,3 +74,13 @@ In my opinion, our midterm prototype focuses primarily on procedure. How players
 -Matt Gitlin 
 
 ****
+
+
+Invitation to play is like the “first impression” a player gets when approaching a game. The invitation, which could be an controller interface, menu, or even sometimes sound presents the choice to the player — to stop and play? or to ignore it and keep moving.
+
+A persuasive game, as Bogost puts it, encourages “players to interrogate and reconcile their own models of the world with the models presented in a game.” Put simply, they suspend reality and accept the new reality of the game
+
+Our midterm focuses on procedure. We don’t have many rules or complex resources to manage, but we present a very simple, direct way for the players to move around the board, and there is little room for creativity in strategy.
+Sean Kelly
+
+***
