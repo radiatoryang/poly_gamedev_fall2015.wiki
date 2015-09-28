@@ -57,7 +57,7 @@ My midterm prototype focuses mostly on resources and rules, as the game only has
 ***
 1)The term "invitation to play" means that the game has the ability to make the user immersed into the game. A good game should be when, "The moments of entry into these worlds are ritualized in recognizable moments" (Fullerton, 50). Making a game fun is a challenge itself but making a game that involves the player is another challenge that should be focused on as well. 
 
-2)In his article, Bogost is saying that games will either intentionally or unintentionally persuade people and their beliefs. According to Bogost, games "encourage players to interrogate and reconcile their own models of the world with the models presented in a game.
+2)In his article, Bogost is saying that games will either intentionally or unintentionally persuade people and their beliefs. According to Bogost, games "encourage players to interrogate and reconcile their own models of the world with the models presented in a game" (57).
 
 3)My midterm prototype currently focuses on the players and the rules. Since our game has two objectives (either make it to the safe zone or eliminate everyone else), the players play a huge factor into how the game will play. If everyone is friendly, then they'll go for the objective of getting to the safe zone. If everyone hates each other, then they'll try to hunt down each other and might make poor decisions just to get rid of a certain someone.
 
