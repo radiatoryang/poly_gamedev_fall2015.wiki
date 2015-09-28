@@ -133,3 +133,11 @@ reconcile their own models of the world with the models presented in a game." Th
 * Our midterm project incorporates players, boundaries, resources, rules, and procedures. Four players are included with the boundary of the game board; resources include tools and cards; procedures and rules kind of go hand in hand because the procedures are what the rules allow the player to do.
 
 -Michelle Grossman
+
+****
+
+Invitation to play refers to what hooks people into playing a game, let it be the start screen for video and digital games. Something that attracts other people.
+Bogost is saying that the ideas discussed in games affect people in real life situations. In the example he brings up, Cruel 2B Kind, he mentions how this game layers social practices and causes players to interact with other people. He also mentions how by playing a game, you can realize how the character’s properties differs from your own personally, causing you to re-evaluate your decisions. 
+Our game focuses mainly on the boundaries because it is a board game and the end goal is to reach the finish line. Another thing would be the procedure, because that is the mechanic required by the players in order to end the game as well as the various tiles on the board; chance, turbo and pit stops. Each of these tiles are capable of securing a great lead or setting yourself back greatly. 
+
+--Kevin Peng
