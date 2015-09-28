@@ -5,6 +5,8 @@
 - which formal element(s) does your midterm prototype focus on, and what makes you say that? (players, boundaries, resources, rules, procedures, etc.)
 
 ***
+The Invitation to Play is designing a game to be appealing to the player. This is more than just an intro animation or some text. This invitation could show a new perspective on which the gamer will take. Maybe a new controller idea such as the “Guitar Hero Controller. A small plastic mock up of a guitar.” In this way, the player is intrigued and drawn into the game. Persuasive games are games that convey an idea and offer a different view on the world. This is can be in a variety of ways and often come in different forms and views. These games set up their objectives such that a message can be conveyed without hindrance of the actual game. My midterm project mainly focuses on resources. I say this because the point of the game is to keep your units alive while disposing of your enemy’s. - Luciano Del Valle
+***
 “Invitation to play” means like attraction and starting game. A game needs players, and it has to draw player’s attentions, and make them interested in playing it. Without this process, there will never have a gameplay.Players will need to accept some rules set and gather players to play with.
 
 Ian Bogost’s idea of “persuasive games” means that the world game designer creates does not necessarily be the same as player’s understanding or knowledge, but it has to makes sense to players. It has to be in some order of ways that allow player to perform gameplay, which they may be able to learn to play, believe the “world” in the game, and enjoy playing it, 
