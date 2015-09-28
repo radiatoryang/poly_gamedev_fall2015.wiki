@@ -60,4 +60,5 @@ My midterm prototype focuses mostly on resources and rules, as the game only has
 2)In his article, Bogost is saying that games will either intentionally or unintentionally persuade people and their beliefs. According to Bogost, games "encourage players to interrogate and reconcile their own models of the world with the models presented in a game.
 
 3)My midterm prototype currently focuses on the players and the rules. Since our game has two objectives (either make it to the safe zone or eliminate everyone else), the players play a huge factor into how the game will play. If everyone is friendly, then they'll go for the objective of getting to the safe zone. If everyone hates each other, then they'll try to hunt down each other and might make poor decisions just to get rid of a certain someone.
+
 -Timothy Seid
