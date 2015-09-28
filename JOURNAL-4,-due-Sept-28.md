@@ -112,3 +112,12 @@ The more secondary elements would probably be boundary and procedure.
 Kat Park
 
 ***
+
+An invitation to play is the catalyst of gameplay. One could see it as the beginning of a game, more specifically of the gameplay itself, and the procedures of that start. Really, to initiate this a player just has to agree to the set rules and regulations stated by the developer. In its simplest definition, the invitation to play is really just an opening to start a game. 
+
+A persuasive game is a commentary on some societal flaw that the developer intends to convince the player of. The developer will do this by altering the general perspective or lenses through which the world is seen. 
+
+Our midterm project is procedure based. The game is four player, and there aren’t very many boundaries. We still are involving cards, even though we kept failing play tests because of them (it was fixed). And the play experience is based a lot on the player.
+
+Dylan Shaban
+***
