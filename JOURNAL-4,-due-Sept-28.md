@@ -121,3 +121,13 @@ Our midterm project is procedure based. The game is four player, and there arenâ
 
 Dylan Shaban
 ***
+
+
+* "Invitation to play" means the attractiveness of a game to the players that is engaging. The invitation to play is one of the most important parts of any game. The offer must be accepted in order for the game to begin.
+
+* "Persuasive games" means that the game "encourages players to interrogate and
+reconcile their own models of the world with the models presented in a game." The game may change the person's viewpoint of the world in response to their interaction with the game.
+
+* Our midterm project incorporates players, boundaries, resources, rules, and procedures. Four players are included with the boundary of the game board; resources include tools and cards; procedures and rules kind of go hand in hand because the procedures are what the rules allow the player to do.
+
+-Michelle Grossman
