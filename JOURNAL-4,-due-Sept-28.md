@@ -84,3 +84,14 @@ Our midterm focuses on procedure. We don’t have many rules or complex resource
 Sean Kelly
 
 ***
+
+
+
+***
+
+1. By "invitation to play," the text refers to the procedure or the checklist of features that a game must include to "invite" its players to play the game. More specifically, some of these features or questions include, "how many players can the game support?", "do various players have different roles?", etc (Fullerton 50). It is what attracts a player to a game. Without this essential component, the player will have no interest in playing your game and if he does end up playing, the objective will not seem appealing as his initial interest was never captured. The player must accept the rules willingly, and this is built off many components, beyond a fancy invite screen. It is the sum of all your components that will evidently illustrate the inviting effect your game possesses. 
+2. By "persuasive games," Ian Bogost conveys the idea of having the player "make arguments about how the world works" (Fullerton 58). In the perspective of the game designer, it is their "subjective opinion" about how the world works. When we play a game, typically relating to an aspect of everyday that we experience often, we come in with this naivety. We attempt to apply the rules that we have learned to be "correct" into this totally different medium. As a result, we become confused with our previous understanding, and realize that we must adjust it to fit the context of the source, in this case, games. It is this tactic of confusion or unfamiliarity that draws in users to play more and understand. As backwards as it may seem, it is the confusion that draws players in, urging them to hone the skills of the game, while at the same time comparing the game's mechanics and ideas to real life.
+3. The formal elements that my midterm project focuses on are boundaries and rules. I say this because the two revolve around each other. The rules are based off the board for the most part and each rule is designed to address the board's strengths and weaknesses, balancing the game out to prevent players from cheating or having an unfair advantage over others. It is the rules and boundaries that separate the game from typical board games as they attempt to deviate from traditional movements to more abstract and sophisticated ones. Instead of 1:1 movement, we incorporate moving using the difference of two dies, and address several issues such as moving on the same tile as someone, landing on power-ups, etc.  
+--Jeton Koka
+
+***
