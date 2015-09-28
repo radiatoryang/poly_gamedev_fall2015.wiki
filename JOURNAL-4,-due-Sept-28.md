@@ -62,3 +62,15 @@ My midterm prototype focuses mostly on resources and rules, as the game only has
 3)My midterm prototype currently focuses on the players and the rules. Since our game has two objectives (either make it to the safe zone or eliminate everyone else), the players play a huge factor into how the game will play. If everyone is friendly, then they'll go for the objective of getting to the safe zone. If everyone hates each other, then they'll try to hunt down each other and might make poor decisions just to get rid of a certain someone.
 
 -Timothy Seid
+
+****
+
+By invitation to play, Fullerton means that the game is quite literally the reason a player participates in any given game. For example, in a board game the players are invited by one another to play with each other. The other example given by Fullerton is the guitar hero controller. By giving the player a guitar the game invites them to act like a guitar player and play the game. The goal of the invitation is to compel the audience to play the game. 
+
+A game designer comes up with a setting for their game – its world, characters, interactions, etc. According to Ian Bogost, “persuasive games” are there to attempt to show the player these different worlds and get them to think differently about the real world around them as a result of occurrences in the game.
+
+In my opinion, our midterm prototype focuses primarily on procedure. How players conduct their turns is very important; optimizing usage of available actions or taking a risk with an early attack are some examples. The overall process of the mechanics of turns is somewhat complex. 
+
+-Matt Gitlin 
+
+****
