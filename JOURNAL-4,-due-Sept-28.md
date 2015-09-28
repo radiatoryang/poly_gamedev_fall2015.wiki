@@ -95,3 +95,9 @@ Sean Kelly
 --Jeton Koka
 
 ***
+
+“Invitation to play” can be a formal invitation to enter to “magic circle” of a game or it can be a form of physical/mental interaction with an object that creates a player’s submersion into the game. Sometimes it takes the formal, “Hey wanna go to the arcade and play Rambo”, invitation for a player to come into contact with the immersive device, in this case the plastic machine guns, that get a player to fully accept the invitation within their mind.
+Ian Bogost’s idea of “persuasive games” comes from the concept that game systems are created from aspects of the world the designer is using as inspiration for the game. However, the designer does not redesign the world as is, cause firstly that wouldn’t be as interesting and secondly because we all see the world through subjective eyes. By making a representation of the world in their own perspective, games subject people to experience the world from the designer’s perspective, creating interaction with the player’s current concept of that “system” and the new concept their mind is interacting with.
+Our game focuses a lot on players and conflict. Our player interaction pattern starts off as a free for all with everyone “choosing their own objective,” then once the player takes on a role they obtain a new objective which leads to conflict with a perspective players. 
+-Ife Lawal
+***^***&****
