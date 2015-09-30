@@ -27,6 +27,17 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 5, due 10/5
+### journal 5: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-5,-due-OCT-5
+### prepare a NEW ITERATION of your game to playtest on monday...
+- redraw your board, cards, and game pieces; put a little more work into them, make them look like something more than just scraps of paper
+- redesign your rules / rewrite your rules on a FRESH UNMARKED PAGE
+- now is when you think more about the NARRATIVE of your game, and incorporate it into your game as unobtrusively as possible
+
+***
+   
+***
+
 # week 4b, homework due 9/28
 - **working with your team, produce a WRITTEN ruleset that is PRINTED OR WRITTEN ON PAPER;** when we test in-class next week, you will not be allowed to tell players how to play; you must silently give them the materials and ruleset, and then watch and squirm
 - again, I HIGHLY RECOMMEND meeting in-person, work will go much faster... hanging out in a chatroom (or worse, e-mail) will lead to exactly NOTHING getting done
