@@ -145,7 +145,9 @@ Our game focuses mainly on the boundaries because it is a board game and the end
 ****
 
 In a non-digital game the invitation to play can be the social makeup of the game, when players invite each other to play. In a digital game, the invitation to play is much more technical. It can be for example the specially designed controller, like in Guitar Hero or the skateboard for Tony Hawk, which both when they are used by the player become an excuse for acting like a guitar player or a skateboarder. An invitation to play can also be the attractively designed start screen of a game, like the screens of arcade games.
+
 With persuasive games Ian Bogost means atype of games, that model the world how the designer sees it. For example games like a football manager game may be designed by focusing the strategy and coaching or designed by focusing the duties of a particular player position. Persuasive show the world how the game designer sees it, in a very subjective way.
+
 I think the midterm project mainly focuses on resources. No matter if you are the defender who dies after he lost a battle or the attacker who dies after 3 unsuccessful fights, it is all about keeping your units alive and kill the opponent’s units. 
 
 -Ingo Fisch
