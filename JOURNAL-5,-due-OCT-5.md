@@ -20,4 +20,15 @@ The girls were trapped when they called out the rule that holding was allowed in
 
 The girls were mostly cheating because they were the ones that used the Rooie rules in order to control the game to their liking. They kept the boys out of the game because of the rules they set. And they also made rules that prohibited the boys from playing in a way that is unfavorable to the girls.
 - Granville Jones
-***
+
+****
+
+I decided to play another game of war. This time, I counted the different cards that were played (mainly just the face cards and aces), to keep track of who had the upper hand in terms of card values. It made playing the game much easier when I knew I had three aces for example. In the end I did wind up confessing. 
+
+At the end of Rooie Rules, the girls trap themselves in a logical paradox. The bag itself is labeled “no holding,” however the girls have changed the definitions of what both “holding” and “not holding” mean. This allowed them to hold the bag labeled “no holding,” despite the cornerstone of the game being “no holding.”  
+
+The girls are both cheating and not cheating. Going by the original rules of the game, it states that there is “no holding” although the girls are not disqualified from playing. That is cheating by the definition that cheating is “knowingly breaking rules in order to win.” If you go by the rules that the girls have come up with separately, however, they are not cheating. 
+
+-Matt Gitlin
+
+****
