@@ -47,4 +47,10 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 
 ***
  
+ 
+1) I cheated while playing 'Settlers of Catan'. I cheated by placing an extra city piece on the board when the other players weren't paying attention. I did confess in the end, because I won, and it got to my conscience. I didn't feel like I deserved to win. 
+
+2) The girls ended up trapping themselves with "Rooie Rules" because of the implied understanding that explicitly calling out another player for violating a rule, was also not "nice". As being "nice" or playing "nicely" became a general description of how Rooie rules worked, the girls were stuck with letting the boys play roughly, because they weren't supposed to expose another player for playing roughly. However, as the girls continued to play with the boys, they began to explicitly point out and confront those who were breaking the rules, in turn, breaking the Rooie rules. As the boys continued to disregard the implied rules, the girls began to make more blatant rules, and inevitably ended up violating those rules as well. In the end, they also called a "holding" exception to rooie rules, and as the rules are based on not holding, this completely contradicts their own rule. 
+
+3) Personally, it seemed like both the girls and the boys ended up cheating (if we define cheating as any form of rule breaking) The girls began to make "fair square" rules that would be implemented in hopes of keeping all the girls in, while targeting the boys. This in itself seems to go against the idea of playing "nice". The boys were cheaters, because they ignored the rules that the "king" had called before the play. 
 
