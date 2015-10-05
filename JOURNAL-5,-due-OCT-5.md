@@ -98,3 +98,13 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 3.	If we follow the flow of the reading to the “boys’ refusal to play “nice”” and think of it in the girls perspective, then the boys are the cheaters by breaking the implicit rules of niceness. Through the perspective of the boys, by the girl’s rewriting their own rules makes them the cheaters. If I was a ref for such a playground game I would pick the players who keep violating the rules of “niceness” consistently. As a player I can understand both sides and the reality is there can be no explicit rule to make this game super fair and therefore it has to be based on case by case inspection. In addition the purpose of play is to be engaging for all participants, which I think is why people implement implicit rules of niceness when playing games, which makes those who do not abide by these rules cheaters.
 
 ***** Ife Lawal
+
+***
+
+1) I cheated in a game called "Settlers of Catan". In the game, players take turns gathering resources to build their settlements and their cities. The winner is determined by whoever builds the most settlements and cities (and some other criteria). One friend was in the lead by a lot so when he left for the bathroom, we took some of the stuff he built on the board. My friend and I cheated by saying there was a hurricane on one side of the board, wiping out the northern settlements. This screwed over the third player only a little bit since he was leading by a lot. In the end we lost and we didn't say who stole the pieces.
+
+2) The girls were stuck in a paradox because the rules of "this is holding" and "this is not holding" were loosely determined and allowed them to bend the rules to their favor (Hughes, 514).
+
+3) The girls aren't really cheating since the rules were defined in a way that they could be modified based on who was playing the game. With that being said, the girls weren't playing fair but at the same time, the boys weren't doing so either. 
+
+-Timothy Seid
