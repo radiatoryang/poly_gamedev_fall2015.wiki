@@ -55,3 +55,13 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 3) Personally, it seemed like both the girls and the boys ended up cheating (if we define cheating as any form of rule breaking) The girls began to make "fair square" rules that would be implemented in hopes of keeping all the girls in, while targeting the boys. This in itself seems to go against the idea of playing "nice". The boys were cheaters, because they ignored the rules that the "king" had called before the play. 
 
 -Kat Park
+
+****
+
+* I played the card game euchre, and I cheated by dealing myself and my partner an extra card every time it was my turn to deal. This gave my partner and me a greater chance at having trump which I think helped immensely. The other team didn’t catch on and I didn’t confess at the end because the game got a bit heated. 
+* In Rooie Rules, the girls are trapped at the end because they call out a rule that is fundamentally contradictory to their original constructed set of rules (the Rooie Rules). The main guiding principle of Rooie Rules was no holding, so by calling out no holding while Rooie Rules were in effect the girls canceled out their own verdict. 
+* The cheaters in Rooie Rules are the players who deliberately ignore the notion of playing nice. Its tough to actually identify cheaters because the rules are technically just ambiguous suggestions, and it’s also tough to identify if someone purposefully ignored the rules. In the context of this story it seems like the boys were the reason for adding more and more rules which insinuates that they were the cheaters. 
+
+~Alexis Zerafa
+
+****
