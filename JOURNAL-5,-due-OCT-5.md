@@ -71,3 +71,10 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 3. Under Rooie rules, the cheaters are only people who do things deliberately without trying to hide it, what the rules refer to as "purpose stuff".(Hughes 193) Under that rule, both the girls and the boys are cheating, as the boys are playing rough on purpose without hiding it, while the girls are breaking the rules by deliberately calling the boys out at first, and holding onto the ball while changing the rules later on.
 
 -Brian Kravets
+
+***
+1. I cheated in a game called Coup. If you've heard of it, its a mafia-ish style game with cards that have abilities on it. The fact is that you use abilities you don't have like a bluff and other players have to catch you out on it. Each player has two lives, getting caught lying or making a false accusation or getting killed are ways to lives. So i actually cheated. I had the cards and I shuffled them, however i knew the first 6 in hand and there are 6 players max. So i knew one of each card a player had. This gave me considerable advantage in calling out lies and attacking those with no defenses. I did not confess.
+
+2. In the Rooie Rules, the girls are trapped in the end because they had initially made the rule of "no holding" yet they had also created the new rule of "holding allowed"(Hughes p.514) because they hate the boys. So now there are two rules that affect holding and the girls themselves decide which are holds and which are not.
+
+3. In Rooie Rules, the cheaters are both the girls and the boys. The boys broke nearly all the rules that the king had made and the girls had made rules that allow only them to stay in the game and to dictate holds or not.(Hughes p.511)
