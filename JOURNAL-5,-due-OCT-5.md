@@ -92,3 +92,9 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 --Sean Kelly
 
 ***
+
+1.	I cheated at a staring contest. It was a four way staring contest and we were all standing up in a circle and I was taller than some of the players, so I “pretended” to look at the other players, which meant looking down, when in actuality I was giving my eyes a break from blinking. I just said it wasn’t part of the rules, so is it really cheating, though I knew we were actually only doing two way competitions between the person in front of us, who was my height.
+2.	Due to their desire to keep the game easily playable for the girls playing, they introduce a contradiction to the rule system they are trying to impose on the boys. Therefore, they have made the rule system, THEY CREATED, seem mute since they themselves officially deemed one of the rules as mute. It says to everyone else (in this case the boys) that the rules really don’t matter.
+3.	If we follow the flow of the reading to the “boys’ refusal to play “nice”” and think of it in the girls perspective, then the boys are the cheaters by breaking the implicit rules of niceness. Through the perspective of the boys, by the girl’s rewriting their own rules makes them the cheaters. If I was a ref for such a playground game I would pick the players who keep violating the rules of “niceness” consistently. As a player I can understand both sides and the reality is there can be no explicit rule to make this game super fair and therefore it has to be based on case by case inspection. In addition the purpose of play is to be engaging for all participants, which I think is why people implement implicit rules of niceness when playing games, which makes those who do not abide by these rules cheaters.
+
+***** Ife Lawal
