@@ -134,3 +134,5 @@ I cheated at Texas Holdem. As the dealer I was able to hide an ace up my sleeve.
 The girls trapped themselves in their own logic. Originally they set out rules of “no holding.” As the game progressed, they started to call out holding. At some point in the game there was both legal and illegal holding. Being that is contradictory, it is the girls who trapped themselves in their own rules by cheating themselves. 
 
 It is obvious that the girls themselves are the cheaters. They broke their own rules, they didn’t play nicely. Then again, it is their rules that are being broken, so I suppose one could argue they aren’t cheating in a way. However, breaking rules in order to win is pretty much cheating in my eyes.
+
+- Dylan Shaban
