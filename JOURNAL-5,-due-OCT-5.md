@@ -136,3 +136,13 @@ The girls trapped themselves in their own logic. Originally they set out rules o
 It is obvious that the girls themselves are the cheaters. They broke their own rules, they didn’t play nicely. Then again, it is their rules that are being broken, so I suppose one could argue they aren’t cheating in a way. However, breaking rules in order to win is pretty much cheating in my eyes.
 
 - Dylan Shaban
+
+***
+
+On Saturday afternoon, I played Monopoly with two other guys in my apartment.  As the banker, I tried to change money to my advantage. At the beginning, it worked pretty fine, because (I guess) there were distracted by buying the first or important streets, but it didn’t take long until they found out, what I am doing. The first time one of them catched me, I could convince them, that I just counted wrong. Although I waited a moment until I tried to cheat again, they have catched me one more time. They were really pissed and to calm the situation I had to show them the github website with the homework on it. They were still pissed for using them for my homework.
+The girls are trapped, as they called “Rooie Rules” (with the cornerstone rule no-holding) AND allowed holding. Hereby they made holding legal and illegal at the same time.
+The girls were cheating.. They tried to use and change the rules in a way that prohibit the boys to play. And by calling the contradictory rules they made themselves to cheater and non-cheater at the same time.
+
+-Ingo Fisch
+
+***
