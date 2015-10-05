@@ -108,3 +108,13 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 3) The girls aren't really cheating since the rules were defined in a way that they could be modified based on who was playing the game. With that being said, the girls weren't playing fair but at the same time, the boys weren't doing so either. 
 
 -Timothy Seid
+
+***
+
+1) I cheated at Scrabble by using my phone under the table and going to a website that generates words based on what tiles you have. In the end I confessed that I was cheating because I'm sure the other players already knew something was up when I had an amazing word every time.
+
+2) The girls are trapped at the end because although at first they allowed no holding, they later allow holding, which is contradictory to Rooie Rules in the first place.
+
+3) Both the girls and the boys cheated. The girls cheated by holding when Rooie Rules allowed no holding, and the boys cheated by playing deliberately rough even when the girls called Rooie Rules. Both parties played unfairly.
+
+-Michelle Grossman
