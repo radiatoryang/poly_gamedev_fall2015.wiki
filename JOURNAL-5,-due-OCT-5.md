@@ -118,3 +118,12 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 3) Both the girls and the boys cheated. The girls cheated by holding when Rooie Rules allowed no holding, and the boys cheated by playing deliberately rough even when the girls called Rooie Rules. Both parties played unfairly.
 
 -Michelle Grossman
+
+***
+1. I cheated at a game called "Settlers of Catan" which is a board that revolves around obtaining resources and using those resources to make settlements. The way I did this was because I was the one in charge of handing out resources to people, I discretely added a few more cards to my own hand to give myself a slight lead. I didn't end up confessing because the game resulted in a loss for me regardless.
+
+2. After adding the rule about holding, the idea of holding itself became rather ambiguous and then players were able to take advantage of the rules.
+
+3. The rules of the game are very ambiguous. Players could claim that they weren't trying play rough or that their moved didn't qualify as being rough, basically ignoring the "playing nice" aspect of the game. In addition, the girls were free to change the rule set as they pleased and were able to twist the rules in their favor.
+
+--Kevin Peng
