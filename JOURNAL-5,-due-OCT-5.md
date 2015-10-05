@@ -84,7 +84,9 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 ***
 
 1) I cheated at a game of darts with a friend. I took two turns in a row. I generally think that if someone wants to cheat to win they just should not play, but in this situation it was a very relaxed environment and no one was very invested who won this game of darts. I did not confess as it was a very casual environment and I don’t even think we ended up finishing the game. 
+
 2) The girls are trapped by having to explicitly define the “spirit” of the game — which was mostly undefined, referenced as keeping the game “nice.” Once players were not nice, the girls were forced to ban specific practices, which then was exploited by assuming any unbanned practice was fair game.
+
 3) There are no cheaters in Rooie Rules, the younger players may break the rules, but this is not cheating. The boys are not *technically* breaking any rules, so while they are exploiting a system, they aren’t directly cheating.
 
 --Sean Kelly
