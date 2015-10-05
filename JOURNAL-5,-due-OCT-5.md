@@ -54,3 +54,4 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 
 3) Personally, it seemed like both the girls and the boys ended up cheating (if we define cheating as any form of rule breaking) The girls began to make "fair square" rules that would be implemented in hopes of keeping all the girls in, while targeting the boys. This in itself seems to go against the idea of playing "nice". The boys were cheaters, because they ignored the rules that the "king" had called before the play. 
 
+-Kat Park
