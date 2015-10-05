@@ -78,3 +78,7 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 2. In the Rooie Rules, the girls are trapped in the end because they had initially made the rule of "no holding" yet they had also created the new rule of "holding allowed"(Hughes p.514) because they hate the boys. So now there are two rules that affect holding and the girls themselves decide which are holds and which are not.
 
 3. In Rooie Rules, the cheaters are both the girls and the boys. The boys broke nearly all the rules that the king had made and the girls had made rules that allow only them to stay in the game and to dictate holds or not.(Hughes p.511)
+
+-Jonghun(Peter) Pak
+
+***
