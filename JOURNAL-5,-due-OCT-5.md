@@ -127,3 +127,10 @@ The girls were the cheaters. They explicitly stated “no holding,” and they t
 3. The rules of the game are very ambiguous. Players could claim that they weren't trying play rough or that their moved didn't qualify as being rough, basically ignoring the "playing nice" aspect of the game. In addition, the girls were free to change the rule set as they pleased and were able to twist the rules in their favor.
 
 --Kevin Peng
+
+***
+I cheated at Texas Holdem. As the dealer I was able to hide an ace up my sleeve. Seriously. I also hid chips under my leg, so that I could buy some extra time at the table if need be. It worked out pretty well, I won most of the hands in which I drew my ace. Except for one, I lost to a straight flush. I do believe the chips helped me stay in the game longer, I ended up using them not out of need but because time was running out. I won the game at the end, and I’m still the only one who knows I cheated. :)
+
+The girls trapped themselves in their own logic. Originally they set out rules of “no holding.” As the game progressed, they started to call out holding. At some point in the game there was both legal and illegal holding. Being that is contradictory, it is the girls who trapped themselves in their own rules by cheating themselves. 
+
+It is obvious that the girls themselves are the cheaters. They broke their own rules, they didn’t play nicely. Then again, it is their rules that are being broken, so I suppose one could argue they aren’t cheating in a way. However, breaking rules in order to win is pretty much cheating in my eyes.
