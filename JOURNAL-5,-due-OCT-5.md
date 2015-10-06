@@ -14,7 +14,7 @@
 
 2.	The girls are trapped by themselves when they call to change the “no holding” rules. The “holding & no holding” becomes a paradox because these two contradictory rule may totally change the gameplay.
 
-3,	Both girls and boys are cheated in some ways. Boys are cheated to call out when they are not in the game, and inflict pressure to girls’ judgment. Girls are cheated by setting two contradictory rules in order to limit boys. 
+3.	Both girls and boys are cheated in some ways. Boys are cheated to call out when they are not in the game, and inflict pressure to girls’ judgment. Girls are cheated by setting two contradictory rules in order to limit boys. 
 
 -Edwin Li
 
