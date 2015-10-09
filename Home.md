@@ -44,7 +44,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - *NEW* ANALYSIS: outline 2-4 different player personas and their play styles
 - *NEW* POST-PARTUM: the story of this game's development, 1st prototype, changes and descisions
 
-### journal 6: 
+### journal 6: none, finish working and collaborating on your ruleset
 
 ***
        
