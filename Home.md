@@ -27,6 +27,30 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 6, due 10/13
+- remember: we have class on TUESDAY and WEDNESDAY
+
+### prepare a NEW ITERATION of your midterm game to test on Tuesday
+
+### ruleset requirements:
+- Game title, names of designers
+- How many players? teams? recommended ages?
+- What materials we need to play? include quantities, e.g. "2 dice", "40 action cards"
+- The goal(s) for the player(s)
+- Setup instructions / one-time procedures at beginning of play
+- How to play, procedures for turns
+- How to know when the game is over (outcomes), any scoring procedures
+- Procedures for special cases / edge cases? (can 2 pieces be on same space?)
+- *NEW* ANALYSIS: outline 2-4 different player personas and their play styles
+- *NEW* POST-PARTUM: the story of this game's development, 1st prototype, changes and descisions
+
+### journal 6: 
+
+***
+       
+***
+
+
 # week 5, due 10/5
 ### journal 5: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/JOURNAL-5,-due-OCT-5
 ### prepare a NEW ITERATION of your game to playtest on monday...
