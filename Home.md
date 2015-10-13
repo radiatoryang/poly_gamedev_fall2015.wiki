@@ -27,6 +27,11 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# midterms due on 10/14
+- you will do an informal presentation where you demo the game and talk us through the game's development (no powerpoint please)
+- then I'll lecture about digital game development and we'll relate everything we've learned so far to that
+- start bringing laptops NEXT WEEK
+
 # week 6, due 10/13
 - remember: we have class on TUESDAY and WEDNESDAY
 
