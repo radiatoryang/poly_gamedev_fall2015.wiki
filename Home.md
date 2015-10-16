@@ -27,6 +27,17 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 7, due 10/19
+- bring a laptop (do NOT rely on a workstation in the back, it will be painful)
+- download, install, and activate Unity *BEFORE* class (it is a ~2 GB download)
+- don't pirate Unity (Unity updates every few months, and free edition has "all features" anyway)
+- BRING A MOUSE
+- no seriously BRING A MOUSE
+
+*** 
+
+***
+
 # midterms due on 10/14
 - you will do an informal presentation where you demo the game and talk us through the game's development (no powerpoint please)
 - then I'll lecture about digital game development and we'll relate everything we've learned so far to that
