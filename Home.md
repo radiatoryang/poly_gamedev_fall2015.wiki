@@ -44,7 +44,7 @@ add links to web players below here
 ***
 Robert: http://radiatoryang.itch.io/homework1?secret=fhYTHfUPe1EFSb3OKgODjDW7N4
 
-Matt Gitlin: https://dl.dropboxusercontent.com/u/58103275/Unity%20HW%201.html
+Matt Gitlin: http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/hw1.html
 
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
