@@ -29,6 +29,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 # week 8, due 10/26
 ### JOURNAL: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-8,-due-Oct-26
+### PLAY: "Proteus" by Ed Key and David Kanaga
 ### HOMEWORK: "poetic landscape" must include:
 - a school-appropriate "poem" made of UI Text object(s) in a custom font from dafont.com (http://docs.unity3d.com/Manual/class-Font.html / http://docs.unity3d.com/Manual/script-Text.html)
 - accompanying school-appropriate music (http://docs.unity3d.com/Manual/class-AudioSource.html)
