@@ -49,6 +49,8 @@ Matt Gitlin: http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/hw1.html
 
 Alexis Zerafa: http://azerafa.itch.io/poetic-landscape?secret=PlcAuU5Tiyz0wRTMNjPU3K8ETC0
 
+Michelle Grossman: http://mig88.itch.io/week8?secret=gXpa6RtVCW3VFpvDbgmzzhr0
+
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
