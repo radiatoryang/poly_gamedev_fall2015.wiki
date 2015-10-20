@@ -42,16 +42,14 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 add links to web players below here
 ***
-Here's my poetic landscape!
 
-http://azerafa.itch.io/poetic-landscape?secret=PlcAuU5Tiyz0wRTMNjPU3K8ETC0
-
-~Alexis Zerafa
-***
 Robert: http://radiatoryang.itch.io/homework1?secret=fhYTHfUPe1EFSb3OKgODjDW7N4
 
 Matt Gitlin: http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/hw1.html
 
+Alexis Zerafa: http://azerafa.itch.io/poetic-landscape?secret=PlcAuU5Tiyz0wRTMNjPU3K8ETC0
+
+***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
 - download, install, and activate Unity *BEFORE* class (it is a ~2 GB download)
