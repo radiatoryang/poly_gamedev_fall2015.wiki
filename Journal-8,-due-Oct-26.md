@@ -15,3 +15,8 @@ I was surprised about the sheer amount of roles listed. It never occurred to me 
 ~Alexis Zerafa
 
 ***
+I was surprised by the amount of dev roles, and how it seems like there are many qualified people who do small aspects of a job to achieve the best possible result. As developers, when we work in Unity, often we find ourself doing every one of these jobs; (and while we have our own strengths and weaknesses) we generally can make a game with some degree of completion. However, for a huge title game, there may be so much content that needs to be at such a high quality, people end up specializing in order to make a stronger complete project. After reading this, "game development" is too broad a term to define a career. For instance, this author considers the social media manager as part of "game development" while I would question that; however there is no denying that each role is vital to a complete game's development.
+Game design seems to be more focused on planning and vision, while game development is focused on building this vision.
+-Sean Kelly
+
+***
