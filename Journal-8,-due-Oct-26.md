@@ -3,6 +3,7 @@
 - are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you?
 - Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why?
 - How is game development different from game design?
+- In developing Proteus, which staff roles do you think were the most important? Why?
 
 ### (address all of these questions in one lucid (100-150 word) journal entry)
 
