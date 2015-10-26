@@ -73,6 +73,8 @@ Kevin Peng http://kevinpe951.itch.io/poetic-landscape?secret=bVJRIdU6rVovqz39kh1
 
 Sean Kelly http://seanicboom.itch.io/1-poetic-scene
 
+Dylan Shaban http://stank.itch.io/da-house
+
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
