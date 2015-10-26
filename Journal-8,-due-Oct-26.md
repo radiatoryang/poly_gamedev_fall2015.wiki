@@ -97,3 +97,6 @@ I feel as though the audio engineer, the creative director, and the gameplay pro
 -Michelle Grossman
 
 ***
+
+To me the roles actually surprised me because I didn't know that there would be so many roles available. It also got me excited since it means that gaming world is evolving and getting bigger and bigger. The best job to me is the Animator who i feel is the one who breathes life into a game. The worst job seems like the CEO position since they don't really work on the game at all. Game development means to create all the different parts of a game. Game developers actually code up the game and all the nitty gritty details while game designers come up with the ideas and the way a game is supposed to work on paper or on a whiteboard in a room filled with other game designers. The game play programmer is one of the most important roles to me because that person actually codes the game with his other programmers beside him. Ideas are great on paper but without those programmers there wouldn't be an actual game to play.
+- Granville Jones
