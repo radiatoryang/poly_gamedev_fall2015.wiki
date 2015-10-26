@@ -18,6 +18,7 @@ In developing Proteus, I think Creative Director, Sound Designer, Audio Engineer
 ***
 
 I was surprised about the sheer amount of roles listed. It never occurred to me that so many different skill sets were required to create a game. The best roles in my opinion leaned towards the artistic aspects of game making, basically any position with the word design in it. The worst in my opinion would be legal or customer support. Game development is the process of creating a video game. It involves developing a concept, creating a design, implementing that concept and design, testing (iterations), and deployment. Some of the many skills needed involve design, coding expertise, UX design, and much more. I feel like its difficult to be a game developer because of how many different skills are needed to be successful and because of how subjective peoples opinions are. Game development is the entire process of making a game including the implementation of mechanics and testing for user feedback. I feel like game design only involved coming up with the design or look of the game and its components. 
+In Proteus I think that the composer, the environmental designer, and the graphic designer were the most important positions. 
 
 ~Alexis Zerafa
 
