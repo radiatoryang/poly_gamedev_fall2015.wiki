@@ -56,6 +56,8 @@ Brian Kravets: http://bkravets.itch.io/hw1?secret=QTvSotEzl6i8MRv5rPhd20MMk
 Ingo Fisch: http://gamedev.fish2brain.de/homework01/build02.html
 
 Kevin Kong: http://meepmage.itch.io/hw-1?secret=QmZpDjt7HV8QidyYVpMjPNTUC18
+
+Jonghun(Peter) Pak http://pakp.itch.io/poetic-scene
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
