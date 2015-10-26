@@ -100,3 +100,18 @@ I feel as though the audio engineer, the creative director, and the gameplay pro
 
 To me the roles actually surprised me because I didn't know that there would be so many roles available. It also got me excited since it means that gaming world is evolving and getting bigger and bigger. The best job to me is the Animator who i feel is the one who breathes life into a game. The worst job seems like the CEO position since they don't really work on the game at all. Game development means to create all the different parts of a game. Game developers actually code up the game and all the nitty gritty details while game designers come up with the ideas and the way a game is supposed to work on paper or on a whiteboard in a room filled with other game designers. The game play programmer is one of the most important roles to me because that person actually codes the game with his other programmers beside him. Ideas are great on paper but without those programmers there wouldn't be an actual game to play.
 - Granville Jones
+
+****
+One of the roles that surprised me was the system designer because I had naturally clumped that in with the designer before it, the combat designer, assuming that this system only refers to rewards from combat and how to use it. Thinking about it more, I realized that it really is it's own section and has differs greatly from combat. I also wouldn't have thought of having the UX/Usuabilty Researcher, something I just completely overlooked from the general idea of game development.
+
+Game development is accounting for every single aspect of the game, from how the player interacts with different elements of the game, to the presentation of the game with art and music, and to how the game is marketed out to other people. 
+Managers have to keep in mind every single of these roles and has to make sure that they all function well.
+Each developer has less to keep in mind, but has to make sure he accounts for the other roles that are working on similar topics. It seems really specialized, and there's often a team I should assume to split up these roles, but all in all its pretty difficult to keep all of these things in check.
+
+Game Design is more along the lines of the functionality of the game, pertaining to how the game is played and created.
+Game Development encompasses Game Design but also deals with other factors, like marketing and user interaction.
+
+I'd have to say that the most important person in making proteus was the guy who made the models for the levels and stages. The game itself is a relatively simple in how it's played and creating the map is one of the big players. I also think the UI guy might have a play in this due to the lack of UI actually seen in the game. This means that they would have to make sure that the game is understandable from the lack of instructions and the interface and will be able to figure out what is going on.
+
+-- Kevin Peng
+****
