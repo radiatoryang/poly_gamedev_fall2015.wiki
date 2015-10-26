@@ -66,3 +66,22 @@ In developing Proteus, I believe that the most important roles were the Core Eng
 ---Jonghun(Peter) Pak
 
 ***
+
+None of the roles surprised me really since there has to be a person doing something for a game
+no matter how small it is. What surprised me was the number of roles there were. Since most of the roles
+mentioned involves more than one person, altogether a lot of people are needed to create a game
+(unless someone is doing more than one role at a time).
+
+Game Development involves working on many different aspects of a game to make the user have a certain experience 
+without questioning anything technical. It seems hard because there are so many things to look out for in a game
+and can become a train wreck if the team isn't patient/ works together.
+
+Designing the game involves planning and laying out how the game should be. Developing the game involves making the game
+functional by adding/changing elements of the game to make it less frustrating for the player.
+
+In Proteus, the designer and the gameplay programmer seemed to have played a big role in creating the game because
+without them, the game would be confusing to play and it would look generic and or boring.
+
+-Timothy Seid
+
+***
