@@ -75,6 +75,8 @@ Sean Kelly http://seanicboom.itch.io/1-poetic-scene
 
 Dylan Shaban http://stank.itch.io/da-house
 
+Luciano Del Valle http://blaze-jedi.itch.io/unity-homework-1
+
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
