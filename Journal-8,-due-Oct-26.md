@@ -6,7 +6,9 @@
 - In developing Proteus, which staff roles do you think were the most important? Why?
 
 ### (address all of these questions in one lucid (100-150 word) journal entry)
-
+***
+I am actually not surprised by any of these roles. Working with an indie game group, I see all the roles played, given that a AAA title has a full team instead of a group of 5-10 people. The best role would be writer. I feel like there is so much more than just a quote the character says when opening the door and I personally like writing the best. I think the worse role would be the Customer Support. Dealing with a bunch of questions concerning the same issue can be rather annoying. Game Development is the creation of the style of the game. This includes creating the art, storyline and press for the game. This can be rather hard because a game dev can go through 100 versions of the same thing until they are happy. They need to be open to ideas and advice. Game Development is the creation of style and game design is the framework and limitations the game can actually have. For Proteus: Audio Engineer, Character Artist, Art Director, Sound Designer, FX Designer. These roles are responsible for pulling the player into the world of Proteus and without them, the world would be a white box pretty much.
+-Luciano Del Valle
 ***
 I was surprised about the variety of roles, I knew there are many different roles in developing a game, but not as specific as this list. They all sound good to me but if I have to say the CEO roles sound the worst since CEO may doing the least actual work on the game development.
 Game development is the creative process of games that involves creating the mechanics for the gaming system, gameplay, and any necessary code and tool for creating games; and it involves aesthetics such as the art design in game and concept of the game. Game development is not just about creating a game, but it includes many related portion to make the game succeed. Not just those creating roles are important, but also those who publishes, promotes, communicates, etc. are important parts of game development.
