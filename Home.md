@@ -68,6 +68,8 @@ Edwin(Xinling) Li: http://edwinli.itch.io/assignment1
 Timothy Seid: http://tts7755.itch.io/game-dev-unity-hw-1?secret=v34FlOJ9qLCm0xTQeb4ZXjB6Mb0
 
 Jeton Koka: http://jetonkoka.itch.io/my-poectic-landscape?secret=0Vz5ZVRoQrlb550S2wBcBiOFXCo
+
+Kevin Peng http://kevinpe951.itch.io/poetic-landscape?secret=bVJRIdU6rVovqz39kh1MiKdjZ0Y
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
