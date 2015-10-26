@@ -117,3 +117,16 @@ I'd have to say that the most important person in making proteus was the guy who
 
 -- Kevin Peng
 ****
+
+----
+I wouldn't necessarily say that any of the roles surprised me, because there are obviously many different components that go into developing a game, but it's surprising that each task has a different title (person that does them). For example, I'm surprised that there are multiple types of programmers. I didn't think that programming would be split into ~5 different sections. Similarly, I didn't think there were so many categories for Design. In many cases, I assumed that one designer would take on all of the aspects of designing. 
+
+The best role, to me, would be the "Designer". From the short description, it sounds like the designer gets to decide the function of objects within the game. The worst role would be "localization". I would dislike this role the most because it most likely wouldn't allow me to have any creative input on the actual gameplay. 
+
+Game Development includes every aspect of a game. It comprises the complete process from the very beginning of it's concept, to the physical and final product of the game. If you are in the game development world, as a member of a startup, I would assume that you essentially need to have most, if not all, of the skills mentioned in England's article. I say this because most startups can't afford to hire an employee for each job role listed. I think it's extremely difficult to be a game developer. You have to think about everything when creating a game. Even though platforms like Unity and Unreal, make developing computer games much easier than it might have been a decade ago, I would say that it's still extremely time consuming and tedious to be a game developer. 
+
+I would say that game development is different from game design because development deals with things outside of just gameplay. Game development handles everything from funding to press, etc. However, I would say that game design focusses primarily on the interaction between the player and the game, the storyline and how the actions/layout/environment will draw a specific emotion from a player. I would argue that game design is a large part of the game development process, but it is only one of the many components of game development. 
+
+Overall, I don't think it's fair to say what role was most important because there were so many different things happening in Proteus that probably were a result from each role. If I hadn't read the article, I wouldn't have even realized some of the roles. But, from my experience with Proteus, I think that the Audio Engineer, Sound Designer, Composer, FX Artist, Animator, and Environment Artist had the most important roles. I'm sure other roles were as important, if not more, but as a player, the first thing I recognized was the sound and the environment. The sound is a constant throughout the game, and it's such a large part of the aesthetics in the game. I would say this, because it had a very calming and dreamy effect- it draws a very specific emotion from the players. I think the animator was crucial in Proteus, because there are many small animations (many of which may go unknown) throughout the game. 
+
+Katalina Park
