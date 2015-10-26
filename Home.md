@@ -71,7 +71,7 @@ Timothy Seid: http://tts7755.itch.io/game-dev-unity-hw-1?secret=v34FlOJ9qLCm0xTQ
 
 Jeton Koka: http://jetonkoka.itch.io/my-poectic-landscape?secret=0Vz5ZVRoQrlb550S2wBcBiOFXCo
 
-Kevin Peng http://kevinpe951.itch.io/poetic-landscape?secret=bVJRIdU6rVovqz39kh1MiKdjZ0Y
+Kevin Peng http://kevinpe951.itch.io/poetic-landscape2?secret=0Kip4itdXtwJ0YFkjMKK2zxLRNk
 
 Sean Kelly http://seanicboom.itch.io/1-poetic-scene
 
