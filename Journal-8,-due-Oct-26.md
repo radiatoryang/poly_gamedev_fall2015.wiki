@@ -85,3 +85,15 @@ without them, the game would be confusing to play and it would look generic and 
 -Timothy Seid
 
 ***
+
+I've read this before so no roles surprised me. Customer support sounds like the worst role to me, while the Gameplay Programmer and the Creative Director both appeal immensely to me.
+
+I'd say that game development can be defined as designing and creating all different aspects of a game, such as story, programming, controls, collisions, implementing new ideas, testing, lots of failures, etc. To be a game developer, you need to practice communication skills as well as patience. Game development is not easy because you are bound to fail many times before you have even a tiny success.
+
+To me, game designers come up with the ideas of how things are supposed to work, and the developers actually implement these ideas. For example, game designers can come up with a combat system for a game, and the developers will have to actually design the controls and make sure everything works.
+
+I feel as though the audio engineer, the creative director, and the gameplay programmer were the most important roles in developing Proteus. Proteus is in my mind a very abstract game so the creative director would have played an immense role in development, and seeing as how every movement corresponds to a sound I believe the audio engineer also played a very large part. The gameplay programmer is of course important to actually program movement so that the player can play the game.
+
+-Michelle Grossman
+
+***
