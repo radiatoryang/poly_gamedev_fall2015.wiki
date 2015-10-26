@@ -66,6 +66,8 @@ Ife Lawal: http://sites.bxmc.poly.edu/~ifeoluwalawal/IntroToGameDevelopment/poet
 Edwin(Xinling) Li: http://edwinli.itch.io/assignment1
 
 Timothy Seid: http://tts7755.itch.io/game-dev-unity-hw-1?secret=v34FlOJ9qLCm0xTQeb4ZXjB6Mb0
+
+Jeton Koka: http://jetonkoka.itch.io/my-poectic-landscape?secret=0Vz5ZVRoQrlb550S2wBcBiOFXCo
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
