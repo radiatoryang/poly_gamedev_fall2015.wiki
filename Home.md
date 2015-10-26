@@ -64,6 +64,8 @@ Katalina Park http://sassykat.itch.io/death-to-candyland?secret=fe9jJce7lHxnAFCw
 Ife Lawal: http://sites.bxmc.poly.edu/~ifeoluwalawal/IntroToGameDevelopment/poeticLandscape/poeticLandscape.html
 
 Edwin(Xinling) Li: http://edwinli.itch.io/assignment1
+
+Timothy Seid: http://tts7755.itch.io/game-dev-unity-hw-1?secret=v34FlOJ9qLCm0xTQeb4ZXjB6Mb0
 ***
 # week 7, due 10/19
 - bring a laptop (do NOT rely on a workstation in the back, it will be painful)
