@@ -131,3 +131,23 @@ I would say that game development is different from game design because developm
 Overall, I don't think it's fair to say what role was most important because there were so many different things happening in Proteus that probably were a result from each role. If I hadn't read the article, I wouldn't have even realized some of the roles. But, from my experience with Proteus, I think that the Audio Engineer, Sound Designer, Composer, FX Artist, Animator, and Environment Artist had the most important roles. I'm sure other roles were as important, if not more, but as a player, the first thing I recognized was the sound and the environment. The sound is a constant throughout the game, and it's such a large part of the aesthetics in the game. I would say this, because it had a very calming and dreamy effect- it draws a very specific emotion from the players. I think the animator was crucial in Proteus, because there are many small animations (many of which may go unknown) throughout the game. 
 
 Katalina Park
+
+****
+
+There was actually one role that really surprised me, at least on the first sight. It is the role of the lighter. I couldn't imagine that there is a guy or even a team responsible only for the lighting. But after I thought about it, it makes totally sense. I know from personal experience that bad lighting can ruin the best 3D models.
+I think the worst is the System Designer. He has to plan to the last detail but always has to keep the big picture in view. Because of personal preference the jobs of the animator and the gameplay programer sound the best for me.
+
+Game Development involves the whole process of creating a game. 
+Pre-Production (e.g. game design, prototyping)
+Production (e.g. Programing, Art, Level Design)
+Release
+Maintenance
+(Source: https://en.wikipedia.org/wiki/Video_game_development)
+
+Game Design is a part of Game Development. As I wrote before, game development is the whole process, containing game design during pre-production und production.
+
+I think the environment designer and creator were the most important roles in Proteus, because the game is mainly about exploring the scenery.
+
+- Ingo Fisch
+
+ 
