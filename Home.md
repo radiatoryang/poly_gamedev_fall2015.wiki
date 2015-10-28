@@ -29,7 +29,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 
 # week 9, due 11/2
 ### PLAY: "Rat Chaos" by Winter Lake http://debacle.us/ratchaos/ (try to read "every ending")
-### JOURNAL: 
+### JOURNAL: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-9,-due-Nov-2
 ### HOMEWORK: finish "text adventure" lab from class...
 - replace all the default text from the lab guide
 - you must add 2+ rooms and 1 more gate... be creative
