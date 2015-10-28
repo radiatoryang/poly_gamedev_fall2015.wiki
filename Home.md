@@ -34,6 +34,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - replace all the default text from the lab guide
 - you must add 2+ rooms and 1 more gate... be creative
 - use a custom font, put a little work into the presentation!
+- you do NOT need to add images / illustrations like in Rat Chaos, but you can do a nice background image if you want
 
 ***
 add links to text adventure web players below here
