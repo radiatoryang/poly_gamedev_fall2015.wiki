@@ -27,6 +27,23 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 9, due 11/2
+### PLAY: "Rat Chaos" by Winter Lake http://debacle.us/ratchaos/ (try to read "every ending")
+### JOURNAL: 
+### HOMEWORK: finish "text adventure" lab from class...
+- replace all the default text from the lab guide
+- you must add 2+ rooms and 1 more gate... be creative
+- use a custom font, put a little work into the presentation!
+
+***
+add links to text adventure web players below here
+***
+
+    
+    
+
+     
+
 # week 8, due 10/26
 ### JOURNAL: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-8,-due-Oct-26
 ### PLAY: "Proteus" by Ed Key and David Kanaga
