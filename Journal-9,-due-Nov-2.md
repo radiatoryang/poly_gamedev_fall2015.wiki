@@ -6,3 +6,11 @@
 ***
 add journals below here
 ***
+
+* The function of the “10” is to number lines in increments of 10, which allows for additional lines to be inserted with ease without renumbering. We no longer use this practice because we now have a RENUMBER or RENUM command. 
+* When RND is given any positive value as an argument, it produces a number using the current seed. RND(1) is invoked immediately after startup because of this and will always produce the same result. 
+* An esoteric programming language is a language that tests the limits of programming languages design by attempting to make the language itself more aesthetically pleasing. They exist to attempt to explore different areas of programming, like minimalism or artistic depictions of code. 
+
+~Alexis Z
+
+***
