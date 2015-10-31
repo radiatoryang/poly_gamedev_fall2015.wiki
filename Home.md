@@ -43,7 +43,7 @@ Alexis Zerafa: http://azerafa.itch.io/text-adventure?secret=pYb2xEUxKOc8WfuqkC9U
 
 Matt Gitlin - http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/hw2.html
 
-Jonghun(Peter) Pak: http://pakp.itch.io/going-home
+Jonghun(Peter) Pak: 
 ***
 
     
