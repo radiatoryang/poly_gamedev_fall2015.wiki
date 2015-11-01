@@ -33,3 +33,12 @@ The “1” in the RND(1) of the 10PRINT code “produces a number using  the cu
 An “esoteric programming language” is essentially a language which defies the normality we see in most programming languages and implements a design, which is found by analyzing the syntax, which typically fits a certain aesthetic. Typically they are created to “amuse” users—hence they are mostly jokes and are not meant to be programmed in. They are just there to show the limits of computation by implementing silly ideas. In the reading, they mention the PATH language. The point of these languages is to provide a “minimalistic” experience, as Michael Mateas and Nick Montfort put it. Sometimes these languages are too minimal and only provide a certain amount of commands, which are typically used in a certain frequency to complete specific tasks. My favorite esoteric language is ArnoldC, which uses lines from Arnold Schwarzenegger movies as the syntax for the language. 
 --Jeton Koka
 
+
+***
+
+10 in 10 print serves as the line number, which in BASIC was increased  in "increments of 10" to make it easy to add lines between existing lines.(page 8) It is no longer used because of the RENUMBER and RENUM functions which automatically renumber lines in increments of ten.
+The 1 in RND(1) causes RND to produces a random number between 0 and 1 using the current seed, which will always result in the same value being obtained no matter what commodore 64 is used.
+Esoteric programming languages are languages designed with aesthetic properties in mind, and exist to "test the limits of programming language design and comment on programming languages themselves".(page 58.  - Brian Kravets
+
+
+***
