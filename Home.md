@@ -39,6 +39,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 add links to text adventure web players below here
 
+Granville Jones: http://gj506.itch.io/myfirsttextadventure?secret=BXkUTSWxlzvNmCWMw0GuvkCE
+
 Alexis Zerafa: http://azerafa.itch.io/text-adventure?secret=pYb2xEUxKOc8WfuqkC9Ucd7Kt9g
 
 Matt Gitlin - http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/hw2.html
