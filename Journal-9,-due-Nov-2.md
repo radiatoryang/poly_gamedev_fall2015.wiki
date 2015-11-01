@@ -38,7 +38,8 @@ An “esoteric programming language” is essentially a language which defies th
 
 10 in 10 print serves as the line number, which in BASIC was increased  in "increments of 10" to make it easy to add lines between existing lines.(page 8) It is no longer used because of the RENUMBER and RENUM functions which automatically renumber lines in increments of ten.
 The 1 in RND(1) causes RND to produces a random number between 0 and 1 using the current seed, which will always result in the same value being obtained no matter what commodore 64 is used.
-Esoteric programming languages are languages designed with aesthetic properties in mind, and exist to "test the limits of programming language design and comment on programming languages themselves".(page 58.  - Brian Kravets
+Esoteric programming languages are languages designed with aesthetic properties in mind, and exist to "test the limits of programming language design and comment on programming languages themselves".(page 58)
+  - Brian Kravets
 
 
 ***
