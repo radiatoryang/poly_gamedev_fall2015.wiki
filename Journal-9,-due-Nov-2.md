@@ -43,3 +43,24 @@ Esoteric programming languages are languages designed with aesthetic properties 
 
 
 ***
+
+It was a common programming style, to leave gaps between line
+numbers, simply to be able to insert another code between existing lines.
+In this case, the programmer did not need to renumber the existing lines,
+but could write the new line of code for example in line 25.
+It is not used anymore, because there are now RENUM / RENUMBER commands, which
+automatically redo the line numbering.
+
+RND(1) usually generates a random number between 0 and 1. In this case,
+using the current seed, the result will always be the same, no matter 
+which Commodore C64 is used.
+
+Esoteric programming languages "test
+the limits of programming language design and comment on programming
+languages themselves". 
+
+Ingo Fisch
+
+***
+
+
