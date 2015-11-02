@@ -65,6 +65,8 @@ Sean Kelly: [http://seanicboom.itch.io/ccl3no2](http://seanicboom.itch.io/ccl3no
 
 Ife Lawal: http://sites.bxmc.poly.edu/~ifeoluwalawal/IntroToGameDevelopment/textAdventure/Builds.html
 
+Katalina Park: http://sassykat.itch.io/the-haunting?secret=niisbhXkq61QwgjOTLko5NGyKw
+
 ***
 
     
