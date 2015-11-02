@@ -103,3 +103,13 @@ The 1 seems to be a deciding factor on which algorithm the function RND() will u
 Esoteric languages are other programmers attempting to make a new language for their own aesthetic desire. These languages test the limits of programming languages/programmers. They implement a workflow that is different from normal languages, but may be considered minimalist compared to normal workflows.
 
 ----Ife Lawal
+
+‘10’ was to serve the purpose of numbering lines in increments of 10 so that, should the situation present itself, one can insert or remove lines with ease. The RENUM or renumber command made the 10’s vestigial as we can now just jump to lines and edit with little to no effort at all. 
+
+RND or the random function produces a random number based on the seed and that the number inserted by the user was positive. The automatic behavior of RND is to seed to 1 after startup to develop a consistency. 
+
+Esoteric languages are designed to test other programming languages. They focus on commenting on the languages themselves and the design of the programming language. 
+
+-- Dylan Shaban
+
+---
