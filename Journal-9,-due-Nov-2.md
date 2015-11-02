@@ -4,6 +4,9 @@
 - what is an "esoteric programming language", and why do they exist?
 
 ***
+10 in 10 print served as a method to number lines. It made adding code between lines much easier and without the need to renumber. We do not use this method anymore thanks to the introduction of the RENUM and RENUMBER Commands. The “1” in RND(1) Serves as a token. This token is passed in RND which creates a number based off the current seed and will always be the same. Esoteric languages are languages that exist primarily to show off methods to program that go beyond the norm.
+-Luciano Del Valle
+***
 10 in 10 print means the line number. It is an increment of 10 in BASIC, which the most conventional starting line number. This method is not being used now because the RENUM or RENUMBER command is in used instead.
 
 In "RND(1)" 1 is the argument of the current seed, and it will always produce the same number in any Commodore C64 code.
