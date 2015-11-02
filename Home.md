@@ -39,6 +39,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 add links to text adventure web players below here
 
+Luciano Del Valle: http://blaze-jedi.itch.io/text-adventure?secret=etFq5jQ7zuAz3dxMTNisGj05UWg
+
 Granville Jones: http://gj506.itch.io/myfirsttextadventure?secret=BXkUTSWxlzvNmCWMw0GuvkCE
 
 Alexis Zerafa: http://azerafa.itch.io/text-adventure?secret=pYb2xEUxKOc8WfuqkC9Ucd7Kt9g
