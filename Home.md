@@ -56,6 +56,8 @@ Ingo Fisch: http://gamedev.fish2brain.de/homework02/Build.html
 Jeton Koka: http://jetonkoka.itch.io/the-party?secret=vLwLUPVtWYDwkfNfjyuCMTHhSXc
 
 Timothy Seid: http://tts7755.itch.io/unityhw2?secret=0R2BgrAqhEAcqmByieqL8DNtE
+
+Xinling (Edwin) Li: http://edwinli.itch.io/assignment2-literal-game
 ***
 
     
