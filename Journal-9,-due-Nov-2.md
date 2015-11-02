@@ -77,3 +77,15 @@ Ingo Fisch
 Esoteric programming languages are languages that show off different ways to program that go beyond the standard conventions. A majority of them are useless but they do push the limits of programming in general by doing normal things differently.  
 
 -Timothy Seid
+
+***
+The function of 10 allows additional lines to be added to the program during the development process. In the past, it was common for programs to begin on line 10, and it was the conventional starting line number in BASIC. The number lines would be in increments of 10. This method is no longer used because they aren't necessary. With "labels" being in the target line, it is no longer necessary to have the line number to call upon that function: Labels have replaced lines- the number lines are used more for editing and organizational purposes now. 
+
+
+Rnd is a function that does not return a string. It takes a numeric argument and returns a number. RND(1) is a position value and it produces a number using the current seed (14). It is invoked immediately after startup, or before any other invocation of RND. It always produces the result: 0.185564016 (14). 
+
+An "esoteric" programming language is regarded as a language that "tests the limits of programming language design and comment on programming languages themselves". It was invented by programmers that wanted a language with their own aesthetic properties (58). Path is an example of an "esoteric" language. 
+
+Katalina Park
+
+***
