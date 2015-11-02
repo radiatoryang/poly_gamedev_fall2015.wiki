@@ -89,3 +89,11 @@ An "esoteric" programming language is regarded as a language that "tests the lim
 Katalina Park
 
 ***
+
+The “10” in the 10PRINT code is more for human readability. It just tells the person writing the code and the person reading the code that this line of code is line 10. It is for readability and better seeing the entirety of the code. We do not write the number of the line because code is no written digitally where workspaces keep track of your line and you can change the form of the code anytime.
+
+The 1 seems to be a deciding factor on which algorithm the function RND() will use to generate the random numbers. So it generates the same sequence of random numbers every time.
+
+Esoteric languages are other programmers attempting to make a new language for their own aesthetic desire. These languages test the limits of programming languages/programmers. They implement a workflow that is different from normal languages, but may be considered minimalist compared to normal workflows.
+
+----Ife Lawal
