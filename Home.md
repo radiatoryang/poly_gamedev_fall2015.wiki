@@ -60,6 +60,9 @@ Jeton Koka: http://jetonkoka.itch.io/the-party?secret=vLwLUPVtWYDwkfNfjyuCMTHhSX
 Timothy Seid: http://tts7755.itch.io/unityhw2?secret=0R2BgrAqhEAcqmByieqL8DNtE
 
 Xinling (Edwin) Li: http://edwinli.itch.io/assignment2-literal-game
+
+Sean Kelly: [http://seanicboom.itch.io/ccl3no2](http://seanicboom.itch.io/ccl3no2)
+
 ***
 
     
