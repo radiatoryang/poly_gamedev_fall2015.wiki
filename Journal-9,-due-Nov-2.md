@@ -68,3 +68,12 @@ Ingo Fisch
 * Esoteric languages exist to "test the limits of programming language design and comment on programming languages themselves." They are made by programmers who "choose to reject the values of clarity and efficiency in programming in favor of other values" and are made with their own aesthetic properties.
 
 -- Michelle Grossman
+
+***
+"10" functions as a way to start numbering lines in code and to increment the line numbers by 10. It is not used now because people use the RENUM or RENUMBER command to do the numbering.
+
+"1" functions as a token that is passed into RND (RND(1)), which produces a number from the current seed that will always be the same. This number creates a "complex looking" pattern that will always be the same (14).
+
+Esoteric programming languages are languages that show off different ways to program that go beyond the standard conventions. A majority of them are useless but they do push the limits of programming in general by doing normal things differently.  
+
+-Timothy Seid
