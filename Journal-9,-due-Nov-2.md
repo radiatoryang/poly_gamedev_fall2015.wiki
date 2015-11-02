@@ -115,4 +115,14 @@ Esoteric languages are designed to test other programming languages. They focus 
 
 -- Dylan Shaban
 
+***
+
+10 in 10PRINT represents the line number of the code, which was used for people to see which lines of code are being called and easier for people to find a line or share it with others. It is no longer being used because RENUM  or RENUMBER command does the same thing without having to type it and we can jump to these lines.
+
+The 1 in RND(1) is the seed of the code, which corresponds to what number will be output. Basically if RND(1) is called, it will give 0.1855 always. The random number spawned will be based on the current seed.
+
+Esoteric languages  is used to test the limits of programming languages and is made in correspondence to the programmer's aesthetic properties. 
+
+--Kevin Peng
+
 ---
