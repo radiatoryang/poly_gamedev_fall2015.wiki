@@ -66,4 +66,5 @@ Ingo Fisch
 * The number 10 serves as an increment. Most code in BASIC starts with 10 because it is easier to add lines in between if you have increments of 10 rather than increments of 1.
 * Using 1 in the function RND returns a number using the seed (in this case, the number 1). "Since the sequence is deterministic, the pattern produced by the 10 PRINT program, when run before any other invocation of RND, is a complex-looking one that is always the same."
 * Esoteric languages exist to "test the limits of programming language design and comment on programming languages themselves." They are made by programmers who "choose to reject the values of clarity and efficiency in programming in favor of other values" and are made with their own aesthetic properties.
+
 -- Michelle Grossman
