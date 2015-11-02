@@ -4,7 +4,13 @@
 - what is an "esoteric programming language", and why do they exist?
 
 ***
-add journals below here
+10 in 10 print means the line number. It is an increment of 10 in BASIC, which the most conventional starting line number. This method is not being used now because the RENUM or RENUMBER command is in used instead.
+
+In "RND(1)" 1 is the argument of the current seed, and it will always produce the same number in any Commodore C64 code.
+
+Esoteric programming language is used to test the limit of programming language design, and comment on programming languages themselves.
+
+--Edwin Li
 ***
 
 * The function of the “10” is to number lines in increments of 10, which allows for additional lines to be inserted with ease without renumbering. We no longer use this practice because we now have a RENUMBER or RENUM command. 
