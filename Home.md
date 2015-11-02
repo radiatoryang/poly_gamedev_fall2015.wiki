@@ -63,6 +63,8 @@ Xinling (Edwin) Li: http://edwinli.itch.io/assignment2-literal-game
 
 Sean Kelly: [http://seanicboom.itch.io/ccl3no2](http://seanicboom.itch.io/ccl3no2)
 
+Ife Lawal: http://sites.bxmc.poly.edu/~ifeoluwalawal/IntroToGameDevelopment/textAdventure/Builds.html
+
 ***
 
     
