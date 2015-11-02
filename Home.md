@@ -67,6 +67,8 @@ Ife Lawal: http://sites.bxmc.poly.edu/~ifeoluwalawal/IntroToGameDevelopment/text
 
 Katalina Park: http://sassykat.itch.io/the-haunting?secret=niisbhXkq61QwgjOTLko5NGyKw
 
+Kevin Peng http://kevinpe951.itch.io/my-text-game?secret=PNz5pU7peaqNnZibnqr0HvbpvJo
+
 ***
 
     
