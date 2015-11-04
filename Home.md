@@ -28,6 +28,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
 # week 10, due 11/9
+### finish the Vector Math handout you got in class
 ### PLAY: Crayon Physics... demo is OK http://www.crayonphysics.com/
 ### JOURNAL: ch. 8 of Game Design Workshop, do journal 10: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-10,-due-Nov-9
 ### DEVELOP: a Rube Goldberg machine
