@@ -27,6 +27,25 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 10, due 11/9
+### PLAY: Crayon Physics... demo is OK http://www.crayonphysics.com/
+### JOURNAL: ch. 8 of Game Design Workshop, do journal 10: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-10,-due-Nov-9
+### DEVELOP: a Rube Goldberg machine
+- 7+ phases (1 domino != 1 phase, 20 dominos == 1 phase)
+- add school appropriate music (Ok Go is banned)
+- change all the default Unity colors
+- let us press [Space] to start the machine!... you will need to use CODE (look on the main github repo page for examples), maybe it will move a box to push a ball, or maybe it will move a platform to let a cube drop below, etc.
+- camera: you choose! either (a) zoomed-out static cam, or (b) dynamic cam, a cam parented to a falling physics cube? etc.
+- Rube Goldberg machine example: https://www.youtube.com/watch?v=qybUFnY7Y8w
+- Unity video resource tutorial about Rigidbodies: http://unity3d.com/learn/tutorials/modules/beginner/physics/rigidbody
+
+***
+add webplayers for rube goldberg below here
+***
+     
+    
+      
+
 # week 9, due 11/2
 ### PLAY: "Rat Chaos" by Winter Lake http://debacle.us/ratchaos/ (try to read "every ending")
 ### JOURNAL: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-9,-due-Nov-2
