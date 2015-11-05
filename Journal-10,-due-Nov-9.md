@@ -14,3 +14,10 @@ To me, digital mechanics prototyping is the most valuable. Kinesthetics prototyp
 Sean Kelly 
 
 ***
+
+
+According to Fullerton the four different types of prototype areas are kinesthetic-“feel”, game mechanics, technology, and aesthetics-“look, sound”. I think that Crayon physics was probably prototyped with game mechanics heavily in mind. A big part of gameplay is the users ability to manipulate the scene and create new mechanics. However an argument can be made that it was made with kinesthetics in mind, because of the stylistic nature of the game. I’m a very visual oriented person so the aesthetics of a game are most important to me. I think every aspect of a game is heavily affected by how it looks, making the overall aesthetic very important. 
+
+~Alexis Zerafa
+
+***
