@@ -21,3 +21,10 @@ According to Fullerton the four different types of prototype areas are kinesthet
 ~Alexis Zerafa
 
 ***
+
+
+The four types of prototypes are "game mechanics, aesthetics, kinesthetics, and technology".(pg.213) . I think that Crayon physics it a game mechanic prototype, as the entire purpose of the game lies in the player creating things to manipulate their environment to fulfill a goal, rather than focus on the feeling of the controls along with the environments themselves being very barebones aesthetically. The players main interaction with the game is creating things, where the responsiveness and feelings of the controls do not matter, and though the art does play into it, it is not the main focus of the game, and the technology involves is fairly simple. Game mechanic prototypes are the most important to me, as it deals with establishing the  "core mechanic" if the game, which I feel that all the other prototypes would build off of, and is the most important part of any game to me.
+-Brian Kravets
+
+
+***
