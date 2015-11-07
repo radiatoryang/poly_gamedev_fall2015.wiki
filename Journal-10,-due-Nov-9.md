@@ -28,3 +28,7 @@ The four types of prototypes are "game mechanics, aesthetics, kinesthetics, and 
 
 
 ***
+
+Fullerton quotes Eric Todd as dividing the prototyping process into four distinct areas of investigation: Prototyping Game Mechanics, Prototyping Aesthetics, Prototyping Kinesthetics, and Prototyping Technology. (Page 213, “Game Design Workshop”)
+This feels like a prototyping in game mechanics. The game itself gives players a lot of options and ways to interact with the game, which would give the developer a lot of feedback on how the mechanics are working for players and how they want to interact with the game. This would also be a great prototype to test how players feel about the game and their interactions with it, which makes me think it is more a game mechanics prototype rather than the other prototypes.
+The most important to me is prototyping the Game Mechanics because this is what leads to the foundation of how to prototype which controller you will use to interact with the game, what coding language or prototyping software you should use to playtest the game and all of the technical aspects it will contain, and how you can reach the feel you want players to experience while interacting with the game. 
