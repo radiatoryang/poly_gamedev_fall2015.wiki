@@ -50,3 +50,7 @@ To me, the technology prototype is most important. As a programmer and developer
 -Matt Gitlin
 
 ****
+
+* The four different types of prototypes are Game Mechanics, kinesthetics ("feel"), technology, and aesthetics ("look, sound").
+*  I feel like Crayon Physics was a prototype that was heavily focused on game mechanics. The game is focused on making your own level based on what the player draws (by clicking and dragging their mouse on the screen). Players can make their own interactions with their drawings, etc.
+* Game mechanics is the most important to me because I feel like it's the core of a lot of game developing. Kinesthetics, technology, and aesthetics can all be wrapped around game mechanics, but I don't think works as easily the other way around.
