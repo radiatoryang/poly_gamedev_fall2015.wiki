@@ -121,3 +121,10 @@ digital design, but I actually prefer creating 2d and 3d artwork.
 Ingo Fisch
 
 ***
+According to Fullerton the four type of types of prototype area are “game mechanics, aesthetics, kinesthetic, and technology." 
+I think Crayon Physics is a game mechanics prototype. When he first talks about digital prototype, he mentions the mechanics first because he thinks building the physical environment, models of core systems, game logic, levels, etc. These are all most related to mechanics. Then, he says, “Later you can prototype the integration of features, but when you are first starting out, you will want to start with your core mechanic, just like we did when we built the FPS prototype” (214). This shows us how he thinks about mechanics prototype of FPS to design a game. He then use an example:
+		“So, to prove his point, the team member put together a rough 2D prototype (le􏰆 side of Figure 8.3,) to demo his idea. This prototype helped the rest of the team understand exactly what he was talking about.”
+to tell us how the mechanics prototype would help the team understand what they are going to do with designing the game.
+	I think the Kinesthetics Prototyping is the most important to me because I think most people like a game when the first play it and most importantly FEEL it. Many users don't really care how hard designers have done, how the make the game look like this, what is the purpose of making the game, etc. They trust their feelings of playing it. They enjoy what the game can bring to them, how the game controlling is like, how the stories are like. These are related to only one thing – feeling. If players think the game fit their right feelings, they continue, otherwise, skip. So, fitting users’ needs and feelings maybe an essential key of designing a game.
+Edwin Li
+***
