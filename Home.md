@@ -31,7 +31,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - research your game (do this in journal 11A: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-11A,-due-Nov-11 )
 - bring 4 notecards (e.g. PAPER!!!) for your OWN INDIVIDUAL IDEA to pitch to your group (BREAK DOWN THE IDEA INTO FOUR (4) NOTECARDS: (read chapter 8 of Game Design Workshop to review these terms)
 
-1. TECHNOLOGY, what features or systems does this idea leverage? (particles? physics? lights? sound? animation?)
+1. TECHNOLOGY, what features or systems does this idea leverage? (particles? physics? lights? sound? animation? mouse? keyboard?)
 2. GAME MECHANIC, what game rules or interactions does this idea involve? ("3 players, pass the hot potato")
 3. KINESTHETIC FEEL, how will the controls feel? how fast? why? (crunchy? floaty? chaotic? calm? tender?)
 4. AESTHETIC LOOK, how will the game look and sound? (bright, loud, neon? dark and scary? etc.)
