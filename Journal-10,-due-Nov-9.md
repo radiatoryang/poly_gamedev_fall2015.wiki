@@ -70,3 +70,9 @@ those mechanics.
 
 -Timothy Seid
 ****
+
+The four different types of prototype areas are game mechanics, kinesthetics, aesthetics, and technology. I think that Crayon Physics was prototyped with aesthetics. This is due to the fact that most of this game is visually appealing to me and that visual stimulation is part of what kept me engaged through each puzzle. It was also probably prototyped with game mechanics in mind because of the innovative idea to just create different rigidbodies that interact with that round ball in order to get it from point A to point B. To me, the aesthetics is the most important because it is the big factor in drawing in a player. I wouldn't play the latest smash bros if the stages and the characters didn't at least look "nice" in terms of accuracy to the characters we played when we were children. I guess another example of this would be fez and the fact that that game is literally a big aesthetically pleasing druglord that makes me very excited whenever I watch videos of gameplay online.
+
+-Granville Jones
+****
+
