@@ -51,6 +51,8 @@ Kevin Kong: http://meepmage.itch.io/hw-3?secret=yf12gBv4brnUC0G1PP2NfVrMQrM
 
 Michelle Grossman: http://mig88.itch.io/rubegoldberg?secret=zJjjLXqcSPDXpRyfsIevNaa1BY
 
+Ingo Fisch: http://gamedev.fish2brain.de/homework03/h03.html
+
 ***
      
     
