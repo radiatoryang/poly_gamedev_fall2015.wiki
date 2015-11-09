@@ -27,6 +27,13 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# week 11A, due 11/11 WEDNESDAY, DO THIS BEFORE CLASS
+- research your game (see journal 11A: )
+- bring 4 notecards (e.g. PAPER!!!) for your OWN INDIVIDUAL IDEA to pitch to your group (NOTECARDS: (1) technology, (2) game mechanic, (3) kinesthetic feel, (4) aesthetic look ... read chapter 8 of Game Design Workshop to review these terms)
+
+***
+***
+
 # week 10, due 11/9
 ### finish the Vector Math handout you got in class
 ### PLAY: Crayon Physics... demo is OK http://www.crayonphysics.com/
