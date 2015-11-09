@@ -64,6 +64,8 @@ http://kevinpe951.itch.io/goldberg-machine?secret=uO4eEjXrqzDroHPXHgpjCs5EV1I
 
 Alexis Zerafa: http://azerafa.itch.io/rube-goldberg-machine-game?secret=zGTuzXsuTc28feCvaxQfZU8nE
 
+Ife Lawal: http://sites.bxmc.poly.edu/~ifeoluwalawal/IntroToGameDevelopment/rubegoldberg/Builds.html
+
 ***
      
     
