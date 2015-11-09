@@ -7,6 +7,9 @@
 ***
 add journals below here
 ***
+According to Fulllerton, the “4 different areas” of digital prototypes are Game Mechanics, Kinesthetics, Technology and Aesthetics. I feel like Crayon Physics was a mix of Game Mechanics and Aesthetics. The Aesthetics of the game make it great for children, which I assume the game was aimed at, as it looks as if you are drawing with a crayon. The Mechanics of the game are dealing with the physics of how the construct you draw will act and how it will lead you to the end goal. I feel as those the Aesthetics is the most important to me. Visual storytelling is something I am interesting in and that works via Aesthetics. Set aside HD graphics and what not, the general look of a game can make or break a player’s experience. A horror game is general dark and gloomy and you lose that feeling by adding a sunny day to the game.  The lighting in a cutscene can completely change the meaning of it and being from a small film background, that matters to me.
+-Luciano Del Valle
+***
 <br>
 Different types of digital prototypes investigate different areas, four of which are game mechanics, kinesthetics, technology, and aesthetics.<br>
 I suspect Crayon Physics was a game mechanics prototype. The core of Crayon Physics isn't that it looks like crayon drawings (additionally, this could be done non-digitally,) nor that the kinesthetics are remarkable (the player only clicks and drags with a mouse to draw). However, the idea of a mechanic such as drawing a line and a player "designing" their own level is experimental and a unique experience that would require prototyping. As a result of Crayon Physics being built off of this style of prototype, aside from mechanics (and perhaps level design) there is very little remarkable about this game.<br>
