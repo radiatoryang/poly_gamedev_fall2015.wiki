@@ -27,6 +27,7 @@
 * Granville:  research "Wheels of Aurelia"
 * Kevin P:  research "Punch the Custard"
 * Matt:  research "Super Tapfighter"
+* Dylan:  research "Naut"
 
 ***
 ***
