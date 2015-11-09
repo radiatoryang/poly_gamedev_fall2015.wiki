@@ -1,11 +1,11 @@
 ## RESEARCH "PUBLIC PARTY" GAMES
 
 - ideally, play the game for a bit
-- at the very least, understand and explain the game
+- at the very least, understand and explain the game, watch a video of it
 
 1. link to a YouTube video or screenshot of the game (don't embed)
 2. how the game generally works? controls?
-3. are there any procedural aspects to it? was it easy or hard to code?
+3. are there any procedural aspects to it? do you think it was easy or hard to code?
 4. typical player reactions or strategy?
 5. is it a good party game? short or simple? fun to watch? why or why not?
 
@@ -30,4 +30,5 @@
 * Dylan:  research "Naut"
 
 ***
+add your research below
 ***
