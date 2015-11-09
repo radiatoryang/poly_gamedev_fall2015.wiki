@@ -96,3 +96,28 @@ As a developer, the most important prototype for me, would probably be aesthetic
 Katalina Park
 
 ***
+
+Eric Todd, development director for Spore, divides
+the prototyping process into four distinct areas, which are:
+
+aesthetics: Storyboards, Concept art, animatic, interface prototype, audio sketches
+
+kinesthetics: feel of the game, how controsl feel (e.g. huge difference keyboard/mouse <-> Wii)
+how responsive the interface is, must be prototyped digitally
+
+technology: all the software needed, to make the game work technically: graphics, AI systems, physics
+Prototyping contains testing and debugging the tools and the workflow of their usage
+
+and game mechanics.
+
+On the one hand think Crayon Phisics was mainly prototyped with "mechanics" in mind. 
+By drawing objects, the user creates new game elements and manipulates the scene/game.
+But on the other hand, I think it was also prototyped with some kind of "kinesthetics" in mind.
+Painting the objects is a special form of control and feel.
+
+Personally kinesthetics is most important to me. I like both software developing (coding) and
+digital design, but I actually prefer creating 2d and 3d artwork.
+
+Ingo Fisch
+
+***
