@@ -32,3 +32,14 @@
 ***
 add your research below
 ***
+
+[screenshot 1](http://4.bp.blogspot.com/-vmQhcxVmCkE/VOEcfRdnUZI/AAAAAAAAD8g/DlXEx5kPJmk/s1600/drugs01.jpg)
+
+The game works by showing you a picture in a category: You can start with making a blank canvas and progress through styles such as "Still life drawing" and "Mastering facial expressions". However the controls are seemingly random and create unrecognizable glitched images of colors and symbols on your canvas. Your goal is to create a visually "similar" image to the example by glitching your own.
+<br>
+I'm not sure if there are any procedural aspects to it, as I could not fully understand the control scheme. However, I suspect each key has a single purpose and as a result it is possible to memorize the controls and get "good" at this game. <br>
+I think first player reactions would be similar to my own, shock and confusion. But it is possible to watch the % similar indicator and create something visually similar through trial and error of which keys will improve the %. <br>
+It is a good game, but I don't think it is a good party game namely because I don't think it would be much fun to watch. Most of the enjoyment of this game comes from pressing random keys at first and trying to find out what does what, then later using that to make a visually similar (or simply visually interesting) image. As a spectator I don't think I would enjoy watching pretty colors enough to call this a good party game. <br>
+Sean Kelly
+
+***
