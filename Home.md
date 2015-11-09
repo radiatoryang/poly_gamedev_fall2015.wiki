@@ -59,7 +59,7 @@ Ingo Fisch: http://gamedev.fish2brain.de/homework03/h03.html
 
 Matt Gitlin: http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/hw3.html
 
-Katalina Park: http://sassykat.itch.io/katastrophe
+Katalina Park: http://sassykat.itch.io/katastrophe?secret=hw41uMk9EzqjjMOolS0u1NkT54s
 
 Kevin Peng
 http://kevinpe951.itch.io/goldberg-machine?secret=uO4eEjXrqzDroHPXHgpjCs5EV1I
