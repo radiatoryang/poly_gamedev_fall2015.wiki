@@ -76,3 +76,8 @@ The four different types of prototype areas are game mechanics, kinesthetics, ae
 -Granville Jones
 ****
 
+The four different prototypes are game mechanics, kinesthetics, aesthetics, and technology. Crayon Physics is more a game mechanic prototype because it is a pretty simple game but focuses mainly about how you decide to use the tools given to you to get from point a to point b. The graphics themselves don't seem too heavily worked on, because of the simplistic nature of it (or maybe its just the demo). Personally, I enjoy the game mechanics of a game the most. I enjoy coding up the game and making the game itself work. It's a sense of pride knowing that this thing is working as intended and beating stuff up.
+
+--Kevin Peng
+
+*****
