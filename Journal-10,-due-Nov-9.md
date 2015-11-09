@@ -81,3 +81,8 @@ The four different prototypes are game mechanics, kinesthetics, aesthetics, and 
 --Kevin Peng
 
 *****
+
+The four different digital prototypes are Game Mechanics, Kinesthetics("feel"), Technology, and Aesthetics("look, sound")(Fullerton, p.213) I believe Crayon Physics to be a mix of aesthetics and Kinesthetics because visually it is very appealing. It sort of reminds me of drawing in kindergarten and appeals to me inner child as I draw things out. I also believe it to be Kinesthetics because as I play and pay, I sort of get a feel of how the physics will work, as if I get a sort of instinct as to how to go about this part. To me, all of them sounds really good, but the real top would be Technology because to me I want to program this in the best possible engine or have the most efficient way of coding this up.
+
+--Jonghun(Peter) Pak
+***
