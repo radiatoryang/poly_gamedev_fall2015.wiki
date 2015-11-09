@@ -86,3 +86,10 @@ The four different digital prototypes are Game Mechanics, Kinesthetics("feel"), 
 
 --Jonghun(Peter) Pak
 ***
+
+The four types of prototypes that Fullerton introduces are: game mechanics, aesthetics, kinesthetics, and technology. Game mechanics are: "discrete features of the formal aspects of a game" (214). Making a Game mechanic prototype requires you to focus on a particular gameplay question. Aesthetics are: "the visual and aural dramatic elements of your game" (216). Kinesthetics: "feel of the game. How the controls feel, how responsive the interface is (217). Technology: "models of all of the software that it will take to make the game work technically" (219). I believe that Crayon Physics demonstrates mechanics, kinesthetics, and aesthetics. I think it's a combination of all three because it a large part of the game focusses on the way in which the game is played, the visual presentation, and the realistic feeling it brings to the player. I would argue that the visual aspect of the game is a large component of the game, namely because it is a drawing game. It mirrors the particular style of crayon drawings that are nostalgic of childhood- which is where kinesthetics and aesthetics intersect. The way the objects you draw become physical entities within the game world (when you draw it, it becomes an object that falls and is subjected to gravity) gives you a very specific feeling. It makes your drawing feel almost tangible; it's magical! It reminds me of cartoons or tv shows (like in spongebob) where you draw something and it comes to life. 
+As a developer, the most important prototype for me, would probably be aesthetics and kinesthetics. I would say this because I would want my games to focus on how the player feels and interacts with the game. I want to make games that draw certain emotions and thoughts from players, and if I don't have a good aesthetic or kinesthetic prototype, I won't be able to gauge their possible responses for the actual game. 
+
+Katalina Park
+
+***
