@@ -84,3 +84,12 @@ It is a good party game because it accommodates a large amount of people but als
 
 ***
 
+1. [Gameplay](http://img.itch.io/aW1hZ2UvMjY4MjkvMTA4NjMzLmdpZg==/347x500/yGFN6F.gif)
+2. The game has two players. The goal of the game is to push your opponent all the way back, which can be accomplished by successfully tapping the correct button each time it is shown on the screen more times than your opponent.
+3. The only procedural aspect to the game is the constant random button either player must push to try and beat their opponent. Overall I don’t think this game could have been very difficult to code. 
+4. Lots of frantic button mashing and yelling at each other. Maybe some attempts to sabotage the other player.
+5. Yes, this game would probably be a good party game. Its mechanics are very simple, and the game itself provides good entertainment.
+
+-Matt Gitlin
+
+***
