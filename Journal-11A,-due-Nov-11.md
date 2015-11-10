@@ -71,3 +71,16 @@ It is not a good party game, as its single player only, and the environments are
 
 ***
 
+https://www.youtube.com/watch?v=jHbiEsMCIJA
+This game works by having a ridiculous amount of people around a single keyboard, each player is given a single key on the keyboard that they can press. Now there is an interface on the screen which indicates which key to be pressed. There are circles representing each key and a line which the keys pass through, players must press on their key as the line is on their associated circle.
+
+The only procedural aspect to this game is the coming and going of the key which you have to press, as the game progresses it gets harder and harder. This seems relatively easy to code due to the fact that all it requires is the input from the keyboard and determines whether it was on time or not.
+
+Players' reactions vary but mainly the reactions are surprise, joy, "Oh DAMN", and others like so. There is not strategy to this because there's nothing like interfering with other players or any special moves. It is only to press a button on the keyboard. Reaction time is king here.
+
+It is a good party game because it accommodates a large amount of people but also allows for new players to join in quickly without any stress or explanations. It is also very short and simple because it is quite easy for players to mess up and there's only one mechanic in this game. It seems to be very fun to watch to see someone be god-like with their presses or players dropping out quickly.
+
+-Jonghun(Peter) Pak
+
+***
+
