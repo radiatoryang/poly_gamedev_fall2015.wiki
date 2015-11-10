@@ -50,3 +50,12 @@ This game is a 2 player game where Player 1 plays with the A and Z keys and Play
 https://i.ytimg.com/vi/KDT6b3RR2AM/maxresdefault.jpg
 Wheels of Aurelia is a narrative road trip game set in the Italian 70s. It's a Half racing game, half interactive fiction which tells the story of Lella who is a restless woman driving on the roads of the western coast of Italy. It is basically similar to a text adventure. You chat with your passenger while you drive everywhere and meet new people and figure out their stories and why they are driving along your direction.Based on your choices and the places visited, you could end up in car chases and illegal street races. There isn't any procedural aspects to it because it is simply a story game and it was probably hard to code because of the multiple decision paths and multiple places you could end up in. There is no strategy and players could go from enjoyment to understanding for certain people and their lives in general. This game is not a party game because it is more about journeying and understanding than fun and wild.
 - Granville Jones
+
+***
+
+[gif from online](https://www.freegameplanet.com/wp-content/uploads/2015/05/Hot-Date-game.gif)
+
+It turns out that there are a lot of games called “Hot Date” so I’m hoping this is the right one. “Hot Date” is a speed dating game in which you meet a variety of adorable pugs and in the true speed dating fashion, get to know them briefly and then move onto the next. Each pug has their own unique character traits and you’re presented with a variety of things that you can ask them in a set amount of time. The controls are very simple, just the arrow keys and enter, allowing you to traverse the questions and select what you see most fit to ask. From what I can tell there really aren't any procedural aspects to it because there really isn't any end goal or progression. I don't think it was particularly difficult to code but you never know. I don't think this would be a good party game because its a one player experience, and it may not necessarily be that exciting to watch because gameplay is a bit slow and uneventful. Its release was met with mostly positive reviews like the following; "Hot Date is, perhaps, the greatest dog romance simulator I've experienced" - Rock Paper Shotgun. My first two dates went really well in my opinion, but the third pug was just downright mean!
+
+~Alexis Zerafa
+***
