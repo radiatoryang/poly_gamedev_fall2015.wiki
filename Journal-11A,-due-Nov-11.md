@@ -59,3 +59,15 @@ It turns out that there are a lot of games called “Hot Date” so I’m hoping
 
 ~Alexis Zerafa
 ***
+
+
+[screenshot found online](http://36646d87786feafc0611-0338bbbce19fc98919c6293def4c5554.r0.cf1.rackcdn.com/images/hGGZqYVKyjCv.878x0.Z-Z96KYq.jpg)
+The game is purely mouse driven, with the player driving a car and attempting to grab candy. The controls are kind of clunky, as you can only grab things you are directly on due to the controls. 
+There is a single procedural aspect where the player begins to fly after collecting a specific number of candy, and the game does not seem like it would be hard to code.
+The typical player reaction would be some mild interest for the first minute, which would quickly fade to boredom, as the only strategy is to wander around until you see candy, and the game quickly becomes repetitive the moment you collect a single candy.
+It is not a good party game, as its single player only, and the environments are not varied enough to be fun to watch. After the first minute any spectator would grow bored, as all they can do would be point out the candy, the majority of which is out in the open, and then there would be nothing for any spectator to do until the current player is finished. 
+-Brian Kravets
+
+
+***
+
