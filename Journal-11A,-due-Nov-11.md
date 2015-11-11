@@ -146,3 +146,17 @@ https://www.youtube.com/watch?v=B7ecD0DjqRo
 
 -Timothy Seid
 ***
+
+https://www.youtube.com/watch?v=klZaeTk8H2w
+
+Drei is an iPhone or iPad app made for 3 players. On the floor there are several geometric objects like cylinders and cubes. Each of the players controls a figure that is floating through the space and each figure is equipped with a rope. With this rope the player can pick up the geometric objects (on contact). The goal of the game is to build a tower by stacking the objects one above the other. Teamwork is crucial.
+
+I think coding the game was not very hard. They used gravity and collission mechanics. I think it was much harder to come up with the idea, which is great in my opinion.
+
+Strategy: The players must coordinate among themselves, but there is no real communication possible. So  I think the best strategy is, when one player is emerging as a leader and does the first moves and the others follow his direction and leading.
+
+Unfortunately I was not able to play it, because I do not own an iPhone or iPad, but it looks like a great game and it was even fun to watch.  Cause the levels (stages) are designed so small it feels like a very short game with a lot success feelings. I think the main reason why it feels like that is because the players do not know or see each other and cannot cummunicate with each other.
+
+-Ingo Fisch
+
+***
