@@ -91,5 +91,13 @@ It is a good party game because it accommodates a large amount of people but als
 5. Yes, this game would probably be a good party game. Its mechanics are very simple, and the game itself provides good entertainment.
 
 -Matt Gitlin
+***
+_____
+1. https://youtu.be/ym5ybqkCVX8 
+2. Panoramical is single player interactive experience that allows the player to control the environment. Players can change the scenery and the music. I believe the controls are key presses and the mouse (I'm not positive which keys are used). 
+3. I imagine that this was difficult to code. I'm assuming that it requires an AI that will adapt to each player's actions- ie: the players choice in music will change the environments, but it won't necessarily be repetitive for another player. On the other hand, I could see the possibility that this wasn't difficult to code, and that the engineers just assigned random actions to random environments. 
+4. I don't necessarily think that this game requires strategy because there is no win or lose component. If anything, the strategy of the player would be to explore all of the different levels or environments of the game. Most of the player responses were positive; Some players called it "meditative" or "euphoric". Players felt fully immersed and as though they were in control of creating something unique and beautiful on his or her own. 
+5. I think it would be a good party game, but for a very specific type of party. I think if you're looking for something trippy, yet calming, it would be a great game. However, only one person can play per computer. From the reviews, it seems like it wouldn't be a difficult game to learn and play. It also seems like it can be as short or as long as the player would like, because it lacks the conventional ending of some other games. It's fun to watch because the graphics are quite amazing and beautiful, but if you stare for too long, I could see it becoming a bit of an eyesore.  
 
+Katalina Park
 ***
