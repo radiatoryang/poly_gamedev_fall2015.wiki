@@ -127,4 +127,10 @@ Katalina Park
 
 ***
 
+[Video on YouTube](https://www.youtube.com/watch?v=5BhHkvHcUfo)
 
+* One player is trapped with a bomb that they must defuse but do not know how. They must talk to the other players who have the defusal manual (and must decipher it) in order to figure out how to diffuse the bomb.
+* The game has a procedural representation of defusing a bomb; it mimics the strategy of defusing a bomb, the time limit set in place before a bomb detonates, and the teamwork needed to defuse the bomb. As said before, the player in the room must talk to the other players in order to detonate the bomb. I imagine that it was complex to code because the puzzles are new every time.
+* The typical strategy is to keep talking as the name of the game suggests, and to talk quickly and assign different people to different puzzles in order to maximize time saving.
+* It is a good party game for a small amount of people because it involves a lot of talking, strategies, and teamwork. It is perhaps not as fun to watch if you are not involved because you are just watching people solve puzzles that you are not involved in.
+- Michelle Grossman
