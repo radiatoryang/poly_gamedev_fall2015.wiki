@@ -166,11 +166,10 @@ Unfortunately I was not able to play it, because I do not own an iPhone or iPad,
 
 Choice Chamber: AMAZING
 https://www.youtube.com/watch?v=S_cB1TqYmsE
-
 You can either use a controller or your keyboard. You have two main actions: jumping and attacking. The point of the game is you move from room to room fighting monsters and opening chest, based on what room you are in. While doing this you obtain help from your viewers, who become little helper bots, and viewers vote on the upgrades, room sizes, monster capabilities, and other parts of the game.
 
 YES. A Majority of this game is procedural. The rooms are procedural, the prizes, such as the weapon, your upgrades, your allies, are all based on votes and people joining on twitch so they are also procedural. This was not easy to code, the coder had to also know how to access the database for Twitch to obtain twitch users on the stream and have them vote, control, and decide things throughout the game. Plus the game itself seems quite complex to code, with all the room changes.
-Player reactions are positive and impressed. This game was pretty much made for streamers and it gives streamers a great way to have the viewers be interactive with the game. The strategy for the game itself is partly hoping that the voters vote in your best interest and that you can adapt to the changes occurring in the game.
+Player reactions are positive and impressed because of how interactive the whole game is and the fact that it has a lot going on, but not too much to the point that your overwhelmed at the beginning. This game was pretty much made for streamers and it gives streamers a great way to have the viewers be interactive with the game. The strategy for the game itself is partly hoping that the voters vote in your best interest and that you can adapt to the changes occurring in the game.
 I wouldn’t really call this a party game though. It is super fun to watch, the game is simple, and it can be short or long because the excitement continues to build based on how people vote. However, I don’t consider it a party game because you couldn’t really play this enjoyably with friends around you. This is a game that works because of crowdsource interaction and unless you have 400+ friends you want to party and play with, you won’t get the same level of excitement. It can be scaled down to accommodate smaller groups of people, but the concept is better with a large group.
 
 -Ife Lawal
