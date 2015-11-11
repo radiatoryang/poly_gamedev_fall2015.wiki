@@ -33,6 +33,7 @@
 add your research below
 ***
 
+***
 https://www.youtube.com/watch?v=FD_SbJCQovU
 
 This game works by link multiple IOS tablets together on the same Internet Network, creating a LAN event. The tablets then link together and the game begins. The controls are simple: there are words (functions) that pop up on each shake, a Player calls out that Function, as another player will have said function, and must react to it. I.E: Player 1 calls out “Fuel Gauge to 1” and Player 3 reacts “Setting Fuel Gauge to 1”.
@@ -194,4 +195,17 @@ It is short and simple and might see some play in parties. Despite being only a 
 They will slowly find out that don't necessarily say “pew” and “up”, but any sound can make the game work. As the final strategy of playing or cheating in game, they start to tap instead of produce sound.
 5. I don't really think this is a good party game. When a group of players sitting all together in a small room, the sound must be spread around and affect each other. 
 -Edwin Li
+***
+
+https://www.youtube.com/watch?v=dG3O7CKgc9E
+
+This game is an astronaut simulator. You step out of your house or base onto a pink landscape where anything could happen to you at any time. Flip over, fly into the air. Either way, you're driving around. It's kind of like a sandbox. You use the mouse for camera direction and WASD for movement. You cannot die.
+
+I think it was probably easy to code. There is no life meter, the physics are really simple all the way down to the collision rules. There aren't many factors in the environment, although it's really pretty. Also, the car moved very rigidly and everything is kind of slow, so I reckon the code ins't too terrible. 
+
+There isn't much strategy, like at all, it's a sandbox. The player reactions are mostly to the landscape, it's really effervescent like Proteus. 
+
+It would make a terrible party game as it's only 2 players, it is fun to watch though and it's very simple.
+
+-Dylan
 ***
