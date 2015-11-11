@@ -135,3 +135,14 @@ Katalina Park
 * It is a good party game for a small amount of people because it involves a lot of talking, strategies, and teamwork. It is perhaps not as fun to watch if you are not involved because you are just watching people solve puzzles that you are not involved in.
 
 -- Michelle Grossman
+
+***
+https://www.youtube.com/watch?v=B7ecD0DjqRo
+
+- Spy Party is a 2 player game where one player plays a spy and the other plays a sniper. The spy wins by completing all of the objectives under a certain time limit or by making the sniper miss. The sniper's goal is to kill the spy before the spy completes all of the objectives.
+- Spy Party was probably hard to code because of all of the different types of AI in the game. The other aspects of the game such as the spy's and the sniper's controls don't seem too hard.
+- The spy tries to blend in with the npcs so that the sniper can't tell whose who. The sniper has to see and weird things going on in the party to tell whose the spy.
+- This game is fun to play with a friend but with a party, no. There can be multiple people playing as the sniper but it will be boring if there is more than 2 people playing this game.
+
+-Timothy Seid
+***
