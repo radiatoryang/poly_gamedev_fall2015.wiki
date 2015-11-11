@@ -186,3 +186,11 @@ It is short and simple and might see some play in parties. Despite being only a 
 --Kevin Peng
 
 ****
+1.http://www.g4tv.com/videos/52779/x-play-recommends-pewpewpewpewpewpewpewpewpew/
+2. the game is played with pair of people cooperation to conquer the level. One say “pew” to the microphone to control shooting while the other say “up” to control to go up.
+3. The procedural aspect of the game is both player are constantly producing sound to make game work. I don’t think this game is hard to code compare to those general input game.
+4. players will start feeling boring while play it for a while. They may also complain about the partner because of the sound one produce make affect the other.
+They will slowly find out that don't necessarily say “pew” and “up”, but any sound can make the game work. As the final strategy of playing or cheating in game, they start to tap instead of produce sound.
+5. I don't really think this is a good party game. When a group of players sitting all together in a small room, the sound must be spread around and affect each other. 
+-Edwin Li
+***
