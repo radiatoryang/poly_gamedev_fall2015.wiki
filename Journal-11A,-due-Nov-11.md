@@ -101,3 +101,15 @@ _____
 
 Katalina Park
 ***
+
+
+
+1.	http://images.bit-tech.net/content_images/2012/02/dear-esther-review/5.jpg
+2.	Essentially, the game works by exploring an island. It is a game of mystery, being narrated by an unknown voice. The controls for this game are fairly simplistic. The W,A,S,D keys are used to move forward, move to the left, move backwards, and move to the right respectively. The Q key is used in combination with the W key to get the player out of specific situations, such as drowning. In addition to this, Q is also used for swimming. The movement of the mouse is used to control the camera view. The left click on the mouse is used to zoom in.
+3.	As far as I know, there are no procedural aspects of Dear Esther. Essentially, the user controls where he wants to go by using the aforementioned controls specified previously. There are multiple alternate endings, which encompass small changes in the monologue of the game. Overall, I do think it was quite difficult to code this game. There is so much detail, yet so little going on. It’s really quite a beautiful game, with amazing lighting and reflections in the water. There are several different paths you can explore, adding to the complexity of the game as a whole. While it is very confusing what is happening since you are being told a story that you are not familiar with, the game drags you in, daring you to explore for just 5 more minutes—which quickly extends far beyond that time. 
+4.	There really is no strategy to this game. The only reasonable strategy of Dear Esther to keep moving and exploring new parts of the island. There a mixture of reaction to this game. Some of them are confusions, while some of them are those “wait, I think I get it” moments. This game is what the player makes it, and it’s quite poetic, mixing the stunning visuals with the melancholy music to form this synergy that only the player can address meaning to. 
+5.	This is definitely not a good party game. This is the game you play when you contemplate the meaning of your life while sitting at your computer in your pajamas on a rainy Saturday night. The reason why I say this is because this game requires you to pay attention to the small details, such as the writing on the walls or the different routes you can take. While there are only four chapters to this game, which are relatively short, the game is actually quite long as it keeps you wondering what the meaning of what you just encountered, which is precisely how I’m feeling right now. I don’t think it’s that fun to watch. I think you need to play it on your own in order to fully absorb what you actually experience. The reason why I say this is because I think every person has their own unique response to this game as there is no explicit answer…at least none that I noticed. Overall, I think it’s a great game, mainly focusing on the emotional response of the player as its driving component. 
+
+***
+
+
