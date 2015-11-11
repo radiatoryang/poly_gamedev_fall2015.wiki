@@ -175,3 +175,14 @@ I wouldn’t really call this a party game though. It is super fun to watch, the
 -Ife Lawal
 
 ***
+
+https://www.youtube.com/watch?v=YMuXOW7xwJI
+
+Punch the Custard works in that there are 2 bowls of custard linked to a PC and the players have to punch the custard quickly and accurately, and the winner is decided after a set period of time based off said quickness and accurateness.
+I dont think it would be difficult to code because it has to probably check for some sort of motion sensor. It might be difficult because Im not quite sure how you would account for something be accurate or quick in terms of punching a bowl of custard.
+From the videos I saw, people always made really short punches because that is quick and would be most likely for you to hit the same place over and over again.
+It is short and simple and might see some play in parties. Despite being only a 2 player game, it is short so people can continually be rotated around. I do like it'll be difficult to make sure the game is fair and i dont know how willing people are to punching custard that someone already punched.
+
+--Kevin Peng
+
+****
