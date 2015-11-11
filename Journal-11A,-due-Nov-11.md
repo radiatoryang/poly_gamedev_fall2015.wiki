@@ -33,6 +33,19 @@
 add your research below
 ***
 
+https://www.youtube.com/watch?v=FD_SbJCQovU
+
+This game works by link multiple IOS tablets together on the same Internet Network, creating a LAN event. The tablets then link together and the game begins. The controls are simple: there are words (functions) that pop up on each shake, a Player calls out that Function, as another player will have said function, and must react to it. I.E: Player 1 calls out “Fuel Gauge to 1” and Player 3 reacts “Setting Fuel Gauge to 1”.
+
+I feel as those this game was hard to code. The tablet controls change each time (assuming you are playing with the player) and the random events never happen in the same order. There must be a random number generator as well as multiple outcomes per player(s).
+
+Excited, complacent, anger, rage, relief. 
+
+This is a great party game. It is fun to watch the reaction of the players as they navigate each level. As for short; this game could drag on once players get the hang of it, but for the first few rounds, it would be short and sweet. 
+
+Luciano Del Valle
+***
+
 [screenshot 1](http://4.bp.blogspot.com/-vmQhcxVmCkE/VOEcfRdnUZI/AAAAAAAAD8g/DlXEx5kPJmk/s1600/drugs01.jpg)
 
 The game works by showing you a picture in a category: You can start with making a blank canvas and progress through styles such as "Still life drawing" and "Mastering facial expressions". However the controls are seemingly random and create unrecognizable glitched images of colors and symbols on your canvas. Your goal is to create a visually "similar" image to the example by glitching your own.
