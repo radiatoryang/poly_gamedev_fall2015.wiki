@@ -27,6 +27,23 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 11B, due 11/16 MONDAY
+- Brian, Tim, Jeton, Luciano
+- Kat, Kevin P, Sean, Alexis
+- Granville, Ingo, Michelle, Edwin, Dylan
+- Ife, Peter, Matt, Kevin K
+
+### THINGS EACH GROUP NEEDS TO DO:
+- know each others names
+- share e-mail addresses
+- on Slack, create a PUBLIC channel for your group
+- reach a general consensus on what your project is (it's ok if you don't know the complete design yet)
+- assign each member a prototyping role
+("Alice: prototype player input and feel")
+("Bob: prototype the look, make player graphics")
+("Charlie: prototype score system")
+("Donna: research physics system, how to make tornado?")
+
 # week 11A, due 11/11 WEDNESDAY, DO THIS BEFORE CLASS, HURRY!!!
 - research your game (do this in journal 11A: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-11A,-due-Nov-11 )
 - bring 4 notecards (e.g. PAPER!!!) for your OWN INDIVIDUAL IDEA to pitch to your group (BREAK DOWN THE IDEA INTO FOUR (4) NOTECARDS: (read chapter 8 of Game Design Workshop to review these terms)
