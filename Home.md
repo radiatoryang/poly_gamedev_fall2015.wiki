@@ -44,6 +44,12 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ("Charlie: prototype score system")
 ("Donna: research physics system, how to make tornado?")
 
+### BE READY TO SHOW YOUR DIGITAL PROTOTYPES TO EACH OTHER, IN CLASS, ON MONDAY
+
+***
+
+***
+
 # week 11A, due 11/11 WEDNESDAY, DO THIS BEFORE CLASS, HURRY!!!
 - research your game (do this in journal 11A: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-11A,-due-Nov-11 )
 - bring 4 notecards (e.g. PAPER!!!) for your OWN INDIVIDUAL IDEA to pitch to your group (BREAK DOWN THE IDEA INTO FOUR (4) NOTECARDS: (read chapter 8 of Game Design Workshop to review these terms)
