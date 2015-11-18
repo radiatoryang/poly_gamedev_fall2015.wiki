@@ -27,6 +27,21 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 13, due 11/23 MONDAY
+
+### NO CLASS ON WEDNESDAY
+
+### journal 13: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-13,-due-Nov-23
+
+### GOALS:
+- reach consensus on what your general game concept is... the details will still change, as we iterate on our prototypes, but THE GENERAL IDEA SHOULD BE DECIDED
+- talk about integrating your code and prototypes (e.g. send Unity packages over Slack, tell your group where to put code scripts, how to configure the gameobjects, the scene setup, etc.)
+- **have a playable integrated prototype to test in-class next Monday!!**
+
+***
+
+***
+
 # WEEK 11B, due 11/16 MONDAY
 - Brian, Tim, Jeton, Luciano
 - Kat, Kevin P, Sean, Alexis
