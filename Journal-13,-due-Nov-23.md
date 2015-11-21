@@ -20,6 +20,7 @@ Muratori calls it the Nebraska problem because the pattern of the grass's distri
 I think Muratori's AAA job title would be level designer, due to him being concerned with the layout of grass in a level.
 In the end, Muratori uses a "Staggered Concentric Intersection Packing", specifically because it is a non-random approach, were he could get the optimal solution every time he ran it, and because it used two sets of curves, so that no spot would ever have a unobstructed straight line through the grass.(Muratori)
 I think Muratori spent the right amount of time on this problem, as he kept trying until he found a working solution to his problem. It was a problem that had to be solved, justifying the amount of time he spent working on it. 
+
 -Brian Kravets
 
 
