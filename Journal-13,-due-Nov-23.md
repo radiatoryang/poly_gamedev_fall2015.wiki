@@ -26,3 +26,14 @@ I think Muratori spent the right amount of time on this problem, as he kept tryi
 
 
 ***
+
+Muratori calls it "The Nebraska Problem" because he compares his current problem with looking out the window of a car into cornfields in the state of Nebraska. "Due to its resemblance of this cornfield property, I took to calling the problem with blue noise 'The Nebraska Problem'."
+
+I believe Muratori's AAA job title would be a Core Engine Programmer.
+
+Muratori used a Staggered Concentric Intersection Packing implementation because after trying out many algorithms that used a factor of randomness, he decided to go with this in which "there's no real randomness" and that it used two curvatures. This left no gaps to be shown except when in front view. Thus he successfully fixed the Nebraska Problem he had.
+
+I believe Muratori spent the right amount of time trying to fix his problem because nothing is ever wasted when trying different ways to fix a programming problem. The algorithms that he used all showed different results which in turn may help to reference in the future. It was also the fact that it was a problem he had to solve.
+--Jonghun(Peter) Pak
+
+***
