@@ -37,3 +37,12 @@ I believe Muratori spent the right amount of time trying to fix his problem beca
 --Jonghun(Peter) Pak
 
 ***
+
+It's called the Nebraska problem because the way the grass looked from his point of view was similar to the patterns seen in nebraska's cornfields. I believe Muratori's AAA job would be a level designer simply because he was concerned about the way a field looked which is similar to how level designers are concerned with the layout of the level and how it looks compared to other games. 
+
+In the end, Muratori uses a "Staggered Concentric Intersection Packing" because it allowed him to get the best solution everytime he implemented that method. Also it uses curves and left no gaps, which essentially solved the nebraska problem.(Muratori)
+
+I think Muratori spent the right amount of time on this problem. He kept pushing until he found a solution and it didn't take an obscenely large amount of time to do it too.
+- Granville Jones
+
+***
