@@ -52,3 +52,11 @@ Muratori calls it “The Nebraska Problem” because as he was driving down a hi
 ~Alexis Zerafa
 
 ***
+Muratior calls it "The Nebraska Problem" because he compared a Nebraskan cornfield to that of a problem with the distribution of grass. 
+Muratori's AAA title would be a level designer because he is concerned about how then level is designed, even though he is just talking about the distribution of grass on the ground.
+Muratori ended up using the staggered concentric intersection pattern because it allowed him to have grass where it would cover the area without having any noticeable gaps except where you stand.
+I thought that he spent the right amount of time on this problem because the design of the level depends on many things. The grass may seem insignificant for some people but for others, those small details can affect how a game is seen/ played.
+
+-Timothy Seid
+
+***
