@@ -46,3 +46,9 @@ I think Muratori spent the right amount of time on this problem. He kept pushing
 - Granville Jones
 
 ***
+
+Muratori calls it “The Nebraska Problem” because as he was driving down a highway in Nebraska he noticed that at first the corn in a field looks randomly distributed but once you reach a certain angle the stalks fall into a pattern. This was similar to a visual issue he was encountering while using blue noise. I think Muratori would probably be an environment artist, or more accurately, an environment engineer because of the precise way he approaches each nuance that comes with designing an environment. In the end he ended up using two axis of curvature, placing points of the pattern where concentric rings of the circles intersect. Instead of evenly spaced concentric rings he staggered every third ring and offset the radius a bit. To be completely honest I think he spent a bit too long on this problem. The initial field made using blue noise didn’t actually look that bad, and “The Nebraska Effect” was extremely subtly, with small gaps that weren’t even straight. His end product looks nice but not vastly different from what he started out with. 
+
+~Alexis Zerafa
+
+***
