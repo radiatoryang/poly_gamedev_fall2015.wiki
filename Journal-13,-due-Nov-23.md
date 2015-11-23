@@ -67,3 +67,16 @@ He made a hexagonal structure and then took every third ring and staggered it. T
 Honestly, I feel like he spent a bit too much time on something like this. As he showed us in the pictures, the changes are not drastically different. I do agree that his final product looks great compared what the original one is, but whether or not it would be severely noticed by the player or other people will depend.
 
 --Kevin Peng
+
+***
+
+Casey Muratori defines "The Nebraska Problem" by describing the highways of Nebraska. He says that the cornfields in Nebraska all have essentially the same property of distribution. When you look at the cornfields from a right angle, you can see narrow gaps between the rows (Muratori). 
+
+From his description in the article, it seems like he would be the Core Engine Programmer because he's working for optimization. 
+
+In the end Muratori uses what he calls the "Staggered Concentric Intersection Packing" method. He took two circles and placed the points of his pattern where concentric rings of the aforementioned circles intersected. He then staggered every third concentric circle ring in order to hide the gaps. 
+
+Personally, it seems like he may have spent too long on this problem. I think long-term, it was a good thing that he solved this issue, but in terms of releasing the game, he mentions that he went past his deadline. It's important to have optimized code, especially as he mentions that the game would use enough memory and power as it is for other pieces of the game. However, I don't think, as a player, that I would have been upset or affected by the fact that there were visible rows of empty space between the shrubs. 
+
+Kat Park
+***
