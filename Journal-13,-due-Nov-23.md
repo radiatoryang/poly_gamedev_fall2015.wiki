@@ -60,3 +60,10 @@ I thought that he spent the right amount of time on this problem because the des
 -Timothy Seid
 
 ***
+
+"The Nebraska Problem" was named due to the fact that the author passed a cornfield in Nebraska and noted that different angles offered different views and coverage of gaps in the corn rows.
+Muratori's AAA title would be Core Engine Programmer.
+He made a hexagonal structure and then took every third ring and staggered it. This eliminated the randomness from his previous attempts.
+Honestly, I feel like he spent a bit too much time on something like this. As he showed us in the pictures, the changes are not drastically different. I do agree that his final product looks great compared what the original one is, but whether or not it would be severely noticed by the player or other people will depend.
+
+--Kevin Peng
