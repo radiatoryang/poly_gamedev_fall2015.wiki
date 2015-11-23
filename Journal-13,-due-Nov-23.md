@@ -10,6 +10,11 @@
 ***
 add responses below here
 ***
+
+Muratori calls it the “The Nebraska Problem” because he noticed a resemblance between the cornfields of Nebraska to his own problem. “Due to its resemblance of this cornfield property, I took to calling the problem with blue noise “The Nebraska Problem.” I think Muratori would be a level designer. He spends a significant amount of time on this problem and that is something based in the level. Too much grass vs too little grass and all that. Muratori also looks into more problems with the grass disbursement and that is something I feel a level designer is more concerned with. Muratori used a staggered concentric intersection implementation in order to create the grass without randomness. I think Muratori spent too much time on this problem. It falls into a place where a perfectioness might freak out but a normal person would never even notice it.
+
+-Luciano Del Valle
+***
 Casey Muratori calls it “The Nebraska Problem” because he noticed the similarity between his problem and the cornfields in Nebraska while sitting in the back of a car, driving through a highway. He noticed the cornfields, when seen from certain angles, “suddenly look very regular and you can see the long, narrow gap between rows.” Muratori’s AAA job title would be a tools programmer. In the end, Muratori used a staggered concentric intersection implementation. He decided that this was the best implementation as it provided the best result and that logically it makes sense. It makes sense that in most of his previous implementations require a random factor, which will inevitably create the rows of gaps, but rather using a method without randomness (and not caring so much as to the pattern), was the best solution as “randomness is never optimal.” In my opinion, Muratori spent the right amount of time on this problem. The insight that he gathers from the discoveries that he find may be of use in the future and thus is valuable enough to justify the amount of time spent on this digression. - Kevin Kong
 
 
