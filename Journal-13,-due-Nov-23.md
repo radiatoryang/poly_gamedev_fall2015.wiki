@@ -94,9 +94,9 @@ The reason why Muratori calls it the "The Nebraska Problem" is because the probl
 
 ***
 
-Muratori refers to the "Nebraska Problem" as visible gaps in the environment's grass, which resembles cornfields in Nebraska.
-Muratori's AAA job title would be somewhere between the "Core Engine Programmer" and "Environment Artist". While he doesn't perfectly fit either title (he's not programming the engine specifically, but is working with optimization for a desired artistic effect), he certainly deals with elements of both positions.
-His final implementation is called "Staggered Concentric Intersection Packing". This method is actually far more ordered and less "random" than the previous methods that he tried to use, but produces a more desirable result that is not recognized as ordered to the human eye.
+Muratori refers to the "Nebraska Problem" as visible gaps in the environment's grass, which resembles cornfields in Nebraska. <br>
+Muratori's AAA job title would be somewhere between the "Core Engine Programmer" and "Environment Artist". While he doesn't perfectly fit either title (he's not programming the engine specifically, but is working with optimization for a desired artistic effect), he certainly deals with elements of both positions. <br>
+His final implementation is called "Staggered Concentric Intersection Packing". This method is actually far more ordered and less "random" than the previous methods that he tried to use, but produces a more desirable result that is not recognized as ordered to the human eye.<br>
 I strongly believe Muratori spent an appropriate amount of time on this project. While in a student's position this would be an unwise allocation of time, meaningful progress in the industry takes people like Muratori to spend huge amounts of time on seemingly small improvements so that someone else can come along and improve it further.
 
 --Sean Kelly (Submitted late 11/29)
