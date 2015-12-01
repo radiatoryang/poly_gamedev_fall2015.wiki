@@ -138,6 +138,7 @@ Edwin: http://edwinli.itch.io/assignment3-rube-goldberg-machine
 
 Sean Kelly: http://seanicboom.itch.io/gube-roldberg
 
+Luciano: http://blaze-jedi.itch.io/rudegoldberg-machine
 ***
      
     
