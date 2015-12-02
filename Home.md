@@ -33,7 +33,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ### JOURNAL 14: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-14,-due-Dec-7
 
 ### FINAL PRESENTATIONS / LAST DAY OF CLASS ON 12/14
-- we'll eat pizza... bring a school-appropriate snack / beverage to share, if you want
+- informal presentations and demos
 
 ### FINAL DELIVERABLES DUE ON 12/21 (one week after end of class)
 - AS A GROUP: your deliverable must be hosted on a BXMC server (5% of your final grade), ask Elton for account access if you don't have any... (1) upload some sort of webpage with 1 screenshot, 1 paragraph, with links to Windows and OSX Standalone .ZIP file builds (also hosted on the BMXC server)
