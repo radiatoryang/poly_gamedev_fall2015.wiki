@@ -28,6 +28,8 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
 # WEEK 14
+### BE READY FOR ANOTHER PLAYTEST ON MONDAY
+
 ### PLAY: Unmanned, by Paolo Pedercini and Jim Munroe -- http://unmanned.molleindustria.org/
 
 ### JOURNAL 14: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-14,-due-Dec-7
