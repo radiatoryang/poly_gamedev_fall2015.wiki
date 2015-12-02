@@ -27,6 +27,31 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# WEEK 14
+### PLAY: Unmanned, by Paolo Pedercini and Jim Munroe -- http://unmanned.molleindustria.org/
+
+### READ: read ch. 1 of "The Rise of the Videogame Zinesters" by Anna Anthropy (check your e-mail for PDF excerpt)
+- what is the "player experience goal" of Unmanned?
+- Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
+- what does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+
+### FINAL PRESENTATIONS / LAST DAY OF CLASS ON 12/14
+- we'll eat pizza... bring a school-appropriate snack / beverage to share, if you want
+
+### FINAL DELIVERABLES DUE ON 12/21 (one week after end of class)
+- AS A GROUP: your deliverable must be hosted on a BXMC server (5% of your final grade), ask Elton for account access if you don't have any... (1) upload some sort of webpage with 1 screenshot, 1 paragraph, with links to Windows and OSX Standalone .ZIP file builds (also hosted on the BMXC server)
+- AS AN INDIVIDUAL: private message to me, on the Slack... (1) peer reviews, for each group member say 2 things they did well and 2 things they need improvement on, (2) 1 paragraph on what you did on this project
+
+***
+add links to your BMXC-hosted project page below (one per group)
+***
+
+         
+   
+
+
+***
+
 # WEEK 13, due 11/30 MONDAY
 
 ### PREPARE A NEW ITERATION / BUILD FOR PLAYTEST NEXT WEEK
