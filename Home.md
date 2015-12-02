@@ -30,10 +30,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 # WEEK 14
 ### PLAY: Unmanned, by Paolo Pedercini and Jim Munroe -- http://unmanned.molleindustria.org/
 
-### READ: read ch. 1 of "The Rise of the Videogame Zinesters" by Anna Anthropy (check your e-mail for PDF excerpt)
-- what is the "player experience goal" of Unmanned?
-- Anthropy argues that there is a "problem with videogames"... what is this problem, and how does Unmanned pose a solution to that problem?
-- what does Anthropy mean by "magic", and does Unmanned agree about how games are magic?
+### JOURNAL 14: https://github.com/radiatoryang/poly_gamedev_fall2015/wiki/Journal-14,-due-Dec-7
 
 ### FINAL PRESENTATIONS / LAST DAY OF CLASS ON 12/14
 - we'll eat pizza... bring a school-appropriate snack / beverage to share, if you want
