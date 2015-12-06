@@ -25,3 +25,8 @@ Anthropy’s problem with games is that she has to “strain to find any game th
 Anthropy does not mention games as magic, but does mention that games are an Art form(page 3). This is due to the fact that games “transmit ideas and culture.” This is a representation I think unmanned bolsters with the idea represented in the game. It looks to be clear cut display of American culture in a general form. This creates the magic in that games are stories, experiences, and voices. They carry who we are within them, if we are willing to let that magic into our game. 
 -Ife
 ****
+
+According to Anthropy video games follow models that were already created for a particular group of people. This means that only the population that follow those models consume these products while others that are not within that particular model will not find these games interesting. Unmanned addresses this by creating his own story that is different from the game models that are normally created and therefore something that most gamers wouldn't have played before. By magic, Anthropy means the makeup of a game or the things that the game creator uses to make up a game like his own adventures or experiences or even his imagination. Unmanned agrees because it allows the player to have a different experience than what they are used to and it allows these players to view their own life in conjunction with the game.
+- Granville Jones
+
+****
