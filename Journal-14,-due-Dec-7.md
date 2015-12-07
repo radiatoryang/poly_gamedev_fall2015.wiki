@@ -69,3 +69,11 @@ Anthrophy refers to magic in games to their ability to be "uniquely suited to ex
 
 -Jonghun Pak
 ***
+
+Anthropy says that the problem with videogames is there isn’t enough diversity in video games, specifically pertaining to sexuality and the visibility of queer women. Most videogames are about shooting men in the face. Women are also generally only seen in roles of slaughter. Unmanned addresses this problem by showing a different perspective of the combative elements of a video game. It highlights the more mundane and common aspects of warfare, like shaving or driving, and presents a more realistic vision of warfare. 
+
+Anthropy doesn’t out rightly mention magic, but the power she describes videogames having can easily be interpreted as a magical force. She talks about the power of how relatable a game is, and how important it is to have equal representation of different kinds of lifestyles and narratives in games. I think that Unmanned agrees because of how much emphasis it puts on being a realistic and not over exaggerated narrative. 
+
+~Alexis Zerafa
+
+***
