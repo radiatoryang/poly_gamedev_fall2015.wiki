@@ -41,3 +41,16 @@ The “problem with videogames,” according to Anthropy is that they lack the a
 While Anthropy does not explicitly mention the word “magic,” she implicitly refers to the power that video games yield when it comes to their ability to help people explore “systems and dynamics.” Video games help create a culture that can communicate their values and ideas through the act of playing. They serve to act as a medium for communication, when other mediums such as films or writing fail at that task. What makes games such magic is that they are able to combine the fields of film, writing, and art, and deliver it in a package in which the consumer can fully appreciate due to the fact that they are actively participating in the content. It stimulates the mind, by forcing the player to fully participate. I believe this is the essence of Anthropy’s argument, and as long as we allow the publishers to be the “gatekeepers” of the industry, we are limited in our communication of different cultural values. We will be stuck in a “one-size fit all” state of mind as long as we allow the huge corporations to dominate. Video games are the closest thing to “full-immersion” that we can get without actually participating in that specific activity, with this idea being reinforced with the coming of virtual reality. I do believe that Unmanned agrees with this idea of “magic” as it defies the standard things we come to expect nowadays in video games and provides the player with a more interactive experience that requires decision making that seems to be absent in games like Call of Duty and such nowadays. It pushes cultural ideas that seem to affect us nowadays, such as guns and video games, as paradoxical as that may seem, without shooting a bullet in your face. It’s subtle, but its messages are quite clear depending on which route you choose. It provides the user with more than one choice, which attempts to appeal to different people and their ways of thinking. It attempts to reach out to different kinds of people and I believe that this is what makes it such a fun game. 
 --Jeton Koka
 ****
+1) Anthoropy's problem with video games is that a majority of games are made for a specific market
+ and not everyone would understand the appeal of them. Unmanned tries to address this problem
+by allowing the player to make specific choices that will affect the dialogue and the gameplay
+significantly. Unmanned also addresses the problem by creating the story around issues that are 
+currently happening and issues that people could relate to.
+
+2) The magic of games involves the player feeling and understanding the protagonist of the game
+but at the same time, have the character change based on the player's actions and choices.
+Unmanned agrees with this by making the player multitask and make important/semi-important
+issues while performing regular activities (well semi normal).
+
+-Timothy Seid
+****
