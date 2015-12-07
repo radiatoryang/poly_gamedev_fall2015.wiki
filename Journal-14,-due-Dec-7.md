@@ -54,3 +54,12 @@ issues while performing regular activities (well semi normal).
 
 -Timothy Seid
 ****
+
+
+1) Anthrophy says the problem with games is "publishers permit only games that follow a previously established model" which means all future games will basically have been done already and will have to follow this model. It doesn't allow for any other game archetypes to be made and doesn't help expand their player count because people who werent interested in the first games wouldnt be interested now, and people that play the games currently may find it repetitive and stop playing. Unmanned shows off a different type of game, one many people probably wouldn't have seen before. It records the life of a pilot and has the user perform certain actions or tasks that could be real life examples and something that one might see if they were in his shoes.
+
+2) The "Magic" in games comes from the fact that the player of the game will experience a perspective that is not his own, and can fill the shoes of someone else and attempt to make the right decisions for them. This is fully supported by Unmanned because the entire game is the player picking choices for the pilot and seeing the results.
+
+--Kevin Peng
+
+******
