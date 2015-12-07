@@ -63,3 +63,9 @@ issues while performing regular activities (well semi normal).
 --Kevin Peng
 
 ******
+Anthrophy states that the problem with video games is "how limited a perspective video games have offered up to this point."(Anthrophy, 3). This means that video games follow the same kinds of model such as MMO's with repetitive grinds and leveling. Call of Duty which releases the same exact game every year. There is no variety and there is nothing intriguing that most video games provide since they follow only what was done and thus nothing new comes out. Unmanned addresses this problem by breaking away from the mainstream perspectives. It focuses on a single day in the life of drone operator and makes a narrative through this single day. This is quite unique as most games wouldn't do "boring" things like this.
+
+Anthrophy refers to magic in games to their ability to be "uniquely suited to exploring systems and dynamics". The vast different perspectives, imaginations, and ideas that can be seen or understood through the screen of a video game. That is the magic. Unmanned agrees with this because it allows the players to explore something they had never done, a different life of a drone operator.
+
+-Jonghun Pak
+***
