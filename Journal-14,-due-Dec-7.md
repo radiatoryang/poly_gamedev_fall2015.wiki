@@ -77,3 +77,10 @@ Anthropy doesn’t out rightly mention magic, but the power she describes videog
 ~Alexis Zerafa
 
 ***
+
+Anthropy feels that the games of the time primarily dealt with shooting men in the face. This is mostly due to the old reliance on game publishers -- if a game might not do well, there was no reason to fund it. In response, "Unmanned" looks at a different side of combat -- a boring, sometimes mundane but perhaps more realistic picture of war.<br>
+The "magic" she feels is present in gaming is the immersion into another perspective that a player can have, in this case the strange life of a drone operator. Most people playing the game will not be drone operators, and through gameplay they might consider aspects of the controversial practice that they didn't consider before -- or at least be able to consider another point of view.<br>
+- Sean Kelly (submitted after class)
+
+***
+
