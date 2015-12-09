@@ -27,6 +27,36 @@ for example:
 HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 ***
 
+# FINAL PROJECT STUFF
+
+## FINAL PRESENTATION (on 12/14, last day of class)
+- informal demo of your game, no powerpoint please
+- it's ok if there are bugs, but the game should be mostly complete and playable, from start to end to restart
+
+## FINAL DELIVERABLE (due 12/21, one week after last day of class)
+
+(per group)
+- upload on this BMXC school web server (per group)
+- questions about this??? talk to Elton Kwok
+- 5% of final grade
+- some kind of web page
+- game title, group members, 1 paragraph description, 1 screenshot of the game, links to Windows and OSX builds (.ZIP)
+
+(individually)
+- peer assessment: 2 positive things about a group
+member's performance, 2 things they needed improvement on
+- 1 paragraph on what you worked on, personally, for this game (what did you code? what did you design or tune? what assets did you make?)
+- private-message it to me on Slack (do not e-mail it to me)
+
+***
+ADD LINKS TO YOUR BMXC-HOSTED PROJECT PAGE BELOW
+***
+
+    
+
+    
+     
+
 # WEEK 14
 ### BE READY FOR ANOTHER PLAYTEST ON MONDAY
 
