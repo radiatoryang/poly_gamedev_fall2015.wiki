@@ -46,6 +46,7 @@ HEY, DO NOT DELETE YOUR CLASSMATES' HOMEWORK, THANKS!!!
 - peer assessment: 2 positive things about a group
 member's performance, 2 things they needed improvement on
 - 1 paragraph on what you worked on, personally, for this game (what did you code? what did you design or tune? what assets did you make?)
+- TELL ME WHETHER YOU WANT TO RECEIVE FEEDBACK OR NOT
 - private-message it to me on Slack (do not e-mail it to me)
 
 ***
