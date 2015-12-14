@@ -52,7 +52,9 @@ member's performance, 2 things they needed improvement on
 ADD LINKS TO YOUR BMXC-HOSTED PROJECT PAGE BELOW
 ***
 
-    
+http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/final-project.html
+
+***
 
     
      
@@ -73,10 +75,6 @@ ADD LINKS TO YOUR BMXC-HOSTED PROJECT PAGE BELOW
 
 ***
 add links to your BMXC-hosted project page below (one per group)
-***
-
-http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/final-project.html
-
 ***     
    
 
