@@ -77,7 +77,11 @@ Anthropy doesn’t out rightly mention magic, but the power she describes videog
 ~Alexis Zerafa
 
 ***
+According to Anthropy, “the problem with videogames is that they’re created by a small, insular group of people.”(5) It means many digital games are too similar in structure to each other because many videogame programmers make their games like “resemble their contemporaries in shape and structure from the previous games”(5). Unmanned tries to address to this problem through creator’s different story and experience. In unmanned, players will play with separated scene for an experience by choosing from dialog to get different result or controlling.
+Anthropy implies “magic” as the way that people make games through different experience, perspective and different format. I think Unmanned agrees with it because Unmanned do spend most time in sharing his own idea and experience in the game. It provide the experience that many people do not have, which could be a “new” thing to most people. By this it allows one to look and play with another perspective in Unmanned.
 
+-Edwin Li
+***
 Anthropy feels that the games of the time primarily dealt with shooting men in the face. This is mostly due to the old reliance on game publishers -- if a game might not do well, there was no reason to fund it. In response, "Unmanned" looks at a different side of combat -- a boring, sometimes mundane but perhaps more realistic picture of war.<br>
 The "magic" she feels is present in gaming is the immersion into another perspective that a player can have, in this case the strange life of a drone operator. Most people playing the game will not be drone operators, and through gameplay they might consider aspects of the controversial practice that they didn't consider before -- or at least be able to consider another point of view.<br>
 - Sean Kelly (submitted after class)
