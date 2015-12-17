@@ -54,6 +54,7 @@ ADD LINKS TO YOUR BMXC-HOSTED PROJECT PAGE BELOW
 ***
 
 http://sites.bxmc.poly.edu/~matthewgitlin/gds1-unity/final-project.html
+http://sites.bxmc.poly.edu/~katalinapark/GameDesign/?page_id=7
 
 ***
 
